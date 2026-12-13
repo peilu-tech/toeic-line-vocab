@@ -25,6 +25,11 @@ if not DRY:
         if not os.environ.get(k, "").strip():
             sys.exit(f"缺少 GitHub Secret：{k}（請到 Settings → Secrets → Actions 新增）")
 
+# 排程若被 GitHub 延遲到晚上 21 點後或早上 7 點前，就跳過這次（手動觸發不受限）
+_h = datetime.now(TW).hour
+if os.environ.get("GITHUB_EVENT") == "schedule" and not (7 <= _h < 21):
+    print(f"安靜時段 {_h} 點，跳過"); sys.exit(0)
+
 path = sys.argv[1] if len(sys.argv) > 1 else "toeic_wordbank.json"
 words = json.load(open(path, encoding="utf-8"))
 now = datetime.now(TW)
