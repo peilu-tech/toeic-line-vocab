@@ -1,0 +1,37 @@
+name: Parker TOEIC video push
+on:
+  schedule:
+    # 台灣時間 19:41（UTC 11:41）啟動，程式會等到 20:00 整才送；避開整點以減少 GitHub 排程延遲
+    - cron: "41 11 * * *"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "只測試、不真的送出 (1=測試)"
+        default: "0"
+  push:
+    branches: [claude/project-thread-3lk0y0]   # TEMP: test playlist fetch
+permissions:
+  contents: write
+concurrency:
+  group: video-push
+jobs:
+  push:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -q yt-dlp
+      - name: Send tonight's video to LINE
+        env:
+          LINE_VIDEO_TOKEN: ${{ secrets.LINE_VIDEO_TOKEN }}
+          GITHUB_EVENT: ${{ github.event_name }}
+          DRY_RUN: ${{ github.event_name == 'push' && '1' || github.event.inputs.dry_run }}
+        run: python push_video.py
+      - name: Save progress
+        run: |
+          git config user.name "toeic-bot"
+          git config user.email "toeic-bot@users.noreply.github.com"
+          git add video/
+          git commit -m "video progress $(date -u +%F)" || exit 0
+          for n in 1 2 3; do git pull --rebase && git push && break; sleep 5; done
