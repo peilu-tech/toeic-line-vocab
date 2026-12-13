@@ -1,40 +1,104 @@
-"""每次執行：從單字庫挑出最久沒複習的 N 個單字/片語，組成一則訊息推播到 LINE。
-環境變數：LINE_CHANNEL_ACCESS_TOKEN、LINE_USER_ID、(選填) WORDS_PER_PUSH，預設 5
+"""多益單字 LINE 推播（含循環複習）
+每次執行送出一則訊息：
+  - 🆕 新字 NEW_PER_PUSH 個（完整：中文、例句、譯、情境）
+  - 🔁 到期複習 REVIEW_PER_PUSH 個（完整，含例句），合計 10 字
+  - ⚡ 其他到期的字以「單字｜中文」快速複習，最多 QUICK_PER_PUSH 個
+每個字推過後，依序在 1、3、7、14、30、60 天後再次複習。
+複習積太多（超過 BACKLOG_LIMIT）時，新字減為 3 個，多的名額給複習。
+環境變數：LINE_CHANNEL_ACCESS_TOKEN、LINE_USER_ID
 用法：python push_line.py toeic_wordbank.json
 """
 import json, os, sys, urllib.request, urllib.error
 from datetime import datetime, timezone, timedelta
 
+INTERVALS = [1, 3, 7, 14, 30, 60]          # 天
+NEW_PER_PUSH = int(os.environ.get("NEW_PER_PUSH", "6"))
+REVIEW_PER_PUSH = int(os.environ.get("REVIEW_PER_PUSH", "4"))
+QUICK_PER_PUSH = int(os.environ.get("QUICK_PER_PUSH", "15"))
+BACKLOG_LIMIT = 80
+TARGET = 7000
 TW = timezone(timedelta(hours=8))
-for k in ("LINE_CHANNEL_ACCESS_TOKEN", "LINE_USER_ID"):
-    if not os.environ.get(k, "").strip():
-        sys.exit(f"缺少 GitHub Secret：{k}（請到 Settings → Secrets → Actions 新增）")
-path = sys.argv[1] if len(sys.argv) > 1 else "toeic_wordbank.json"
-n = int(os.environ.get("WORDS_PER_PUSH", "5"))
-words = json.load(open(path, encoding="utf-8"))
+DRY = os.environ.get("DRY_RUN") == "1"
 
-# 優先：推播次數最少 → 最久沒推過
-pick = sorted(words, key=lambda w: (w["push_count"], w["last_pushed"] or "", w["id"]))[:n]
+if not DRY:
+    for k in ("LINE_CHANNEL_ACCESS_TOKEN", "LINE_USER_ID"):
+        if not os.environ.get(k, "").strip():
+            sys.exit(f"缺少 GitHub Secret：{k}（請到 Settings → Secrets → Actions 新增）")
+
+path = sys.argv[1] if len(sys.argv) > 1 else "toeic_wordbank.json"
+words = json.load(open(path, encoding="utf-8"))
 now = datetime.now(TW)
-lines = [f"📚 多益 860 複習 {now:%m/%d %H:%M}（共 {len(words)} 字）"]
-for w in pick:
-    lines.append(f"\n🔹 {w['english']}｜{w['chinese']}\n例：{w['example']}\n譯：{w['example_zh']}\n情境：{w['topic']}　↔ {w['opposite']}")
+today = now.date()
+
+
+def add_days(d, n):
+    return (d + timedelta(days=n)).isoformat()
+
+
+# 舊資料補欄位（stage = 已複習輪數，next_review = 下次複習日）
+for w in words:
+    if "stage" not in w:
+        w["stage"] = min(w.get("push_count", 0), len(INTERVALS))
+    if "next_review" not in w:
+        if w["stage"] and w.get("last_pushed"):
+            last = datetime.strptime(w["last_pushed"][:10], "%Y-%m-%d").date()
+            w["next_review"] = add_days(last, INTERVALS[w["stage"] - 1])
+        else:
+            w["next_review"] = ""
+
+due = sorted((w for w in words if w["stage"] > 0 and w["next_review"] <= today.isoformat()),
+             key=lambda w: (w["next_review"], w["stage"], w["id"]))
+new = sorted((w for w in words if w["stage"] == 0), key=lambda w: w["id"])
+
+TOTAL = NEW_PER_PUSH + REVIEW_PER_PUSH
+if len(due) > BACKLOG_LIMIT:
+    n_new = 3
+else:                                       # 複習不足 4 個時，用新字補滿 10 個
+    n_new = max(NEW_PER_PUSH, TOTAL - len(due))
+pick_new = new[:n_new]
+n_rev = NEW_PER_PUSH + REVIEW_PER_PUSH - len(pick_new)
+pick_rev = due[:n_rev]
+pick_quick = due[n_rev:n_rev + QUICK_PER_PUSH]
+if not pick_new and not pick_rev:          # 都沒有：挑最久沒看的
+    pick_rev = sorted(words, key=lambda w: (w.get("last_pushed") or "", w["id"]))[:10]
+
+learned = sum(1 for w in words if w["stage"] > 0)
+lines = [f"📚 多益 860｜{now:%m/%d %H:%M}",
+         f"已學 {learned}｜單字庫 {len(words)}／{TARGET}｜待複習 {len(due)}"]
+if pick_new:
+    lines.append("\n🆕 新字")
+    for w in pick_new:
+        lines.append(f"\n🔹 {w['english']}｜{w['chinese']}\n例：{w['example']}\n譯：{w['example_zh']}\n情境：{w['topic']}"
+                     + (f"｜相關：{w['opposite']}" if w.get("opposite") else ""))
+if pick_rev:
+    lines.append("\n🔁 複習（先想中文再往下看）")
+    for w in pick_rev:
+        lines.append(f"\n🔸 {w['english']}（第 {w['stage']} 輪）\n→ {w['chinese']}\n例：{w['example']}")
+if pick_quick:
+    lines.append("\n⚡ 快速複習")
+    for w in pick_quick:
+        lines.append(f"・{w['english']}｜{w['chinese']}")
 text = "\n".join(lines)[:4900]
 
-req = urllib.request.Request(
-    "https://api.line.me/v2/bot/message/push",
-    data=json.dumps({"to": os.environ["LINE_USER_ID"].strip(),
-                     "messages": [{"type": "text", "text": text}]}).encode(),
-    headers={"Content-Type": "application/json",
-             "Authorization": "Bearer " + os.environ["LINE_CHANNEL_ACCESS_TOKEN"]})
-try:
-    with urllib.request.urlopen(req) as r:
-        print("LINE", r.status)
-except urllib.error.HTTPError as e:
-    sys.exit(f"LINE API 錯誤 {e.code}: {e.read().decode()}")
+if DRY:
+    print(text)
+else:
+    req = urllib.request.Request(
+        "https://api.line.me/v2/bot/message/push",
+        data=json.dumps({"to": os.environ["LINE_USER_ID"].strip(),
+                         "messages": [{"type": "text", "text": text}]}).encode(),
+        headers={"Content-Type": "application/json",
+                 "Authorization": "Bearer " + os.environ["LINE_CHANNEL_ACCESS_TOKEN"].strip()})
+    try:
+        with urllib.request.urlopen(req) as r:
+            print("LINE", r.status)
+    except urllib.error.HTTPError as e:
+        sys.exit(f"LINE API 錯誤 {e.code}: {e.read().decode()}")
 
 stamp = now.strftime("%Y-%m-%d %H:%M")
-for w in pick:
-    w["push_count"] += 1
+for w in pick_new + pick_rev + pick_quick:
+    w["push_count"] = w.get("push_count", 0) + 1
     w["last_pushed"] = stamp
+    w["stage"] = min(w["stage"] + 1, len(INTERVALS))
+    w["next_review"] = add_days(today, INTERVALS[w["stage"] - 1])
 json.dump(words, open(path, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
