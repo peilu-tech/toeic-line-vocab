@@ -32,8 +32,13 @@ today = now.date()
 
 
 def say(w):
-    """發音連結：點開 Google 翻譯，按喇叭即可聽美式發音"""
-    return "https://translate.google.com/?sl=en&tl=zh-TW&op=translate&text=" + urllib.parse.quote(w["english"])
+    """發音連結：單字 → Cambridge 劍橋詞典（真人英/美音）；片語 → Google 翻譯（按喇叭）"""
+    e = w["english"].strip()
+    if " " not in e:
+        slug = e.lower().replace("é", "e")
+        return ("https://dictionary.cambridge.org/zht/" + urllib.parse.quote("詞典/英語-漢語-繁體/")
+                + urllib.parse.quote(slug))
+    return "https://translate.google.com/?sl=en&tl=zh-TW&op=translate&text=" + urllib.parse.quote(e)
 
 
 def head(w):
