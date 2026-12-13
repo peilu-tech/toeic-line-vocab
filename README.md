@@ -10,3 +10,9 @@
 - `batches/`：每批新增的單字（例句皆為原創）
 - `.github/workflows/push.yml`：台灣時間 08/10/12/14/16/18 點自動推播
 - Secrets：`LINE_CHANNEL_ACCESS_TOKEN`、`LINE_USER_ID`
+
+## 帕克多益單字影片（第二個官方帳號）
+- `push_video.py` + `.github/workflows/video.yml`：每晚台灣時間 20:00 群發一集到第二個 LINE 官方帳號（所有好友都收得到）
+- 依播放清單順序；`video/playlist.json` 是清單快取，`video/progress.json` 記錄下一集
+- 只傳 YouTube 連結，不下載影片
+- Secret：`LINE_VIDEO_TOKEN`（第二個官方帳號的 Channel access token）
