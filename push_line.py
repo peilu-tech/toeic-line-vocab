@@ -62,7 +62,11 @@ for w in words:
 
 due = sorted((w for w in words if w["stage"] > 0 and w["next_review"] <= today.isoformat()),
              key=lambda w: (w["next_review"], w["stage"], w["id"]))
-new = sorted((w for w in words if w["stage"] == 0), key=lambda w: w["id"])
+# 新字：各來源（圖片片語、主題單字、每日新增…）輪流出，避免連續好幾天都是同一類
+_groups = {}
+for w in sorted((w for w in words if w["stage"] == 0), key=lambda w: w["id"]):
+    _groups.setdefault(w.get("source", ""), []).append(w)
+new = [w for tup in __import__("itertools").zip_longest(*_groups.values()) for w in tup if w]
 
 TOTAL = NEW_PER_PUSH + REVIEW_PER_PUSH
 if len(due) > BACKLOG_LIMIT:
