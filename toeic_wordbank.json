@@ -10,7 +10,9 @@
   "date_added": "2026-12-13",
   "source": "生活實用表達整理(圖片)",
   "push_count": 1,
-  "last_pushed": "2026-12-13 18:21"
+  "last_pushed": "2026-12-13 18:21",
+  "stage": 1,
+  "next_review": "2026-12-14"
  },
  {
   "id": 2,
@@ -23,7 +25,9 @@
   "date_added": "2026-12-13",
   "source": "生活實用表達整理(圖片)",
   "push_count": 1,
-  "last_pushed": "2026-12-13 18:21"
+  "last_pushed": "2026-12-13 18:21",
+  "stage": 1,
+  "next_review": "2026-12-14"
  },
  {
   "id": 3,
@@ -36,7 +40,9 @@
   "date_added": "2026-12-13",
   "source": "生活實用表達整理(圖片)",
   "push_count": 1,
-  "last_pushed": "2026-12-13 18:21"
+  "last_pushed": "2026-12-13 18:21",
+  "stage": 1,
+  "next_review": "2026-12-14"
  },
  {
   "id": 4,
@@ -49,7 +55,9 @@
   "date_added": "2026-12-13",
   "source": "生活實用表達整理(圖片)",
   "push_count": 1,
-  "last_pushed": "2026-12-13 18:21"
+  "last_pushed": "2026-12-13 18:21",
+  "stage": 1,
+  "next_review": "2026-12-14"
  },
  {
   "id": 5,
@@ -62,7 +70,9 @@
   "date_added": "2026-12-13",
   "source": "生活實用表達整理(圖片)",
   "push_count": 1,
-  "last_pushed": "2026-12-13 18:21"
+  "last_pushed": "2026-12-13 18:21",
+  "stage": 1,
+  "next_review": "2026-12-14"
  },
  {
   "id": 6,
@@ -74,8 +84,10 @@
   "opposite": "turn on",
   "date_added": "2026-12-13",
   "source": "生活實用表達整理(圖片)",
-  "push_count": 0,
-  "last_pushed": ""
+  "push_count": 1,
+  "last_pushed": "2026-12-13 18:26",
+  "stage": 1,
+  "next_review": "2026-12-14"
  },
  {
   "id": 7,
@@ -87,8 +99,10 @@
   "opposite": "take off",
   "date_added": "2026-12-13",
   "source": "生活實用表達整理(圖片)",
-  "push_count": 0,
-  "last_pushed": ""
+  "push_count": 1,
+  "last_pushed": "2026-12-13 18:26",
+  "stage": 1,
+  "next_review": "2026-12-14"
  },
  {
   "id": 8,
@@ -100,8 +114,10 @@
   "opposite": "put on",
   "date_added": "2026-12-13",
   "source": "生活實用表達整理(圖片)",
-  "push_count": 0,
-  "last_pushed": ""
+  "push_count": 1,
+  "last_pushed": "2026-12-13 18:26",
+  "stage": 1,
+  "next_review": "2026-12-14"
  },
  {
   "id": 9,
@@ -113,8 +129,10 @@
   "opposite": "dress down",
   "date_added": "2026-12-13",
   "source": "生活實用表達整理(圖片)",
-  "push_count": 0,
-  "last_pushed": ""
+  "push_count": 1,
+  "last_pushed": "2026-12-13 18:26",
+  "stage": 1,
+  "next_review": "2026-12-14"
  },
  {
   "id": 10,
@@ -126,8 +144,10 @@
   "opposite": "dress up",
   "date_added": "2026-12-13",
   "source": "生活實用表達整理(圖片)",
-  "push_count": 0,
-  "last_pushed": ""
+  "push_count": 1,
+  "last_pushed": "2026-12-13 18:26",
+  "stage": 1,
+  "next_review": "2026-12-14"
  },
  {
   "id": 11,
@@ -139,8 +159,10 @@
   "opposite": "take down",
   "date_added": "2026-12-13",
   "source": "生活實用表達整理(圖片)",
-  "push_count": 0,
-  "last_pushed": ""
+  "push_count": 1,
+  "last_pushed": "2026-12-13 18:26",
+  "stage": 1,
+  "next_review": "2026-12-14"
  },
  {
   "id": 12,
@@ -152,8 +174,10 @@
   "opposite": "put up",
   "date_added": "2026-12-13",
   "source": "生活實用表達整理(圖片)",
-  "push_count": 0,
-  "last_pushed": ""
+  "push_count": 1,
+  "last_pushed": "2026-12-13 18:26",
+  "stage": 1,
+  "next_review": "2026-12-14"
  },
  {
   "id": 13,
@@ -165,8 +189,10 @@
   "opposite": "turn down",
   "date_added": "2026-12-13",
   "source": "生活實用表達整理(圖片)",
-  "push_count": 0,
-  "last_pushed": ""
+  "push_count": 1,
+  "last_pushed": "2026-12-13 18:26",
+  "stage": 1,
+  "next_review": "2026-12-14"
  },
  {
   "id": 14,
@@ -178,8 +204,10 @@
   "opposite": "turn up",
   "date_added": "2026-12-13",
   "source": "生活實用表達整理(圖片)",
-  "push_count": 0,
-  "last_pushed": ""
+  "push_count": 1,
+  "last_pushed": "2026-12-13 18:26",
+  "stage": 1,
+  "next_review": "2026-12-14"
  },
  {
   "id": 15,
@@ -191,8 +219,10 @@
   "opposite": "cool down",
   "date_added": "2026-12-13",
   "source": "生活實用表達整理(圖片)",
-  "push_count": 0,
-  "last_pushed": ""
+  "push_count": 1,
+  "last_pushed": "2026-12-13 18:26",
+  "stage": 1,
+  "next_review": "2026-12-14"
  },
  {
   "id": 16,
@@ -205,7 +235,9 @@
   "date_added": "2026-12-13",
   "source": "生活實用表達整理(圖片)",
   "push_count": 0,
-  "last_pushed": ""
+  "last_pushed": "",
+  "stage": 0,
+  "next_review": ""
  },
  {
   "id": 17,
@@ -218,7 +250,9 @@
   "date_added": "2026-12-13",
   "source": "生活實用表達整理(圖片)",
   "push_count": 0,
-  "last_pushed": ""
+  "last_pushed": "",
+  "stage": 0,
+  "next_review": ""
  },
  {
   "id": 18,
@@ -231,7 +265,9 @@
   "date_added": "2026-12-13",
   "source": "生活實用表達整理(圖片)",
   "push_count": 0,
-  "last_pushed": ""
+  "last_pushed": "",
+  "stage": 0,
+  "next_review": ""
  },
  {
   "id": 19,
@@ -244,7 +280,9 @@
   "date_added": "2026-12-13",
   "source": "生活實用表達整理(圖片)",
   "push_count": 0,
-  "last_pushed": ""
+  "last_pushed": "",
+  "stage": 0,
+  "next_review": ""
  },
  {
   "id": 20,
@@ -257,7 +295,9 @@
   "date_added": "2026-12-13",
   "source": "生活實用表達整理(圖片)",
   "push_count": 0,
-  "last_pushed": ""
+  "last_pushed": "",
+  "stage": 0,
+  "next_review": ""
  },
  {
   "id": 21,
@@ -270,7 +310,9 @@
   "date_added": "2026-12-13",
   "source": "生活實用表達整理(圖片)",
   "push_count": 0,
-  "last_pushed": ""
+  "last_pushed": "",
+  "stage": 0,
+  "next_review": ""
  },
  {
   "id": 22,
@@ -283,7 +325,9 @@
   "date_added": "2026-12-13",
   "source": "生活實用表達整理(圖片)",
   "push_count": 0,
-  "last_pushed": ""
+  "last_pushed": "",
+  "stage": 0,
+  "next_review": ""
  },
  {
   "id": 23,
@@ -296,7 +340,9 @@
   "date_added": "2026-12-13",
   "source": "生活實用表達整理(圖片)",
   "push_count": 0,
-  "last_pushed": ""
+  "last_pushed": "",
+  "stage": 0,
+  "next_review": ""
  },
  {
   "id": 24,
@@ -309,7 +355,9 @@
   "date_added": "2026-12-13",
   "source": "生活實用表達整理(圖片)",
   "push_count": 0,
-  "last_pushed": ""
+  "last_pushed": "",
+  "stage": 0,
+  "next_review": ""
  },
  {
   "id": 25,
@@ -322,7 +370,9 @@
   "date_added": "2026-12-13",
   "source": "生活實用表達整理(圖片)",
   "push_count": 0,
-  "last_pushed": ""
+  "last_pushed": "",
+  "stage": 0,
+  "next_review": ""
  },
  {
   "id": 26,
@@ -335,7 +385,9 @@
   "date_added": "2026-12-13",
   "source": "生活實用表達整理(圖片)",
   "push_count": 0,
-  "last_pushed": ""
+  "last_pushed": "",
+  "stage": 0,
+  "next_review": ""
  },
  {
   "id": 27,
@@ -348,7 +400,9 @@
   "date_added": "2026-12-13",
   "source": "生活實用表達整理(圖片)",
   "push_count": 0,
-  "last_pushed": ""
+  "last_pushed": "",
+  "stage": 0,
+  "next_review": ""
  },
  {
   "id": 28,
@@ -361,7 +415,9 @@
   "date_added": "2026-12-13",
   "source": "生活實用表達整理(圖片)",
   "push_count": 0,
-  "last_pushed": ""
+  "last_pushed": "",
+  "stage": 0,
+  "next_review": ""
  },
  {
   "id": 29,
@@ -374,7 +430,9 @@
   "date_added": "2026-12-13",
   "source": "生活實用表達整理(圖片)",
   "push_count": 0,
-  "last_pushed": ""
+  "last_pushed": "",
+  "stage": 0,
+  "next_review": ""
  },
  {
   "id": 30,
@@ -387,7 +445,9 @@
   "date_added": "2026-12-13",
   "source": "生活實用表達整理(圖片)",
   "push_count": 0,
-  "last_pushed": ""
+  "last_pushed": "",
+  "stage": 0,
+  "next_review": ""
  },
  {
   "id": 31,
@@ -400,7 +460,9 @@
   "date_added": "2026-12-13",
   "source": "生活實用表達整理(圖片)",
   "push_count": 0,
-  "last_pushed": ""
+  "last_pushed": "",
+  "stage": 0,
+  "next_review": ""
  },
  {
   "id": 32,
@@ -413,7 +475,9 @@
   "date_added": "2026-12-13",
   "source": "生活實用表達整理(圖片)",
   "push_count": 0,
-  "last_pushed": ""
+  "last_pushed": "",
+  "stage": 0,
+  "next_review": ""
  },
  {
   "id": 33,
@@ -426,7 +490,9 @@
   "date_added": "2026-12-13",
   "source": "生活實用表達整理(圖片)",
   "push_count": 0,
-  "last_pushed": ""
+  "last_pushed": "",
+  "stage": 0,
+  "next_review": ""
  },
  {
   "id": 34,
@@ -439,7 +505,9 @@
   "date_added": "2026-12-13",
   "source": "生活實用表達整理(圖片)",
   "push_count": 0,
-  "last_pushed": ""
+  "last_pushed": "",
+  "stage": 0,
+  "next_review": ""
  },
  {
   "id": 35,
@@ -452,7 +520,9 @@
   "date_added": "2026-12-13",
   "source": "生活實用表達整理(圖片)",
   "push_count": 0,
-  "last_pushed": ""
+  "last_pushed": "",
+  "stage": 0,
+  "next_review": ""
  },
  {
   "id": 36,
@@ -465,7 +535,9 @@
   "date_added": "2026-12-13",
   "source": "生活實用表達整理(圖片)",
   "push_count": 0,
-  "last_pushed": ""
+  "last_pushed": "",
+  "stage": 0,
+  "next_review": ""
  },
  {
   "id": 37,
@@ -478,7 +550,9 @@
   "date_added": "2026-12-13",
   "source": "生活實用表達整理(圖片)",
   "push_count": 0,
-  "last_pushed": ""
+  "last_pushed": "",
+  "stage": 0,
+  "next_review": ""
  },
  {
   "id": 38,
@@ -491,7 +565,9 @@
   "date_added": "2026-12-13",
   "source": "生活實用表達整理(圖片)",
   "push_count": 0,
-  "last_pushed": ""
+  "last_pushed": "",
+  "stage": 0,
+  "next_review": ""
  },
  {
   "id": 39,
@@ -504,7 +580,9 @@
   "date_added": "2026-12-13",
   "source": "生活實用表達整理(圖片)",
   "push_count": 0,
-  "last_pushed": ""
+  "last_pushed": "",
+  "stage": 0,
+  "next_review": ""
  },
  {
   "id": 40,
@@ -517,7 +595,9 @@
   "date_added": "2026-12-13",
   "source": "生活實用表達整理(圖片)",
   "push_count": 0,
-  "last_pushed": ""
+  "last_pushed": "",
+  "stage": 0,
+  "next_review": ""
  },
  {
   "id": 41,
@@ -530,7 +610,9 @@
   "date_added": "2026-12-13",
   "source": "生活實用表達整理(圖片)",
   "push_count": 0,
-  "last_pushed": ""
+  "last_pushed": "",
+  "stage": 0,
+  "next_review": ""
  },
  {
   "id": 42,
@@ -543,7 +625,9 @@
   "date_added": "2026-12-13",
   "source": "生活實用表達整理(圖片)",
   "push_count": 0,
-  "last_pushed": ""
+  "last_pushed": "",
+  "stage": 0,
+  "next_review": ""
  },
  {
   "id": 43,
@@ -556,7 +640,9 @@
   "date_added": "2026-12-13",
   "source": "生活實用表達整理(圖片)",
   "push_count": 0,
-  "last_pushed": ""
+  "last_pushed": "",
+  "stage": 0,
+  "next_review": ""
  },
  {
   "id": 44,
@@ -569,7 +655,9 @@
   "date_added": "2026-12-13",
   "source": "生活實用表達整理(圖片)",
   "push_count": 0,
-  "last_pushed": ""
+  "last_pushed": "",
+  "stage": 0,
+  "next_review": ""
  },
  {
   "id": 45,
@@ -582,7 +670,9 @@
   "date_added": "2026-12-13",
   "source": "生活實用表達整理(圖片)",
   "push_count": 0,
-  "last_pushed": ""
+  "last_pushed": "",
+  "stage": 0,
+  "next_review": ""
  },
  {
   "id": 46,
@@ -595,7 +685,9 @@
   "date_added": "2026-12-13",
   "source": "生活實用表達整理(圖片)",
   "push_count": 0,
-  "last_pushed": ""
+  "last_pushed": "",
+  "stage": 0,
+  "next_review": ""
  },
  {
   "id": 47,
@@ -608,7 +700,9 @@
   "date_added": "2026-12-13",
   "source": "生活實用表達整理(圖片)",
   "push_count": 0,
-  "last_pushed": ""
+  "last_pushed": "",
+  "stage": 0,
+  "next_review": ""
  },
  {
   "id": 48,
@@ -621,7 +715,9 @@
   "date_added": "2026-12-13",
   "source": "生活實用表達整理(圖片)",
   "push_count": 0,
-  "last_pushed": ""
+  "last_pushed": "",
+  "stage": 0,
+  "next_review": ""
  },
  {
   "id": 49,
@@ -634,7 +730,9 @@
   "date_added": "2026-12-13",
   "source": "生活實用表達整理(圖片)",
   "push_count": 0,
-  "last_pushed": ""
+  "last_pushed": "",
+  "stage": 0,
+  "next_review": ""
  },
  {
   "id": 50,
@@ -647,7 +745,9 @@
   "date_added": "2026-12-13",
   "source": "生活實用表達整理(圖片)",
   "push_count": 0,
-  "last_pushed": ""
+  "last_pushed": "",
+  "stage": 0,
+  "next_review": ""
  },
  {
   "id": 51,
@@ -660,7 +760,9 @@
   "date_added": "2026-12-13",
   "source": "生活實用表達整理(圖片)",
   "push_count": 0,
-  "last_pushed": ""
+  "last_pushed": "",
+  "stage": 0,
+  "next_review": ""
  },
  {
   "id": 52,
@@ -673,7 +775,9 @@
   "date_added": "2026-12-13",
   "source": "生活實用表達整理(圖片)",
   "push_count": 0,
-  "last_pushed": ""
+  "last_pushed": "",
+  "stage": 0,
+  "next_review": ""
  },
  {
   "id": 53,
@@ -686,7 +790,9 @@
   "date_added": "2026-12-13",
   "source": "生活實用表達整理(圖片)",
   "push_count": 0,
-  "last_pushed": ""
+  "last_pushed": "",
+  "stage": 0,
+  "next_review": ""
  },
  {
   "id": 54,
@@ -699,7 +805,9 @@
   "date_added": "2026-12-13",
   "source": "生活實用表達整理(圖片)",
   "push_count": 0,
-  "last_pushed": ""
+  "last_pushed": "",
+  "stage": 0,
+  "next_review": ""
  },
  {
   "id": 55,
@@ -712,7 +820,9 @@
   "date_added": "2026-12-13",
   "source": "生活實用表達整理(圖片)",
   "push_count": 0,
-  "last_pushed": ""
+  "last_pushed": "",
+  "stage": 0,
+  "next_review": ""
  },
  {
   "id": 56,
@@ -725,7 +835,9 @@
   "date_added": "2026-12-13",
   "source": "生活實用表達整理(圖片)",
   "push_count": 0,
-  "last_pushed": ""
+  "last_pushed": "",
+  "stage": 0,
+  "next_review": ""
  },
  {
   "id": 57,
@@ -738,7 +850,9 @@
   "date_added": "2026-12-13",
   "source": "生活實用表達整理(圖片)",
   "push_count": 0,
-  "last_pushed": ""
+  "last_pushed": "",
+  "stage": 0,
+  "next_review": ""
  },
  {
   "id": 58,
@@ -751,7 +865,9 @@
   "date_added": "2026-12-13",
   "source": "生活實用表達整理(圖片)",
   "push_count": 0,
-  "last_pushed": ""
+  "last_pushed": "",
+  "stage": 0,
+  "next_review": ""
  },
  {
   "id": 59,
@@ -764,7 +880,9 @@
   "date_added": "2026-12-13",
   "source": "生活實用表達整理(圖片)",
   "push_count": 0,
-  "last_pushed": ""
+  "last_pushed": "",
+  "stage": 0,
+  "next_review": ""
  },
  {
   "id": 60,
@@ -777,7 +895,9 @@
   "date_added": "2026-12-13",
   "source": "生活實用表達整理(圖片)",
   "push_count": 0,
-  "last_pushed": ""
+  "last_pushed": "",
+  "stage": 0,
+  "next_review": ""
  },
  {
   "id": 61,
@@ -790,7 +910,9 @@
   "date_added": "2026-12-13",
   "source": "生活實用表達整理(圖片)",
   "push_count": 0,
-  "last_pushed": ""
+  "last_pushed": "",
+  "stage": 0,
+  "next_review": ""
  },
  {
   "id": 62,
@@ -803,7 +925,9 @@
   "date_added": "2026-12-13",
   "source": "生活實用表達整理(圖片)",
   "push_count": 0,
-  "last_pushed": ""
+  "last_pushed": "",
+  "stage": 0,
+  "next_review": ""
  },
  {
   "id": 63,
@@ -816,7 +940,9 @@
   "date_added": "2026-12-13",
   "source": "生活實用表達整理(圖片)",
   "push_count": 0,
-  "last_pushed": ""
+  "last_pushed": "",
+  "stage": 0,
+  "next_review": ""
  },
  {
   "id": 64,
@@ -829,7 +955,9 @@
   "date_added": "2026-12-13",
   "source": "生活實用表達整理(圖片)",
   "push_count": 0,
-  "last_pushed": ""
+  "last_pushed": "",
+  "stage": 0,
+  "next_review": ""
  },
  {
   "id": 65,
@@ -842,7 +970,9 @@
   "date_added": "2026-12-13",
   "source": "生活實用表達整理(圖片)",
   "push_count": 0,
-  "last_pushed": ""
+  "last_pushed": "",
+  "stage": 0,
+  "next_review": ""
  },
  {
   "id": 66,
@@ -855,7 +985,9 @@
   "date_added": "2026-12-13",
   "source": "生活實用表達整理(圖片)",
   "push_count": 0,
-  "last_pushed": ""
+  "last_pushed": "",
+  "stage": 0,
+  "next_review": ""
  },
  {
   "id": 67,
@@ -868,7 +1000,9 @@
   "date_added": "2026-12-13",
   "source": "生活實用表達整理(圖片)",
   "push_count": 0,
-  "last_pushed": ""
+  "last_pushed": "",
+  "stage": 0,
+  "next_review": ""
  },
  {
   "id": 68,
@@ -881,7 +1015,9 @@
   "date_added": "2026-12-13",
   "source": "生活實用表達整理(圖片)",
   "push_count": 0,
-  "last_pushed": ""
+  "last_pushed": "",
+  "stage": 0,
+  "next_review": ""
  },
  {
   "id": 69,
@@ -894,7 +1030,9 @@
   "date_added": "2026-12-13",
   "source": "生活實用表達整理(圖片)",
   "push_count": 0,
-  "last_pushed": ""
+  "last_pushed": "",
+  "stage": 0,
+  "next_review": ""
  },
  {
   "id": 70,
@@ -907,7 +1045,9 @@
   "date_added": "2026-12-13",
   "source": "生活實用表達整理(圖片)",
   "push_count": 0,
-  "last_pushed": ""
+  "last_pushed": "",
+  "stage": 0,
+  "next_review": ""
  },
  {
   "id": 71,
@@ -920,7 +1060,9 @@
   "date_added": "2026-12-13",
   "source": "生活實用表達整理(圖片)",
   "push_count": 0,
-  "last_pushed": ""
+  "last_pushed": "",
+  "stage": 0,
+  "next_review": ""
  },
  {
   "id": 72,
@@ -933,7 +1075,9 @@
   "date_added": "2026-12-13",
   "source": "生活實用表達整理(圖片)",
   "push_count": 0,
-  "last_pushed": ""
+  "last_pushed": "",
+  "stage": 0,
+  "next_review": ""
  },
  {
   "id": 73,
@@ -946,7 +1090,9 @@
   "date_added": "2026-12-13",
   "source": "生活實用表達整理(圖片)",
   "push_count": 0,
-  "last_pushed": ""
+  "last_pushed": "",
+  "stage": 0,
+  "next_review": ""
  },
  {
   "id": 74,
@@ -959,7 +1105,9 @@
   "date_added": "2026-12-13",
   "source": "生活實用表達整理(圖片)",
   "push_count": 0,
-  "last_pushed": ""
+  "last_pushed": "",
+  "stage": 0,
+  "next_review": ""
  },
  {
   "id": 75,
@@ -972,7 +1120,9 @@
   "date_added": "2026-12-13",
   "source": "生活實用表達整理(圖片)",
   "push_count": 0,
-  "last_pushed": ""
+  "last_pushed": "",
+  "stage": 0,
+  "next_review": ""
  },
  {
   "id": 76,
@@ -985,7 +1135,9 @@
   "date_added": "2026-12-13",
   "source": "生活實用表達整理(圖片)",
   "push_count": 0,
-  "last_pushed": ""
+  "last_pushed": "",
+  "stage": 0,
+  "next_review": ""
  },
  {
   "id": 77,
@@ -998,7 +1150,9 @@
   "date_added": "2026-12-13",
   "source": "生活實用表達整理(圖片)",
   "push_count": 0,
-  "last_pushed": ""
+  "last_pushed": "",
+  "stage": 0,
+  "next_review": ""
  },
  {
   "id": 78,
@@ -1011,7 +1165,9 @@
   "date_added": "2026-12-13",
   "source": "生活實用表達整理(圖片)",
   "push_count": 0,
-  "last_pushed": ""
+  "last_pushed": "",
+  "stage": 0,
+  "next_review": ""
  },
  {
   "id": 79,
@@ -1024,7 +1180,9 @@
   "date_added": "2026-12-13",
   "source": "生活實用表達整理(圖片)",
   "push_count": 0,
-  "last_pushed": ""
+  "last_pushed": "",
+  "stage": 0,
+  "next_review": ""
  },
  {
   "id": 80,
@@ -1037,7 +1195,9 @@
   "date_added": "2026-12-13",
   "source": "生活實用表達整理(圖片)",
   "push_count": 0,
-  "last_pushed": ""
+  "last_pushed": "",
+  "stage": 0,
+  "next_review": ""
  },
  {
   "id": 81,
