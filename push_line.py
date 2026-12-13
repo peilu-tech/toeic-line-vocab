@@ -2,10 +2,13 @@
 環境變數：LINE_CHANNEL_ACCESS_TOKEN、LINE_USER_ID、(選填) WORDS_PER_PUSH，預設 5
 用法：python push_line.py toeic_wordbank.json
 """
-import json, os, sys, urllib.request
+import json, os, sys, urllib.request, urllib.error
 from datetime import datetime, timezone, timedelta
 
 TW = timezone(timedelta(hours=8))
+for k in ("LINE_CHANNEL_ACCESS_TOKEN", "LINE_USER_ID"):
+    if not os.environ.get(k, "").strip():
+        sys.exit(f"缺少 GitHub Secret：{k}（請到 Settings → Secrets → Actions 新增）")
 path = sys.argv[1] if len(sys.argv) > 1 else "toeic_wordbank.json"
 n = int(os.environ.get("WORDS_PER_PUSH", "5"))
 words = json.load(open(path, encoding="utf-8"))
@@ -20,12 +23,15 @@ text = "\n".join(lines)[:4900]
 
 req = urllib.request.Request(
     "https://api.line.me/v2/bot/message/push",
-    data=json.dumps({"to": os.environ["LINE_USER_ID"],
+    data=json.dumps({"to": os.environ["LINE_USER_ID"].strip(),
                      "messages": [{"type": "text", "text": text}]}).encode(),
     headers={"Content-Type": "application/json",
              "Authorization": "Bearer " + os.environ["LINE_CHANNEL_ACCESS_TOKEN"]})
-with urllib.request.urlopen(req) as r:
-    print("LINE", r.status)
+try:
+    with urllib.request.urlopen(req) as r:
+        print("LINE", r.status)
+except urllib.error.HTTPError as e:
+    sys.exit(f"LINE API 錯誤 {e.code}: {e.read().decode()}")
 
 stamp = now.strftime("%Y-%m-%d %H:%M")
 for w in pick:
