@@ -1,6 +1,7 @@
 # TOEIC 860 單字庫 + LINE 推播
 
 - `toeic_wordbank.json`：單字庫主檔（目標 7000 字），含複習輪數 `stage` 與下次複習日 `next_review`
+- `kk.py`：用 CMU 發音字典自動產生 KK 音標（需 `pip install cmudict`）
 - `toeic_wordbank.xlsx`：同內容的表格版（由 add_words.py 產生）
 - `push_line.py`：每次推播 10 字＝6 新字＋4 到期複習（完整例句），另附最多 15 個「快速複習」
   - 間隔複習：1 → 3 → 7 → 14 → 30 → 60 天

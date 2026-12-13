@@ -8,7 +8,7 @@
 環境變數：LINE_CHANNEL_ACCESS_TOKEN、LINE_USER_ID
 用法：python push_line.py toeic_wordbank.json
 """
-import json, os, sys, urllib.request, urllib.error
+import json, os, sys, urllib.request, urllib.error, urllib.parse
 from datetime import datetime, timezone, timedelta
 
 INTERVALS = [1, 3, 7, 14, 30, 60]          # 天
@@ -29,6 +29,15 @@ path = sys.argv[1] if len(sys.argv) > 1 else "toeic_wordbank.json"
 words = json.load(open(path, encoding="utf-8"))
 now = datetime.now(TW)
 today = now.date()
+
+
+def say(w):
+    """發音連結：點開 Google 翻譯，按喇叭即可聽美式發音"""
+    return "https://translate.google.com/?sl=en&tl=zh-TW&op=translate&text=" + urllib.parse.quote(w["english"])
+
+
+def head(w):
+    return f"{w['english']} {w.get('kk', '')}".rstrip()
 
 
 def add_days(d, n):
@@ -68,16 +77,16 @@ lines = [f"📚 多益 860｜{now:%m/%d %H:%M}",
 if pick_new:
     lines.append("\n🆕 新字")
     for w in pick_new:
-        lines.append(f"\n🔹 {w['english']}｜{w['chinese']}\n例：{w['example']}\n譯：{w['example_zh']}\n情境：{w['topic']}"
+        lines.append(f"\n🔹 {head(w)}\n{w['chinese']}\n🔊 {say(w)}\n例：{w['example']}\n譯：{w['example_zh']}\n情境：{w['topic']}"
                      + (f"｜相關：{w['opposite']}" if w.get("opposite") else ""))
 if pick_rev:
     lines.append("\n🔁 複習（先想中文再往下看）")
     for w in pick_rev:
-        lines.append(f"\n🔸 {w['english']}（第 {w['stage']} 輪）\n→ {w['chinese']}\n例：{w['example']}")
+        lines.append(f"\n🔸 {head(w)}（第 {w['stage']} 輪）\n🔊 {say(w)}\n→ {w['chinese']}\n例：{w['example']}")
 if pick_quick:
     lines.append("\n⚡ 快速複習")
     for w in pick_quick:
-        lines.append(f"・{w['english']}｜{w['chinese']}")
+        lines.append(f"・{head(w)}｜{w['chinese']}")
 text = "\n".join(lines)[:4900]
 
 if DRY:
