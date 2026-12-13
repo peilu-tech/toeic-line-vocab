@@ -2,6 +2,11 @@
 import re
 try:
     import cmudict
+except ImportError:                      # 沒裝就自動安裝
+    import subprocess, sys
+    subprocess.run([sys.executable, "-m", "pip", "install", "-q", "cmudict"], check=False)
+try:
+    import cmudict
     _D = cmudict.dict()
 except Exception:
     _D = {}
