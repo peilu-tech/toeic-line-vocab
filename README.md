@@ -8,5 +8,5 @@
   - 待複習超過 80 個時，新字減為 3 個
 - `add_words.py batches/xxx.tsv`：把新批次併入單字庫（重複自動略過）
 - `batches/`：每批新增的單字（例句皆為原創）
-- `.github/workflows/push.yml`：台灣時間 08/10/12/14/16/18 點自動推播
+- `.github/workflows/push.yml`：由 cron-job.org 於台灣時間 08/10/12/14/16/18 點 05 分以 repository_dispatch (push-words) 觸發
 - Secrets：`LINE_CHANNEL_ACCESS_TOKEN`、`LINE_USER_ID`
