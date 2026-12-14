@@ -27,13 +27,19 @@ if not DRY:
 
 # 排程若被 GitHub 延遲到晚上 21 點後或早上 7 點前，就跳過這次（手動觸發不受限）
 _h = datetime.now(TW).hour
-if os.environ.get("GITHUB_EVENT") == "schedule" and not (7 <= _h < 21):
+if os.environ.get("GITHUB_EVENT") in ("schedule", "repository_dispatch") and not (7 <= _h < 21):
     print(f"安靜時段 {_h} 點，跳過"); sys.exit(0)
 
 path = sys.argv[1] if len(sys.argv) > 1 else "toeic_wordbank.json"
 words = json.load(open(path, encoding="utf-8"))
 now = datetime.now(TW)
 today = now.date()
+
+# 防重複：排程／外部觸發時，若 50 分鐘內已推過就跳過（手動觸發不受限）
+if os.environ.get("GITHUB_EVENT") in ("schedule", "repository_dispatch"):
+    _last = max((w.get("last_pushed") or "" for w in words), default="")
+    if _last and now - datetime.strptime(_last, "%Y-%m-%d %H:%M").replace(tzinfo=TW) < timedelta(minutes=50):
+        print(f"{_last} 剛推過，跳過"); sys.exit(0)
 
 
 def say(w):
