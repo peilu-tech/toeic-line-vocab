@@ -6754,7 +6754,7 @@
  {
   "id": 423,
   "english": "V + Ving (admit, deny, avoid, consider, discuss, dislike)",
-  "chinese": "(句型) 動詞 + V-ing（動名詞當受詞，不接 to V）。【結構】S + admit/deny/avoid/consider/discuss/dislike + V-ing。【常考動詞】admit 承認、deny 否認、avoid 避免、consider 考慮、discuss 討論、dislike 不喜歡、enjoy 喜歡、finish 完成、mind 介意、suggest/recommend 建議、postpone/delay 延後、quit 停止、practice 練習、keep 持續、risk 冒險。【考點】①選項出現 to V 與 V-ing 時選 V-ing ②否定用 not + V-ing（avoid not being late）③被動用 being + p.p.（He denied being told）。比較：decide/plan/hope/agree/refuse + to V。",
+  "chinese": "(句型) 動詞 + V-ing（動名詞當受詞，不接 to V）。【結構】S + admit/deny/avoid/consider/discuss/dislike + V-ing。【常考動詞】admit 承認、deny 否認、avoid 避免、consider 考慮、discuss 討論、dislike 不喜歡、enjoy 喜歡、finish 完成、mind 介意、suggest/recommend 建議、postpone/delay 延後、quit 停止、practice 練習、keep 持續、risk 冒險。【考點】①選項出現 to V 與 V-ing 時選 V-ing ②否定用 not + V-ing（avoid not being late）③被動用 being + p.p.（He denied being told）。比較：decide/plan/hope/agree/refuse + to V。【多益例句】①The CEO denied knowing about the merger.（執行長否認知道合併的事。）②Please avoid using your phone during the presentation.（簡報時請避免使用手機。）③We are considering opening a branch in Osaka.（我們正考慮在大阪開分店。）④Would you mind sending me the file again?（你介意再寄一次檔案給我嗎？）",
   "example": "The manager is considering hiring two more engineers, but we should avoid making any promises yet.",
   "example_zh": "經理正考慮再僱兩位工程師，但我們先別做任何承諾。",
   "topic": "已學過/文法句型",
@@ -6850,7 +6850,7 @@
  {
   "id": 429,
   "english": "since / ever since",
-  "chinese": "(句型) 現在完成式 + since/ever since + 過去式／時間點。【結構】S + has/have + p.p. ~ since + S + 過去式（或 since + 時間點，如 since 2020）。【考點】①主要子句用現在完成式 has/have + p.p.（持續到現在）②since 後面接過去式子句或過去時間點 ③ever since 強調「從那時一直到現在」，也可單獨放句尾當副詞。注意：for + 一段時間（for three years），since + 起點。",
+  "chinese": "(句型) 現在完成式 + since/ever since + 過去式／時間點。【結構】S + has/have + p.p. ~ since + S + 過去式（或 since + 時間點，如 since 2020）。【考點】①主要子句用現在完成式 has/have + p.p.（持續到現在）②since 後面接過去式子句或過去時間點 ③ever since 強調「從那時一直到現在」，也可單獨放句尾當副詞。注意：for + 一段時間（for three years），since + 起點。【多益例句】①Mr. Wu has worked here since 2018.（吳先生從 2018 年起就在這裡工作。）②Sales have doubled since we lowered our prices.（自從降價後，銷售已翻倍。）③The café has been popular ever since it opened.（這家咖啡廳自開幕以來一直很受歡迎。）④She has managed the team for five years.（她管理這個團隊五年了。〔for + 一段時間〕）",
   "example": "Sales have increased steadily since we launched the new website, and we have hired ten more staff ever since.",
   "example_zh": "自從我們推出新網站，銷售就穩定成長，從那時起我們又僱了十位員工。",
   "topic": "已學過/文法句型",
@@ -7218,7 +7218,7 @@
  {
   "id": 452,
   "english": "片語 + Ving (devote oneself to / be devoted to / be dedicated to / be committed to)",
-  "chinese": "(句型) 致力於…＋V-ing。【結構】S + devote oneself to / be devoted to / be dedicated to / be committed to + N 或 V-ing。【考點】這裡的 to 是「介系詞」不是不定詞，後面一定接名詞或動名詞（V-ing），不能接原形動詞。✗ committed to provide → ✓ committed to providing。【同類 to + V-ing】look forward to、be used to（習慣於）、object to、contribute to、when it comes to、in addition to。",
+  "chinese": "(句型) 致力於…＋V-ing。【結構】S + devote oneself to / be devoted to / be dedicated to / be committed to + N 或 V-ing。【考點】這裡的 to 是「介系詞」不是不定詞，後面一定接名詞或動名詞（V-ing），不能接原形動詞。✗ committed to provide → ✓ committed to providing。【同類 to + V-ing】look forward to、be used to（習慣於）、object to、contribute to、when it comes to、in addition to。【多益例句】①We are committed to reducing our carbon emissions.（我們致力於減少碳排放。）②Dr. Lin has devoted herself to developing new vaccines.（林博士致力於研發新疫苗。）③The foundation is dedicated to improving children's education.（該基金會致力於改善兒童教育。）④We look forward to meeting you at the trade show.（期待在商展與您見面。）",
   "example": "Our company is committed to providing fast service, and our staff are dedicated to solving every customer's problem.",
   "example_zh": "本公司致力於提供快速服務，員工也致力於解決每位顧客的問題。",
   "topic": "已學過/文法句型",
@@ -7250,7 +7250,7 @@
  {
   "id": 454,
   "english": "lose / lost / lost",
-  "chinese": "(句型) 動詞三態 lose（原形）→ lost（過去式）→ lost（過去分詞）（筆記原寫 lost→lost→lost，原形應為 lose）。【用法】①lose 遺失、失去、輸 ②lost 也可當形容詞「迷路的；遺失的」（get lost、a lost wallet、lost and found 失物招領）。【考點】現在完成式 have lost；被動 be lost；別和 loose（鬆的）、loss（n. 損失）混淆：make a loss 虧損。",
+  "chinese": "(句型) 動詞三態 lose（原形）→ lost（過去式）→ lost（過去分詞）（筆記原寫 lost→lost→lost，原形應為 lose）。【用法】①lose 遺失、失去、輸 ②lost 也可當形容詞「迷路的；遺失的」（get lost、a lost wallet、lost and found 失物招領）。【考點】現在完成式 have lost；被動 be lost；別和 loose（鬆的）、loss（n. 損失）混淆：make a loss 虧損。【多益例句】①Please don't lose your parking ticket.（請不要遺失停車券。）②The company lost money in the first quarter.（公司第一季虧損。）③We have lost contact with the supplier.（我們和供應商失聯了。）④Lost items can be claimed at the front desk.（遺失物品可到櫃台領取。）",
   "example": "The company lost two major clients last year, and a lost laptop was handed in at the lost and found.",
   "example_zh": "公司去年失去兩大客戶，另外有一台遺失的筆電被送到失物招領處。",
   "topic": "已學過/文法句型",
@@ -7314,7 +7314,7 @@
  {
   "id": 458,
   "english": "It's + 必要的/重要的/迫切的/最好的 + that + S + V原",
-  "chinese": "(句型) 假設語氣：It is + 必要/重要/迫切/最好 的形容詞 + that + S + (should) + 原形動詞。【主動】It's + adj. + that + S + V原（不論主詞人稱，動詞一律用原形，不加 s/ed）。【被動】It's + adj. + that + S + be + Vpp（筆記原寫 S + Vpp，記得要有原形 be）。【形容詞】必要的 = imperative, essential, necessary, mandatory；重要的 = vital, crucial, important, paramount, critical；迫切的 = urgent；最好的 = advisable, best（筆記原寫 better，多益較常見 It is advisable / best that…）。【考點】選項出現 submits / submitted / submit 時選原形 submit；should 可省略。",
+  "chinese": "(句型) 假設語氣：It is + 必要/重要/迫切/最好 的形容詞 + that + S + (should) + 原形動詞。【主動】It's + adj. + that + S + V原（不論主詞人稱，動詞一律用原形，不加 s/ed）。【被動】It's + adj. + that + S + be + Vpp（筆記原寫 S + Vpp，記得要有原形 be）。【形容詞】必要的 = imperative, essential, necessary, mandatory；重要的 = vital, crucial, important, paramount, critical；迫切的 = urgent；最好的 = advisable, best（筆記原寫 better，多益較常見 It is advisable / best that…）。【考點】選項出現 submits / submitted / submit 時選原形 submit；should 可省略。【多益例句】①It is essential that all staff attend the safety training.（全體員工都必須參加安全訓練。）②It is imperative that the report be submitted by Monday.（報告務必在週一前繳交。〔被動〕）③It is important that each visitor wear a badge.（每位訪客都必須配戴識別證。）④It is advisable that you book your hotel early.（建議您及早訂飯店。）",
   "example": "It is essential that every employee submit the form by Friday, and it is urgent that the contract be signed today.",
   "example_zh": "每位員工都必須在週五前繳交表格，而且合約今天就要簽好，非常緊急。",
   "topic": "已學過/文法句型",
@@ -7730,7 +7730,7 @@
  {
   "id": 484,
   "english": "If = suppose / presume / assume / provided",
-  "chinese": "(句型) 「如果、假設」的替代連接詞。【結構】Suppose (that) / Supposing (that) / Assuming (that) / Provided (that) / Providing (that) + S + V, S + will/can + V。【用法】①provided/providing (that) = 只要、在…條件下（= as long as, on condition that），多益最常考 ②suppose/supposing = 假設、萬一（常放句首提問：Suppose it rains, what will we do?）③assuming (that) = 假定…的話 ④presume 多當動詞「推定、認為」，較少當連接詞，較常用 assuming。【考點】選項出現 provided / providing / unless / although 時，句意是「只要/如果」就選 provided (that)；unless = if not。",
+  "chinese": "(句型) 「如果、假設」的替代連接詞。【結構】Suppose (that) / Supposing (that) / Assuming (that) / Provided (that) / Providing (that) + S + V, S + will/can + V。【用法】①provided/providing (that) = 只要、在…條件下（= as long as, on condition that），多益最常考 ②suppose/supposing = 假設、萬一（常放句首提問：Suppose it rains, what will we do?）③assuming (that) = 假定…的話 ④presume 多當動詞「推定、認為」，較少當連接詞，較常用 assuming。【考點】選項出現 provided / providing / unless / although 時，句意是「只要/如果」就選 provided (that)；unless = if not。【多益例句】①You can work from home provided that you finish your tasks on time.（只要準時完成工作，你就可以在家上班。）②Assuming the weather is good, the picnic will be held on Saturday.（假設天氣好，野餐將於週六舉行。）③Suppose the client cancels the order, what should we do?（假如客戶取消訂單，我們該怎麼辦？）④We will not ship the goods unless payment is received.（除非收到款項，否則我們不出貨。）",
   "example": "Provided that the budget is approved, we will hire two more designers; assuming the shipment arrives on time, the launch will go ahead.",
   "example_zh": "只要預算通過，我們就再僱兩位設計師；假如貨準時送到，發表會就照常舉行。",
   "topic": "已學過/文法句型",
@@ -7746,7 +7746,7 @@
  {
   "id": 485,
   "english": "S + have/has + problems/trouble/difficulty/a hard time/a good time + Ving",
-  "chinese": "(句型) have + N + V-ing：做某事有困難／很愉快。【結構】S + have/has + problems / trouble / difficulty / a hard time / a good time + (in) + V-ing。【考點】①後面接 V-ing，不接 to V（✗ have trouble to find → ✓ have trouble finding）②(in) 可省略 ③trouble、difficulty 常用不可數單數（have trouble / have difficulty），problems 用複數 ④同類：spend + 時間/金錢 + V-ing、be busy + V-ing、There is no point + V-ing。（截圖另一張「have + N + Ving」為同一句型）",
+  "chinese": "(句型) have + N + V-ing：做某事有困難／很愉快。【結構】S + have/has + problems / trouble / difficulty / a hard time / a good time + (in) + V-ing。【考點】①後面接 V-ing，不接 to V（✗ have trouble to find → ✓ have trouble finding）②(in) 可省略 ③trouble、difficulty 常用不可數單數（have trouble / have difficulty），problems 用複數 ④同類：spend + 時間/金錢 + V-ing、be busy + V-ing、There is no point + V-ing。（截圖另一張「have + N + Ving」為同一句型）【多益例句】①Some customers have trouble logging in to the new website.（有些顧客登入新網站有困難。）②We had difficulty finding a venue for the conference.（我們找會議場地遇到困難。）③The interns had a good time visiting the factory.（實習生參觀工廠玩得很愉快。）④Many drivers have a hard time parking downtown.（許多駕駛在市區停車很辛苦。）",
   "example": "Many new employees have difficulty using the old software, but they had a good time attending the training.",
   "example_zh": "許多新員工在使用舊軟體時有困難，但他們參加培訓時很愉快。",
   "topic": "已學過/文法句型",
@@ -7826,7 +7826,7 @@
  {
   "id": 490,
   "english": "所有格：主格 > 受格 > 所有格 > 所有格代名詞 > 反身代名詞",
-  "chinese": "(句型) 代名詞五格。【表】I / me / my / mine / myself；you / you / your / yours / yourself(yourselves)；he / him / his / his / himself；she / her / her / hers / herself；it / it / its / — / itself；we / us / our / ours / ourselves；they / them / their / theirs / themselves。【考點】①名詞前用所有格（their office）②所有格代名詞 = 所有格 + 名詞，後面不再接名詞（The idea was hers.）③反身代名詞：主詞和受詞同一人（introduce yourself），或 by oneself 獨自、on one's own ④its（它的）≠ it's（it is）。",
+  "chinese": "(句型) 代名詞五格。【表】I / me / my / mine / myself；you / you / your / yours / yourself(yourselves)；he / him / his / his / himself；she / her / her / hers / herself；it / it / its / — / itself；we / us / our / ours / ourselves；they / them / their / theirs / themselves。【考點】①名詞前用所有格（their office）②所有格代名詞 = 所有格 + 名詞，後面不再接名詞（The idea was hers.）③反身代名詞：主詞和受詞同一人（introduce yourself），或 by oneself 獨自、on one's own ④its（它的）≠ it's（it is）。【多益例句】①Please leave your keys at the front desk.（請把鑰匙留在櫃台。〔所有格〕）②The final decision is theirs.（最後決定權在他們。〔所有格代名詞〕）③Mr. Kim prepared the presentation himself.（金先生親自準備簡報。〔反身〕）④The company announced its new logo.（公司公布了新商標。〔its ≠ it's〕）",
   "example": "The manager reviewed their reports herself, and the final decision was hers.",
   "example_zh": "經理親自審閱了他們的報告，最後決定由她做。",
   "topic": "已學過/文法句型",
@@ -7842,7 +7842,7 @@
  {
   "id": 491,
   "english": "分詞形容詞 V-ing / V-ed",
-  "chinese": "(句型) 分詞 V → adj（V-ing / V-ed）。【結構】主動（物）：V-ing = 令人…的；被動（人）：be + V-ed = 感到…的。【例】I am surprised by the surprising news.／I am bored with the boring lecture.【V-ed 放名詞前】表示被動、已完成：The remodeled warehouse can store more supplies.（改建過的倉庫）／The elected mayor announced a new policy.（當選的市長）【特例】價格、成本上升下降用 V-ing（rise/fall/increase/decline 是不及物動詞，沒有被動）：We expect rising costs next year.／falling prices、increasing demand。【常考】boring/bored、interesting/interested、exciting/excited、confusing/confused、disappointing/disappointed、satisfying/satisfied、surprising/surprised、overwhelming/overwhelmed。【考點】修飾「造成感受的事物」用 -ing，「有感受的人」用 -ed。",
+  "chinese": "(句型) 分詞 V → adj（V-ing / V-ed）。【結構】主動（物）：V-ing = 令人…的；被動（人）：be + V-ed = 感到…的。【例】I am surprised by the surprising news.／I am bored with the boring lecture.【V-ed 放名詞前】表示被動、已完成：The remodeled warehouse can store more supplies.（改建過的倉庫）／The elected mayor announced a new policy.（當選的市長）【特例】價格、成本上升下降用 V-ing（rise/fall/increase/decline 是不及物動詞，沒有被動）：We expect rising costs next year.／falling prices、increasing demand。【常考】boring/bored、interesting/interested、exciting/excited、confusing/confused、disappointing/disappointed、satisfying/satisfied、surprising/surprised、overwhelming/overwhelmed。【考點】修飾「造成感受的事物」用 -ing，「有感受的人」用 -ed。【多益例句】①The results of the survey were surprising.（調查結果令人驚訝。）②Customers were satisfied with the quick service.（顧客對快速的服務感到滿意。）③The attached document contains the revised schedule.（附件裡有修改後的時程表。〔V-ed 在名詞前〕）④Rising fuel prices have increased shipping costs.（油價上漲使運費增加。〔特例 V-ing〕）",
   "example": "The sales results were disappointing, and the board was disappointed with the marketing plan.",
   "example_zh": "銷售成績令人失望，董事會也對行銷計畫感到失望。",
   "topic": "已學過/文法句型",
@@ -7906,7 +7906,7 @@
  {
   "id": 495,
   "english": "最高級 the + adj/adv-est",
-  "chinese": "(句型) 最高級。【結構】①短字：the + adj/adv-est（the cheapest, the fastest）②長字（兩音節以上多數）：the most + adj/adv（the most reliable）③不規則：good/well → the best；bad/badly → the worst；many/much → the most；little → the least；far → the farthest/furthest。【常見搭配】the + 最高級 + of/in/among…；one of the + 最高級 + 複數名詞；the + 最高級 + (that) S have ever + Vpp；ever, yet, by far 加強語氣（by far the best）。【考點】看到 the…of all / in the company / ever 選最高級；最高級前要有 the 或所有格（our best product）。",
+  "chinese": "(句型) 最高級。【結構】①短字：the + adj/adv-est（the cheapest, the fastest）②長字（兩音節以上多數）：the most + adj/adv（the most reliable）③不規則：good/well → the best；bad/badly → the worst；many/much → the most；little → the least；far → the farthest/furthest。【常見搭配】the + 最高級 + of/in/among…；one of the + 最高級 + 複數名詞；the + 最高級 + (that) S have ever + Vpp；ever, yet, by far 加強語氣（by far the best）。【考點】看到 the…of all / in the company / ever 選最高級；最高級前要有 the 或所有格（our best product）。【多益例句】①The Grand Hotel offers the lowest rates in the downtown area.（大飯店提供市中心最低的房價。）②Ms. Tanaka is the most experienced engineer on our team.（田中小姐是我們團隊中最有經驗的工程師。）③This was the best sales quarter in the company's history.（這是公司史上業績最好的一季。）④Clearview is one of the largest suppliers of office furniture in Asia.（Clearview 是亞洲最大的辦公家具供應商之一。）⑤This is the most efficient printer we have ever tested.（這是我們測試過最有效率的印表機。）⑥Express shipping is by far the fastest option.（快遞是遠遠最快的選項。）",
   "example": "This is one of the most popular products we have ever launched, and by far the cheapest in its class.",
   "example_zh": "這是我們推出過最受歡迎的產品之一，也是同級中遠遠最便宜的。",
   "topic": "已學過/文法句型",
@@ -7922,7 +7922,7 @@
  {
   "id": 496,
   "english": "比較級 adj/adv-er + than",
-  "chinese": "(句型) 比較級。【結構】①短字：adj/adv-er + than（cheaper than）②長字：more + adj/adv + than（more efficient than）③不規則：good/well → better；bad/badly → worse；many/much → more；little → less；far → farther（距離）/further（距離或程度）。【加強語氣】much / far / even / still / a lot + 比較級（much higher，✗ very higher）。【其他】the + 比較級…, the + 比較級…（越…越…）；less + adj + than（較不…）；比較對象要對等（Our prices are lower than those of our competitors）。【考點】看到 than 選比較級；修飾比較級用 much/far/even，不用 very。",
+  "chinese": "(句型) 比較級。【結構】①短字：adj/adv-er + than（cheaper than）②長字：more + adj/adv + than（more efficient than）③不規則：good/well → better；bad/badly → worse；many/much → more；little → less；far → farther（距離）/further（距離或程度）。【加強語氣】much / far / even / still / a lot + 比較級（much higher，✗ very higher）。【其他】the + 比較級…, the + 比較級…（越…越…）；less + adj + than（較不…）；比較對象要對等（Our prices are lower than those of our competitors）。【考點】看到 than 選比較級；修飾比較級用 much/far/even，不用 very。【多益例句】①Our new laptop is lighter than the previous model.（新筆電比上一代輕。）②The online course is more convenient than the classroom version.（線上課程比實體課更方便。）③Sales this year were much better than expected.（今年銷售比預期好很多。）④Our prices are lower than those of our competitors.（我們的價格比競爭對手低。）⑤The earlier you register, the lower the fee will be.（越早報名，費用越低。）⑥For further information, please visit our website.（欲知更多資訊，請上我們的網站。）⑦The new route is less expensive than the old one.（新路線比舊路線便宜。）",
   "example": "Our new model is much lighter than the old one, and the sooner you order, the cheaper it will be.",
   "example_zh": "新款比舊款輕很多，而且越早訂購價格越便宜。",
   "topic": "已學過/文法句型",
@@ -7938,7 +7938,7 @@
  {
   "id": 497,
   "english": "假設法 (real) When/If/Once/As long as + 現在式, S + will + V原",
-  "chinese": "(句型) 真實條件／時間副詞子句。【結構】When / Once（一旦）/ If / As long as（只要）/ As soon as（一…就）/ Before / After / Until / Unless + S + V現在式 ~, S + will + V原。【考點】條件或時間子句「用現在式代替未來式」，不能用 will（✗ As soon as the shipment will arrive → ✓ As soon as the shipment arrives）；主要子句才用 will／can／祈使句。",
+  "chinese": "(句型) 真實條件／時間副詞子句。【結構】When / Once（一旦）/ If / As long as（只要）/ As soon as（一…就）/ Before / After / Until / Unless + S + V現在式 ~, S + will + V原。【考點】條件或時間子句「用現在式代替未來式」，不能用 will（✗ As soon as the shipment will arrive → ✓ As soon as the shipment arrives）；主要子句才用 will／can／祈使句。【多益例句】①When the renovation is complete, the lobby will reopen.（整修完成後，大廳將重新開放。）②Once you submit the form, you will receive a confirmation e-mail.（一旦您送出表格，就會收到確認信。）③If the weather is bad, the outdoor event will be moved indoors.（如果天氣不好，戶外活動將移到室內。）④As long as you keep the receipt, you can return the item within 30 days.（只要保留收據，30 天內都能退貨。）⑤As soon as the manager approves the budget, we will start the campaign.（經理一核准預算，我們就開始活動。）⑥Please wait in the lobby until your name is called.（請在大廳等候，直到叫到您的名字。）",
   "example": "As soon as the shipment arrives, we will contact you, and once the payment is confirmed, the order will be processed.",
   "example_zh": "貨一到我們就會聯絡您，一旦付款確認，訂單就會開始處理。",
   "topic": "已學過/文法句型",
@@ -7954,7 +7954,7 @@
  {
   "id": 498,
   "english": "假設法 (unreal) If + S + were/V過去式, S + would/should/might/could + V原",
-  "chinese": "(句型) 與事實相反的假設語氣。【1. 與現在相反】If + S + were / V過去式 ~, S + would / should / might / could + V原（be 動詞一律用 were）。【2. 與過去相反】If + S + had + Vpp ~, S + would / could / might + have + Vpp。【3. 未來可能性很低】If + S + should + V原 ~, S + will/would + V原 或祈使句。【倒裝（多益常考）】省略 If，助動詞放句首：Were I you…；Had we known…；Should you have any questions, please contact us.【考點】看主要子句 would have + Vpp 就選 had + Vpp；Should you… 是 If you should… 的倒裝。",
+  "chinese": "(句型) 與事實相反的假設語氣。【1. 與現在相反】If + S + were / V過去式 ~, S + would / should / might / could + V原（be 動詞一律用 were）。【2. 與過去相反】If + S + had + Vpp ~, S + would / could / might + have + Vpp。【3. 未來可能性很低】If + S + should + V原 ~, S + will/would + V原 或祈使句。【倒裝（多益常考）】省略 If，助動詞放句首：Were I you…；Had we known…；Should you have any questions, please contact us.【考點】看主要子句 would have + Vpp 就選 had + Vpp；Should you… 是 If you should… 的倒裝。【多益例句】①If we had a bigger budget, we would hire more staff.（如果預算多一點，我們就會多請人。〔與現在相反〕）②If I were you, I would accept the job offer.（如果我是你，我會接受這份工作。〔與現在相反〕）③If the shipment had arrived on time, we would have met the deadline.（如果貨準時到，我們就能趕上截止日了。〔與過去相反〕）④Had we known about the price increase, we would have ordered earlier.（要是早知道會漲價，我們就會早點訂貨。〔倒裝〕）⑤Were the store open on Sundays, it could attract more customers.（如果這家店週日有營業，就能吸引更多顧客。〔倒裝〕）⑥Should you have any questions, please contact our customer service team.（若您有任何問題，請聯絡客服。〔倒裝，多益書信最常見〕）",
   "example": "If we had more staff, we could finish the project sooner; had we known about the delay, we would have informed the client. Should you have any questions, please call us.",
   "example_zh": "如果我們人手多一點，就能更快完成專案；要是早知道會延誤，我們就會通知客戶了。若您有任何問題，請來電。",
   "topic": "已學過/文法句型",
