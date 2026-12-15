@@ -921,10 +921,10 @@
   "opposite": "give up",
   "date_added": "2026-12-13",
   "source": "生活實用表達整理(圖片)",
-  "push_count": 0,
-  "last_pushed": "",
-  "stage": 0,
-  "next_review": "",
+  "push_count": 1,
+  "last_pushed": "2026-12-15 12:05",
+  "stage": 1,
+  "next_review": "2026-12-16",
   "kk": "[tek ʌp]"
  },
  {
@@ -937,10 +937,10 @@
   "opposite": "pig out",
   "date_added": "2026-12-13",
   "source": "生活實用表達整理(圖片)",
-  "push_count": 0,
-  "last_pushed": "",
-  "stage": 0,
-  "next_review": "",
+  "push_count": 1,
+  "last_pushed": "2026-12-15 12:05",
+  "stage": 1,
+  "next_review": "2026-12-16",
   "kk": "[kʌt daʊn]"
  },
  {
@@ -1753,10 +1753,10 @@
   "opposite": "advance",
   "date_added": "2026-12-13",
   "source": "2026-12-13_core.tsv",
-  "push_count": 0,
-  "last_pushed": "",
-  "stage": 0,
-  "next_review": "",
+  "push_count": 1,
+  "last_pushed": "2026-12-15 12:05",
+  "stage": 1,
+  "next_review": "2026-12-16",
   "kk": "[prəˋmot]"
  },
  {
@@ -1769,10 +1769,10 @@
   "opposite": "step down",
   "date_added": "2026-12-13",
   "source": "2026-12-13_core.tsv",
-  "push_count": 0,
-  "last_pushed": "",
-  "stage": 0,
-  "next_review": "",
+  "push_count": 1,
+  "last_pushed": "2026-12-15 12:05",
+  "stage": 1,
+  "next_review": "2026-12-16",
   "kk": "[rɪˋtaɪr]"
  },
  {
@@ -3289,10 +3289,10 @@
   "opposite": "remainder",
   "date_added": "2026-12-14",
   "source": "2026-12-14_auto.tsv",
-  "push_count": 1,
-  "last_pushed": "2026-12-14 12:05",
-  "stage": 1,
-  "next_review": "2026-12-15",
+  "push_count": 2,
+  "last_pushed": "2026-12-15 12:05",
+  "stage": 2,
+  "next_review": "2026-12-18",
   "kk": "[ˋbæləns]"
  },
  {
@@ -3305,10 +3305,10 @@
   "opposite": "deal",
   "date_added": "2026-12-14",
   "source": "2026-12-14_auto.tsv",
-  "push_count": 1,
-  "last_pushed": "2026-12-14 14:05",
-  "stage": 1,
-  "next_review": "2026-12-15",
+  "push_count": 2,
+  "last_pushed": "2026-12-15 12:05",
+  "stage": 2,
+  "next_review": "2026-12-18",
   "kk": "[trænˋzækʃən]"
  },
  {
@@ -3321,10 +3321,10 @@
   "opposite": "deposit",
   "date_added": "2026-12-14",
   "source": "2026-12-14_auto.tsv",
-  "push_count": 1,
-  "last_pushed": "2026-12-14 14:05",
-  "stage": 1,
-  "next_review": "2026-12-15",
+  "push_count": 2,
+  "last_pushed": "2026-12-15 12:05",
+  "stage": 2,
+  "next_review": "2026-12-18",
   "kk": "[wɪðˋdrɔ]"
  },
  {
@@ -3337,10 +3337,10 @@
   "opposite": "borrow",
   "date_added": "2026-12-14",
   "source": "2026-12-14_auto.tsv",
-  "push_count": 1,
-  "last_pushed": "2026-12-14 14:05",
-  "stage": 1,
-  "next_review": "2026-12-15",
+  "push_count": 2,
+  "last_pushed": "2026-12-15 12:05",
+  "stage": 2,
+  "next_review": "2026-12-18",
   "kk": "[lon]"
  },
  {
@@ -3353,10 +3353,10 @@
   "opposite": "amend",
   "date_added": "2026-12-14",
   "source": "2026-12-14_auto.tsv",
-  "push_count": 1,
-  "last_pushed": "2026-12-14 16:05",
-  "stage": 1,
-  "next_review": "2026-12-15",
+  "push_count": 2,
+  "last_pushed": "2026-12-15 12:05",
+  "stage": 2,
+  "next_review": "2026-12-18",
   "kk": "[rɪˋvaɪz]"
  },
  {
@@ -3369,10 +3369,10 @@
   "opposite": "hand in",
   "date_added": "2026-12-14",
   "source": "2026-12-14_auto.tsv",
-  "push_count": 1,
-  "last_pushed": "2026-12-14 16:05",
-  "stage": 1,
-  "next_review": "2026-12-15",
+  "push_count": 2,
+  "last_pushed": "2026-12-15 12:05",
+  "stage": 2,
+  "next_review": "2026-12-18",
   "kk": "[səbˋmɪt]"
  },
  {
@@ -3385,10 +3385,10 @@
   "opposite": "reject",
   "date_added": "2026-12-14",
   "source": "2026-12-14_auto.tsv",
-  "push_count": 1,
-  "last_pushed": "2026-12-14 16:05",
-  "stage": 1,
-  "next_review": "2026-12-15",
+  "push_count": 2,
+  "last_pushed": "2026-12-15 12:05",
+  "stage": 2,
+  "next_review": "2026-12-18",
   "kk": "[əˋpruv]"
  },
  {
@@ -3401,10 +3401,10 @@
   "opposite": "enclose",
   "date_added": "2026-12-14",
   "source": "2026-12-14_auto.tsv",
-  "push_count": 1,
-  "last_pushed": "2026-12-14 18:05",
-  "stage": 1,
-  "next_review": "2026-12-15",
+  "push_count": 2,
+  "last_pushed": "2026-12-15 12:05",
+  "stage": 2,
+  "next_review": "2026-12-18",
   "kk": "[əˋtætʃ]"
  },
  {
@@ -3417,10 +3417,10 @@
   "opposite": "hand out",
   "date_added": "2026-12-14",
   "source": "2026-12-14_auto.tsv",
-  "push_count": 1,
-  "last_pushed": "2026-12-14 18:05",
-  "stage": 1,
-  "next_review": "2026-12-15",
+  "push_count": 2,
+  "last_pushed": "2026-12-15 12:05",
+  "stage": 2,
+  "next_review": "2026-12-18",
   "kk": "[dɪˋstrɪbjut]"
  },
  {
@@ -3433,10 +3433,10 @@
   "opposite": "carry out",
   "date_added": "2026-12-14",
   "source": "2026-12-14_auto.tsv",
-  "push_count": 1,
-  "last_pushed": "2026-12-14 18:05",
-  "stage": 1,
-  "next_review": "2026-12-15",
+  "push_count": 2,
+  "last_pushed": "2026-12-15 12:05",
+  "stage": 2,
+  "next_review": "2026-12-18",
   "kk": "[ˋɪmpləmənt]"
  },
  {
@@ -3481,10 +3481,10 @@
   "opposite": "cargo",
   "date_added": "2026-12-14",
   "source": "2026-12-14_auto.tsv",
-  "push_count": 0,
-  "last_pushed": "",
-  "stage": 0,
-  "next_review": "",
+  "push_count": 1,
+  "last_pushed": "2026-12-15 12:05",
+  "stage": 1,
+  "next_review": "2026-12-16",
   "kk": "[fret]"
  },
  {
@@ -4041,10 +4041,10 @@
   "opposite": "device",
   "date_added": "2026-12-15",
   "source": "2026-12-15_auto.tsv",
-  "push_count": 0,
-  "last_pushed": "",
-  "stage": 0,
-  "next_review": "",
+  "push_count": 1,
+  "last_pushed": "2026-12-15 12:05",
+  "stage": 1,
+  "next_review": "2026-12-16",
   "kk": "[əˋplaɪəns]"
  },
  {
