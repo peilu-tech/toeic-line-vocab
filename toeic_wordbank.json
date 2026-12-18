@@ -2313,10 +2313,10 @@
   "opposite": "in stock",
   "date_added": "2026-12-13",
   "source": "2026-12-13_core.tsv",
-  "push_count": 0,
-  "last_pushed": "",
-  "stage": 0,
-  "next_review": "",
+  "push_count": 1,
+  "last_pushed": "2026-12-18 16:05",
+  "stage": 1,
+  "next_review": "2026-12-19",
   "kk": "[aʊt ʌv stɑk]"
  },
  {
@@ -3353,10 +3353,10 @@
   "opposite": "amend",
   "date_added": "2026-12-14",
   "source": "2026-12-14_auto.tsv",
-  "push_count": 2,
-  "last_pushed": "2026-12-15 12:05",
-  "stage": 2,
-  "next_review": "2026-12-18",
+  "push_count": 3,
+  "last_pushed": "2026-12-18 16:05",
+  "stage": 3,
+  "next_review": "2026-12-25",
   "kk": "[rɪˋvaɪz]"
  },
  {
@@ -3369,10 +3369,10 @@
   "opposite": "hand in",
   "date_added": "2026-12-14",
   "source": "2026-12-14_auto.tsv",
-  "push_count": 2,
-  "last_pushed": "2026-12-15 12:05",
-  "stage": 2,
-  "next_review": "2026-12-18",
+  "push_count": 3,
+  "last_pushed": "2026-12-18 16:05",
+  "stage": 3,
+  "next_review": "2026-12-25",
   "kk": "[səbˋmɪt]"
  },
  {
@@ -3385,10 +3385,10 @@
   "opposite": "reject",
   "date_added": "2026-12-14",
   "source": "2026-12-14_auto.tsv",
-  "push_count": 2,
-  "last_pushed": "2026-12-15 12:05",
-  "stage": 2,
-  "next_review": "2026-12-18",
+  "push_count": 3,
+  "last_pushed": "2026-12-18 16:05",
+  "stage": 3,
+  "next_review": "2026-12-25",
   "kk": "[əˋpruv]"
  },
  {
@@ -3401,10 +3401,10 @@
   "opposite": "enclose",
   "date_added": "2026-12-14",
   "source": "2026-12-14_auto.tsv",
-  "push_count": 2,
-  "last_pushed": "2026-12-15 12:05",
-  "stage": 2,
-  "next_review": "2026-12-18",
+  "push_count": 3,
+  "last_pushed": "2026-12-18 16:05",
+  "stage": 3,
+  "next_review": "2026-12-25",
   "kk": "[əˋtætʃ]"
  },
  {
@@ -3417,10 +3417,10 @@
   "opposite": "hand out",
   "date_added": "2026-12-14",
   "source": "2026-12-14_auto.tsv",
-  "push_count": 2,
-  "last_pushed": "2026-12-15 12:05",
-  "stage": 2,
-  "next_review": "2026-12-18",
+  "push_count": 3,
+  "last_pushed": "2026-12-18 16:05",
+  "stage": 3,
+  "next_review": "2026-12-25",
   "kk": "[dɪˋstrɪbjut]"
  },
  {
@@ -3433,10 +3433,10 @@
   "opposite": "carry out",
   "date_added": "2026-12-14",
   "source": "2026-12-14_auto.tsv",
-  "push_count": 2,
-  "last_pushed": "2026-12-15 12:05",
-  "stage": 2,
-  "next_review": "2026-12-18",
+  "push_count": 3,
+  "last_pushed": "2026-12-18 16:05",
+  "stage": 3,
+  "next_review": "2026-12-25",
   "kk": "[ˋɪmpləmənt]"
  },
  {
@@ -3913,10 +3913,10 @@
   "opposite": "qualify for",
   "date_added": "2026-12-14",
   "source": "2026-12-14_auto.tsv",
-  "push_count": 0,
-  "last_pushed": "",
-  "stage": 0,
-  "next_review": "",
+  "push_count": 1,
+  "last_pushed": "2026-12-18 16:05",
+  "stage": 1,
+  "next_review": "2026-12-19",
   "kk": "[bi ˋɛlədʒəbəl fɔr]"
  },
  {
@@ -4473,10 +4473,10 @@
   "opposite": "survey",
   "date_added": "2026-12-15",
   "source": "2026-12-15_auto.tsv",
-  "push_count": 0,
-  "last_pushed": "",
-  "stage": 0,
-  "next_review": "",
+  "push_count": 1,
+  "last_pushed": "2026-12-18 16:05",
+  "stage": 1,
+  "next_review": "2026-12-19",
   "kk": "[ˏkwɛstʃəˋnɛr]"
  },
  {
@@ -5097,10 +5097,10 @@
   "opposite": "break",
   "date_added": "2026-12-16",
   "source": "2026-12-16_auto.tsv",
-  "push_count": 0,
-  "last_pushed": "",
-  "stage": 0,
-  "next_review": "",
+  "push_count": 1,
+  "last_pushed": "2026-12-18 16:05",
+  "stage": 1,
+  "next_review": "2026-12-19",
   "kk": "[ˏɪntɚˋmɪʃən]"
  },
  {
@@ -5225,10 +5225,10 @@
   "opposite": "insufficient",
   "date_added": "2026-12-16",
   "source": "2026-12-15_learned25.tsv",
-  "push_count": 0,
-  "last_pushed": "",
-  "stage": 0,
-  "next_review": "",
+  "push_count": 1,
+  "last_pushed": "2026-12-18 16:05",
+  "stage": 1,
+  "next_review": "2026-12-19",
   "kk": "[səˋfɪʃənt]"
  },
  {
@@ -5321,10 +5321,10 @@
   "opposite": "",
   "date_added": "2026-12-16",
   "source": "2026-12-15_learned22.tsv",
-  "push_count": 0,
-  "last_pushed": "",
-  "stage": 0,
-  "next_review": "",
+  "push_count": 1,
+  "last_pushed": "2026-12-18 16:05",
+  "stage": 1,
+  "next_review": "2026-12-19",
   "kk": "[ˋtɛlɚ]"
  },
  {
