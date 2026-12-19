@@ -2425,10 +2425,10 @@
   "opposite": "machinery",
   "date_added": "2026-12-13",
   "source": "2026-12-13_core.tsv",
-  "push_count": 0,
-  "last_pushed": "",
-  "stage": 0,
-  "next_review": "",
+  "push_count": 1,
+  "last_pushed": "2026-12-19 18:05",
+  "stage": 1,
+  "next_review": "2026-12-20",
   "kk": "[ɪˋkwɪpmənt]"
  },
  {
@@ -4585,10 +4585,10 @@
   "opposite": "distribute",
   "date_added": "2026-12-15",
   "source": "2026-12-15_auto.tsv",
-  "push_count": 0,
-  "last_pushed": "",
-  "stage": 0,
-  "next_review": "",
+  "push_count": 1,
+  "last_pushed": "2026-12-19 18:05",
+  "stage": 1,
+  "next_review": "2026-12-20",
   "kk": "[hænd aʊt]"
  },
  {
@@ -5193,10 +5193,10 @@
   "opposite": "recommendation",
   "date_added": "2026-12-16",
   "source": "2026-12-16_auto.tsv",
-  "push_count": 0,
-  "last_pushed": "",
-  "stage": 0,
-  "next_review": "",
+  "push_count": 1,
+  "last_pushed": "2026-12-19 18:05",
+  "stage": 1,
+  "next_review": "2026-12-20",
   "kk": "[ˋrɛfɚəns]"
  },
  {
@@ -5833,10 +5833,10 @@
   "opposite": "adjourn",
   "date_added": "2026-12-17",
   "source": "2026-12-17_auto.tsv",
-  "push_count": 0,
-  "last_pushed": "",
-  "stage": 0,
-  "next_review": "",
+  "push_count": 1,
+  "last_pushed": "2026-12-19 18:05",
+  "stage": 1,
+  "next_review": "2026-12-20",
   "kk": "[kənˋvin]"
  },
  {
@@ -6537,10 +6537,10 @@
   "opposite": "absence",
   "date_added": "2026-12-18",
   "source": "2026-12-18_auto.tsv",
-  "push_count": 0,
-  "last_pushed": "",
-  "stage": 0,
-  "next_review": "",
+  "push_count": 1,
+  "last_pushed": "2026-12-19 18:05",
+  "stage": 1,
+  "next_review": "2026-12-20",
   "kk": "[əˋtɛndəns]"
  },
  {
@@ -6793,10 +6793,10 @@
   "opposite": "",
   "date_added": "2026-12-18",
   "source": "2026-12-15_learned16.tsv",
-  "push_count": 0,
-  "last_pushed": "",
-  "stage": 0,
-  "next_review": "",
+  "push_count": 1,
+  "last_pushed": "2026-12-19 18:05",
+  "stage": 1,
+  "next_review": "2026-12-20",
   "kk": "[ˋɪnfrəˏstrʌktʃɚ]"
  },
  {
@@ -6889,10 +6889,10 @@
   "opposite": "unskilled",
   "date_added": "2026-12-18",
   "source": "2026-12-15_learned25.tsv",
-  "push_count": 0,
-  "last_pushed": "",
-  "stage": 0,
-  "next_review": "",
+  "push_count": 1,
+  "last_pushed": "2026-12-19 18:05",
+  "stage": 1,
+  "next_review": "2026-12-20",
   "kk": "[prəˋfɪʃənt]"
  },
  {
@@ -6985,10 +6985,10 @@
   "opposite": "because of",
   "date_added": "2026-12-18",
   "source": "2026-12-15_learned6.tsv",
-  "push_count": 0,
-  "last_pushed": "",
-  "stage": 0,
-  "next_review": "",
+  "push_count": 1,
+  "last_pushed": "2026-12-19 18:05",
+  "stage": 1,
+  "next_review": "2026-12-20",
   "kk": "[ɑn əˋkaʊnt ʌv]"
  },
  {
@@ -7209,10 +7209,10 @@
   "opposite": "ripe",
   "date_added": "2026-12-15",
   "source": "2026-12-15_learned.tsv",
-  "push_count": 0,
-  "last_pushed": "",
-  "stage": 0,
-  "next_review": "",
+  "push_count": 1,
+  "last_pushed": "2026-12-19 18:05",
+  "stage": 1,
+  "next_review": "2026-12-20",
   "kk": "[ʌnˋraɪp]"
  },
  {
@@ -7369,10 +7369,10 @@
   "opposite": "relationship",
   "date_added": "2026-12-15",
   "source": "2026-12-15_learned2.tsv",
-  "push_count": 0,
-  "last_pushed": "",
-  "stage": 0,
-  "next_review": "",
+  "push_count": 1,
+  "last_pushed": "2026-12-19 18:05",
+  "stage": 1,
+  "next_review": "2026-12-20",
   "kk": "[ˏsɪtʃuˋeʃənʃɪp]"
  },
  {
