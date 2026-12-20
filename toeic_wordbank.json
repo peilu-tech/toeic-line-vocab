@@ -2489,10 +2489,10 @@
   "opposite": "process",
   "date_added": "2026-12-13",
   "source": "2026-12-13_core.tsv",
-  "push_count": 0,
-  "last_pushed": "",
-  "stage": 0,
-  "next_review": "",
+  "push_count": 1,
+  "last_pushed": "2026-12-20 14:05",
+  "stage": 1,
+  "next_review": "2026-12-21",
   "kk": "[prəˋsidʒɚ]"
  },
  {
@@ -3625,10 +3625,10 @@
   "opposite": "repair",
   "date_added": "2026-12-14",
   "source": "2026-12-14_auto.tsv",
-  "push_count": 2,
-  "last_pushed": "2026-12-17 10:05",
-  "stage": 2,
-  "next_review": "2026-12-20",
+  "push_count": 3,
+  "last_pushed": "2026-12-20 14:05",
+  "stage": 3,
+  "next_review": "2026-12-27",
   "kk": "[ˋmentənəns]"
  },
  {
@@ -3641,10 +3641,10 @@
   "opposite": "fix",
   "date_added": "2026-12-14",
   "source": "2026-12-14_auto.tsv",
-  "push_count": 2,
-  "last_pushed": "2026-12-17 10:05",
-  "stage": 2,
-  "next_review": "2026-12-20",
+  "push_count": 3,
+  "last_pushed": "2026-12-20 14:05",
+  "stage": 3,
+  "next_review": "2026-12-27",
   "kk": "[ˋtrʌbəlˏʃut]"
  },
  {
@@ -3657,10 +3657,10 @@
   "opposite": "dinner party",
   "date_added": "2026-12-14",
   "source": "2026-12-14_auto.tsv",
-  "push_count": 2,
-  "last_pushed": "2026-12-17 10:05",
-  "stage": 2,
-  "next_review": "2026-12-20",
+  "push_count": 3,
+  "last_pushed": "2026-12-20 14:05",
+  "stage": 3,
+  "next_review": "2026-12-27",
   "kk": "[ˋbæŋkwət]"
  },
  {
@@ -3673,10 +3673,10 @@
   "opposite": "catering",
   "date_added": "2026-12-14",
   "source": "2026-12-14_auto.tsv",
-  "push_count": 2,
-  "last_pushed": "2026-12-17 10:05",
-  "stage": 2,
-  "next_review": "2026-12-20",
+  "push_count": 3,
+  "last_pushed": "2026-12-20 14:05",
+  "stage": 3,
+  "next_review": "2026-12-27",
   "kk": "[ˋketɚɚ]"
  },
  {
@@ -3689,10 +3689,10 @@
   "opposite": "drink",
   "date_added": "2026-12-14",
   "source": "2026-12-14_auto.tsv",
-  "push_count": 2,
-  "last_pushed": "2026-12-17 10:05",
-  "stage": 2,
-  "next_review": "2026-12-20",
+  "push_count": 3,
+  "last_pushed": "2026-12-20 14:05",
+  "stage": 3,
+  "next_review": "2026-12-27",
   "kk": "[ˋbɛvɚɪdʒ]"
  },
  {
@@ -3705,10 +3705,10 @@
   "opposite": "medication",
   "date_added": "2026-12-14",
   "source": "2026-12-14_auto.tsv",
-  "push_count": 2,
-  "last_pushed": "2026-12-17 10:05",
-  "stage": 2,
-  "next_review": "2026-12-20",
+  "push_count": 3,
+  "last_pushed": "2026-12-20 14:05",
+  "stage": 3,
+  "next_review": "2026-12-27",
   "kk": "[prəˋskrɪpʃən]"
  },
  {
@@ -3721,10 +3721,10 @@
   "opposite": "shortcut",
   "date_added": "2026-12-14",
   "source": "2026-12-14_auto.tsv",
-  "push_count": 2,
-  "last_pushed": "2026-12-17 10:05",
-  "stage": 2,
-  "next_review": "2026-12-20",
+  "push_count": 3,
+  "last_pushed": "2026-12-20 14:05",
+  "stage": 3,
+  "next_review": "2026-12-27",
   "kk": "[dɪˋtʊr]"
  },
  {
@@ -4153,10 +4153,10 @@
   "opposite": "bonus",
   "date_added": "2026-12-15",
   "source": "2026-12-15_auto.tsv",
-  "push_count": 2,
-  "last_pushed": "2026-12-17 10:05",
-  "stage": 2,
-  "next_review": "2026-12-20",
+  "push_count": 3,
+  "last_pushed": "2026-12-20 14:05",
+  "stage": 3,
+  "next_review": "2026-12-27",
   "kk": "[kəˋmɪʃən]"
  },
  {
@@ -4169,10 +4169,10 @@
   "opposite": "public（反）",
   "date_added": "2026-12-15",
   "source": "2026-12-15_auto.tsv",
-  "push_count": 2,
-  "last_pushed": "2026-12-17 10:05",
-  "stage": 2,
-  "next_review": "2026-12-20",
+  "push_count": 3,
+  "last_pushed": "2026-12-20 14:05",
+  "stage": 3,
+  "next_review": "2026-12-27",
   "kk": "[ˏkɑnfəˋdɛnʃəl]"
  },
  {
@@ -4185,10 +4185,10 @@
   "opposite": "shipment",
   "date_added": "2026-12-15",
   "source": "2026-12-15_auto.tsv",
-  "push_count": 2,
-  "last_pushed": "2026-12-17 10:05",
-  "stage": 2,
-  "next_review": "2026-12-20",
+  "push_count": 3,
+  "last_pushed": "2026-12-20 14:05",
+  "stage": 3,
+  "next_review": "2026-12-27",
   "kk": "[kənˋsaɪnmənt]"
  },
  {
@@ -4201,10 +4201,10 @@
   "opposite": "border control",
   "date_added": "2026-12-15",
   "source": "2026-12-15_auto.tsv",
-  "push_count": 2,
-  "last_pushed": "2026-12-17 10:05",
-  "stage": 2,
-  "next_review": "2026-12-20",
+  "push_count": 3,
+  "last_pushed": "2026-12-20 14:05",
+  "stage": 3,
+  "next_review": "2026-12-27",
   "kk": "[ˋkʌstəmz]"
  },
  {
@@ -4217,10 +4217,10 @@
   "opposite": "assign",
   "date_added": "2026-12-15",
   "source": "2026-12-15_auto.tsv",
-  "push_count": 2,
-  "last_pushed": "2026-12-17 10:05",
-  "stage": 2,
-  "next_review": "2026-12-20",
+  "push_count": 3,
+  "last_pushed": "2026-12-20 14:05",
+  "stage": 3,
+  "next_review": "2026-12-27",
   "kk": "[ˋdɛləˏget]"
  },
  {
@@ -4233,10 +4233,10 @@
   "opposite": "payout",
   "date_added": "2026-12-15",
   "source": "2026-12-15_auto.tsv",
-  "push_count": 2,
-  "last_pushed": "2026-12-17 10:05",
-  "stage": 2,
-  "next_review": "2026-12-20",
+  "push_count": 3,
+  "last_pushed": "2026-12-20 14:05",
+  "stage": 3,
+  "next_review": "2026-12-27",
   "kk": "[ˋdɪvɪˏdɛnd]"
  },
  {
@@ -4249,10 +4249,10 @@
   "opposite": "copy",
   "date_added": "2026-12-15",
   "source": "2026-12-15_auto.tsv",
-  "push_count": 2,
-  "last_pushed": "2026-12-17 10:05",
-  "stage": 2,
-  "next_review": "2026-12-20",
+  "push_count": 3,
+  "last_pushed": "2026-12-20 14:05",
+  "stage": 3,
+  "next_review": "2026-12-27",
   "kk": "[ˋdupləkət]"
  },
  {
@@ -4265,10 +4265,10 @@
   "opposite": "attach",
   "date_added": "2026-12-15",
   "source": "2026-12-15_auto.tsv",
-  "push_count": 2,
-  "last_pushed": "2026-12-17 10:05",
-  "stage": 2,
-  "next_review": "2026-12-20",
+  "push_count": 3,
+  "last_pushed": "2026-12-20 14:05",
+  "stage": 3,
+  "next_review": "2026-12-27",
   "kk": "[ɪnˋkloz]"
  },
  {
@@ -4281,10 +4281,10 @@
   "opposite": "support",
   "date_added": "2026-12-15",
   "source": "2026-12-15_auto.tsv",
-  "push_count": 2,
-  "last_pushed": "2026-12-17 10:05",
-  "stage": 2,
-  "next_review": "2026-12-20",
+  "push_count": 3,
+  "last_pushed": "2026-12-20 14:05",
+  "stage": 3,
+  "next_review": "2026-12-27",
   "kk": "[ɛnˋdɔrs]"
  },
  {
@@ -4649,10 +4649,10 @@
   "opposite": "miss a deadline（反）",
   "date_added": "2026-12-15",
   "source": "2026-12-15_auto.tsv",
-  "push_count": 0,
-  "last_pushed": "",
-  "stage": 0,
-  "next_review": "",
+  "push_count": 1,
+  "last_pushed": "2026-12-20 14:05",
+  "stage": 1,
+  "next_review": "2026-12-21",
   "kk": "[mit ə ˋdɛdˏlaɪn]"
  },
  {
@@ -4809,10 +4809,10 @@
   "opposite": "confirm",
   "date_added": "2026-12-16",
   "source": "2026-12-16_auto.tsv",
-  "push_count": 2,
-  "last_pushed": "2026-12-17 10:05",
-  "stage": 2,
-  "next_review": "2026-12-20",
+  "push_count": 3,
+  "last_pushed": "2026-12-20 14:05",
+  "stage": 3,
+  "next_review": "2026-12-27",
   "kk": "[ækˋnɑlɪdʒ]"
  },
  {
@@ -4825,10 +4825,10 @@
   "opposite": "nearby",
   "date_added": "2026-12-16",
   "source": "2026-12-16_auto.tsv",
-  "push_count": 2,
-  "last_pushed": "2026-12-17 10:05",
-  "stage": 2,
-  "next_review": "2026-12-20",
+  "push_count": 3,
+  "last_pushed": "2026-12-20 14:05",
+  "stage": 3,
+  "next_review": "2026-12-27",
   "kk": "[əˋdʒesənt]"
  },
  {
@@ -4841,10 +4841,10 @@
   "opposite": "facility",
   "date_added": "2026-12-16",
   "source": "2026-12-16_auto.tsv",
-  "push_count": 2,
-  "last_pushed": "2026-12-17 12:05",
-  "stage": 2,
-  "next_review": "2026-12-20",
+  "push_count": 3,
+  "last_pushed": "2026-12-20 14:05",
+  "stage": 3,
+  "next_review": "2026-12-27",
   "kk": "[əˋmɛnəti]"
  },
  {
@@ -5273,10 +5273,10 @@
   "opposite": "invalid",
   "date_added": "2026-12-16",
   "source": "2026-12-16_auto.tsv",
-  "push_count": 0,
-  "last_pushed": "",
-  "stage": 0,
-  "next_review": "",
+  "push_count": 1,
+  "last_pushed": "2026-12-20 14:05",
+  "stage": 1,
+  "next_review": "2026-12-21",
   "kk": "[ˋvælɪd]"
  },
  {
@@ -5897,10 +5897,10 @@
   "opposite": "display",
   "date_added": "2026-12-17",
   "source": "2026-12-17_auto.tsv",
-  "push_count": 0,
-  "last_pushed": "",
-  "stage": 0,
-  "next_review": "",
+  "push_count": 1,
+  "last_pushed": "2026-12-20 14:05",
+  "stage": 1,
+  "next_review": "2026-12-21",
   "kk": "[ɪgˋzɪbɪt]"
  },
  {
@@ -6585,10 +6585,10 @@
   "opposite": "front desk",
   "date_added": "2026-12-18",
   "source": "2026-12-18_auto.tsv",
-  "push_count": 0,
-  "last_pushed": "",
-  "stage": 0,
-  "next_review": "",
+  "push_count": 1,
+  "last_pushed": "2026-12-20 14:05",
+  "stage": 1,
+  "next_review": "2026-12-21",
   "kk": "[ˏkɑnsiˋɛrʒ]"
  },
  {
@@ -7257,10 +7257,10 @@
   "opposite": "bedside table",
   "date_added": "2026-12-15",
   "source": "2026-12-15_learned.tsv",
-  "push_count": 0,
-  "last_pushed": "",
-  "stage": 0,
-  "next_review": "",
+  "push_count": 1,
+  "last_pushed": "2026-12-20 14:05",
+  "stage": 1,
+  "next_review": "2026-12-21",
   "kk": "[ˋnaɪtˏstænd]"
  },
  {
