@@ -2697,10 +2697,10 @@
   "opposite": "regret",
   "date_added": "2026-12-13",
   "source": "2026-12-13_core.tsv",
-  "push_count": 0,
-  "last_pushed": "",
-  "stage": 0,
-  "next_review": "",
+  "push_count": 1,
+  "last_pushed": "2026-12-22 16:05",
+  "stage": 1,
+  "next_review": "2026-12-23",
   "kk": "[əˋpɑləˏdʒaɪz]"
  },
  {
@@ -5497,10 +5497,10 @@
   "opposite": "organize",
   "date_added": "2026-12-16",
   "source": "2026-12-16_auto.tsv",
-  "push_count": 0,
-  "last_pushed": "",
-  "stage": 0,
-  "next_review": "",
+  "push_count": 1,
+  "last_pushed": "2026-12-22 16:05",
+  "stage": 1,
+  "next_review": "2026-12-23",
   "kk": "[mek ɚˋendʒmənts fɔr]"
  },
  {
@@ -6105,10 +6105,10 @@
   "opposite": "fund",
   "date_added": "2026-12-17",
   "source": "2026-12-17_auto.tsv",
-  "push_count": 0,
-  "last_pushed": "",
-  "stage": 0,
-  "next_review": "",
+  "push_count": 1,
+  "last_pushed": "2026-12-22 16:05",
+  "stage": 1,
+  "next_review": "2026-12-23",
   "kk": "[ˋspɑnsɚ]"
  },
  {
@@ -6441,10 +6441,10 @@
   "opposite": "sale",
   "date_added": "2026-12-18",
   "source": "2026-12-15_learned16.tsv",
-  "push_count": 2,
-  "last_pushed": "2026-12-19 10:11",
-  "stage": 2,
-  "next_review": "2026-12-22",
+  "push_count": 3,
+  "last_pushed": "2026-12-22 16:05",
+  "stage": 3,
+  "next_review": "2026-12-29",
   "kk": "[ˏækwəˋzɪʃən]"
  },
  {
@@ -6457,10 +6457,10 @@
   "opposite": "subsidiary",
   "date_added": "2026-12-18",
   "source": "2026-12-18_auto.tsv",
-  "push_count": 2,
-  "last_pushed": "2026-12-19 10:11",
-  "stage": 2,
-  "next_review": "2026-12-22",
+  "push_count": 3,
+  "last_pushed": "2026-12-22 16:05",
+  "stage": 3,
+  "next_review": "2026-12-29",
   "kk": "[əˋfɪliˏet]"
  },
  {
@@ -6809,10 +6809,10 @@
   "opposite": "appoint",
   "date_added": "2026-12-18",
   "source": "2026-12-18_auto.tsv",
-  "push_count": 0,
-  "last_pushed": "",
-  "stage": 0,
-  "next_review": "",
+  "push_count": 1,
+  "last_pushed": "2026-12-22 16:05",
+  "stage": 1,
+  "next_review": "2026-12-23",
   "kk": "[ˋnɑmənət]"
  },
  {
@@ -7481,10 +7481,10 @@
   "opposite": "degree",
   "date_added": "2026-12-15",
   "source": "2026-12-15_learned2.tsv",
-  "push_count": 0,
-  "last_pushed": "",
-  "stage": 0,
-  "next_review": "",
+  "push_count": 1,
+  "last_pushed": "2026-12-22 16:05",
+  "stage": 1,
+  "next_review": "2026-12-23",
   "kk": "[ɪkˋstɛnt]"
  },
  {
@@ -7609,10 +7609,10 @@
   "opposite": "background",
   "date_added": "2026-12-15",
   "source": "2026-12-15_learned3.tsv",
-  "push_count": 0,
-  "last_pushed": "",
-  "stage": 0,
-  "next_review": "",
+  "push_count": 1,
+  "last_pushed": "2026-12-22 16:05",
+  "stage": 1,
+  "next_review": "2026-12-23",
   "kk": "[ˋkɑntɛkst]"
  },
  {
@@ -7721,10 +7721,10 @@
   "opposite": "bell pepper",
   "date_added": "2026-12-15",
   "source": "2026-12-15_learned4.tsv",
-  "push_count": 0,
-  "last_pushed": "",
-  "stage": 0,
-  "next_review": "",
+  "push_count": 1,
+  "last_pushed": "2026-12-22 16:05",
+  "stage": 1,
+  "next_review": "2026-12-23",
   "kk": "[swit ˋpɛpɚ]"
  },
  {
@@ -7881,10 +7881,10 @@
   "opposite": "complaint",
   "date_added": "2026-12-15",
   "source": "2026-12-15_learned5.tsv",
-  "push_count": 0,
-  "last_pushed": "",
-  "stage": 0,
-  "next_review": "",
+  "push_count": 1,
+  "last_pushed": "2026-12-22 16:05",
+  "stage": 1,
+  "next_review": "2026-12-23",
   "kk": "[ˏtɛstəˋmoniəl]"
  },
  {
