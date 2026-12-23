@@ -2777,10 +2777,10 @@
   "opposite": "real estate",
   "date_added": "2026-12-13",
   "source": "2026-12-13_core.tsv",
-  "push_count": 0,
-  "last_pushed": "",
-  "stage": 0,
-  "next_review": "",
+  "push_count": 1,
+  "last_pushed": "2026-12-23 14:05",
+  "stage": 1,
+  "next_review": "2026-12-24",
   "kk": "[ˋprɑpɚti]"
  },
  {
@@ -5161,10 +5161,10 @@
   "opposite": "trademark",
   "date_added": "2026-12-16",
   "source": "2026-12-16_auto.tsv",
-  "push_count": 2,
-  "last_pushed": "2026-12-20 08:05",
-  "stage": 2,
-  "next_review": "2026-12-23",
+  "push_count": 3,
+  "last_pushed": "2026-12-23 14:05",
+  "stage": 3,
+  "next_review": "2026-12-30",
   "kk": "[ˋpætənt]"
  },
  {
@@ -5177,10 +5177,10 @@
   "opposite": "site",
   "date_added": "2026-12-16",
   "source": "2026-12-16_auto.tsv",
-  "push_count": 2,
-  "last_pushed": "2026-12-20 08:05",
-  "stage": 2,
-  "next_review": "2026-12-23",
+  "push_count": 3,
+  "last_pushed": "2026-12-23 14:05",
+  "stage": 3,
+  "next_review": "2026-12-30",
   "kk": "[ˋprɛməsəz]"
  },
  {
@@ -5193,10 +5193,10 @@
   "opposite": "recommendation",
   "date_added": "2026-12-16",
   "source": "2026-12-16_auto.tsv",
-  "push_count": 2,
-  "last_pushed": "2026-12-20 08:05",
-  "stage": 2,
-  "next_review": "2026-12-23",
+  "push_count": 3,
+  "last_pushed": "2026-12-23 14:05",
+  "stage": 3,
+  "next_review": "2026-12-30",
   "kk": "[ˋrɛfɚəns]"
  },
  {
@@ -5769,10 +5769,10 @@
   "opposite": "reimburse",
   "date_added": "2026-12-17",
   "source": "2026-12-17_auto.tsv",
-  "push_count": 2,
-  "last_pushed": "2026-12-20 08:05",
-  "stage": 2,
-  "next_review": "2026-12-23",
+  "push_count": 3,
+  "last_pushed": "2026-12-23 14:05",
+  "stage": 3,
+  "next_review": "2026-12-30",
   "kk": "[ˋkɑmpənˏset]"
  },
  {
@@ -5785,10 +5785,10 @@
   "opposite": "partial",
   "date_added": "2026-12-17",
   "source": "2026-12-17_auto.tsv",
-  "push_count": 2,
-  "last_pushed": "2026-12-20 10:05",
-  "stage": 2,
-  "next_review": "2026-12-23",
+  "push_count": 3,
+  "last_pushed": "2026-12-23 14:05",
+  "stage": 3,
+  "next_review": "2026-12-30",
   "kk": "[ˏkɑmpriˋhɛnsɪv]"
  },
  {
@@ -5801,10 +5801,10 @@
   "opposite": "refer to",
   "date_added": "2026-12-17",
   "source": "2026-12-17_auto.tsv",
-  "push_count": 2,
-  "last_pushed": "2026-12-20 10:05",
-  "stage": 2,
-  "next_review": "2026-12-23",
+  "push_count": 3,
+  "last_pushed": "2026-12-23 14:05",
+  "stage": 3,
+  "next_review": "2026-12-30",
   "kk": "[kənˋsʌlt]"
  },
  {
@@ -5817,10 +5817,10 @@
   "opposite": "subcontractor",
   "date_added": "2026-12-17",
   "source": "2026-12-17_auto.tsv",
-  "push_count": 2,
-  "last_pushed": "2026-12-20 10:05",
-  "stage": 2,
-  "next_review": "2026-12-23",
+  "push_count": 3,
+  "last_pushed": "2026-12-23 14:05",
+  "stage": 3,
+  "next_review": "2026-12-30",
   "kk": "[ˋkɑnˏtræktɚ]"
  },
  {
@@ -5833,10 +5833,10 @@
   "opposite": "adjourn",
   "date_added": "2026-12-17",
   "source": "2026-12-17_auto.tsv",
-  "push_count": 2,
-  "last_pushed": "2026-12-20 10:05",
-  "stage": 2,
-  "next_review": "2026-12-23",
+  "push_count": 3,
+  "last_pushed": "2026-12-23 14:05",
+  "stage": 3,
+  "next_review": "2026-12-30",
   "kk": "[kənˋvin]"
  },
  {
@@ -6185,10 +6185,10 @@
   "opposite": "as a thank-you",
   "date_added": "2026-12-17",
   "source": "2026-12-17_auto.tsv",
-  "push_count": 0,
-  "last_pushed": "",
-  "stage": 0,
-  "next_review": "",
+  "push_count": 1,
+  "last_pushed": "2026-12-23 14:05",
+  "stage": 1,
+  "next_review": "2026-12-24",
   "kk": "[æz ə ˋtokən ʌv əˏpriʃiˋeʃən]"
  },
  {
@@ -6473,10 +6473,10 @@
   "opposite": "walkway",
   "date_added": "2026-12-18",
   "source": "2026-12-18_auto.tsv",
-  "push_count": 2,
-  "last_pushed": "2026-12-20 10:05",
-  "stage": 2,
-  "next_review": "2026-12-23",
+  "push_count": 3,
+  "last_pushed": "2026-12-23 14:05",
+  "stage": 3,
+  "next_review": "2026-12-30",
   "kk": "[aɪl]"
  },
  {
@@ -6489,10 +6489,10 @@
   "opposite": "option",
   "date_added": "2026-12-18",
   "source": "2026-12-18_auto.tsv",
-  "push_count": 2,
-  "last_pushed": "2026-12-20 10:05",
-  "stage": 2,
-  "next_review": "2026-12-23",
+  "push_count": 3,
+  "last_pushed": "2026-12-23 14:05",
+  "stage": 3,
+  "next_review": "2026-12-30",
   "kk": "[ɔlˋtɝnətɪv]"
  },
  {
@@ -6505,10 +6505,10 @@
   "opposite": "clothing",
   "date_added": "2026-12-18",
   "source": "2026-12-18_auto.tsv",
-  "push_count": 2,
-  "last_pushed": "2026-12-20 10:05",
-  "stage": 2,
-  "next_review": "2026-12-23",
+  "push_count": 3,
+  "last_pushed": "2026-12-23 14:05",
+  "stage": 3,
+  "next_review": "2026-12-30",
   "kk": "[əˋpærəl]"
  },
  {
@@ -6521,10 +6521,10 @@
   "opposite": "help",
   "date_added": "2026-12-18",
   "source": "2026-12-18_auto.tsv",
-  "push_count": 2,
-  "last_pushed": "2026-12-20 10:05",
-  "stage": 2,
-  "next_review": "2026-12-23",
+  "push_count": 3,
+  "last_pushed": "2026-12-23 14:05",
+  "stage": 3,
+  "next_review": "2026-12-30",
   "kk": "[əˋsɪstəns]"
  },
  {
@@ -6537,10 +6537,10 @@
   "opposite": "absence",
   "date_added": "2026-12-18",
   "source": "2026-12-18_auto.tsv",
-  "push_count": 2,
-  "last_pushed": "2026-12-20 10:05",
-  "stage": 2,
-  "next_review": "2026-12-23",
+  "push_count": 3,
+  "last_pushed": "2026-12-23 14:05",
+  "stage": 3,
+  "next_review": "2026-12-30",
   "kk": "[əˋtɛndəns]"
  },
  {
@@ -6665,10 +6665,10 @@
   "opposite": "advance",
   "date_added": "2026-12-18",
   "source": "2026-12-15_learned26.tsv",
-  "push_count": 2,
-  "last_pushed": "2026-12-20 10:05",
-  "stage": 2,
-  "next_review": "2026-12-23",
+  "push_count": 3,
+  "last_pushed": "2026-12-23 14:05",
+  "stage": 3,
+  "next_review": "2026-12-30",
   "kk": "[dɪˋfɝ]"
  },
  {
@@ -6793,10 +6793,10 @@
   "opposite": "",
   "date_added": "2026-12-18",
   "source": "2026-12-15_learned16.tsv",
-  "push_count": 2,
-  "last_pushed": "2026-12-20 10:05",
-  "stage": 2,
-  "next_review": "2026-12-23",
+  "push_count": 3,
+  "last_pushed": "2026-12-23 14:05",
+  "stage": 3,
+  "next_review": "2026-12-30",
   "kk": "[ˋɪnfrəˏstrʌktʃɚ]"
  },
  {
@@ -6889,10 +6889,10 @@
   "opposite": "unskilled",
   "date_added": "2026-12-18",
   "source": "2026-12-15_learned25.tsv",
-  "push_count": 2,
-  "last_pushed": "2026-12-20 10:05",
-  "stage": 2,
-  "next_review": "2026-12-23",
+  "push_count": 3,
+  "last_pushed": "2026-12-23 14:05",
+  "stage": 3,
+  "next_review": "2026-12-30",
   "kk": "[prəˋfɪʃənt]"
  },
  {
@@ -6905,10 +6905,10 @@
   "opposite": "front desk clerk",
   "date_added": "2026-12-18",
   "source": "2026-12-18_auto.tsv",
-  "push_count": 0,
-  "last_pushed": "",
-  "stage": 0,
-  "next_review": "",
+  "push_count": 1,
+  "last_pushed": "2026-12-23 14:05",
+  "stage": 1,
+  "next_review": "2026-12-24",
   "kk": "[rɪˋsɛpʃənɪst]"
  },
  {
@@ -6985,10 +6985,10 @@
   "opposite": "because of",
   "date_added": "2026-12-18",
   "source": "2026-12-15_learned6.tsv",
-  "push_count": 2,
-  "last_pushed": "2026-12-20 10:05",
-  "stage": 2,
-  "next_review": "2026-12-23",
+  "push_count": 3,
+  "last_pushed": "2026-12-23 14:05",
+  "stage": 3,
+  "next_review": "2026-12-30",
   "kk": "[ɑn əˋkaʊnt ʌv]"
  },
  {
@@ -7209,10 +7209,10 @@
   "opposite": "ripe",
   "date_added": "2026-12-15",
   "source": "2026-12-15_learned.tsv",
-  "push_count": 2,
-  "last_pushed": "2026-12-20 10:05",
-  "stage": 2,
-  "next_review": "2026-12-23",
+  "push_count": 3,
+  "last_pushed": "2026-12-23 14:05",
+  "stage": 3,
+  "next_review": "2026-12-30",
   "kk": "[ʌnˋraɪp]"
  },
  {
@@ -7369,10 +7369,10 @@
   "opposite": "relationship",
   "date_added": "2026-12-15",
   "source": "2026-12-15_learned2.tsv",
-  "push_count": 2,
-  "last_pushed": "2026-12-20 10:05",
-  "stage": 2,
-  "next_review": "2026-12-23",
+  "push_count": 3,
+  "last_pushed": "2026-12-23 14:05",
+  "stage": 3,
+  "next_review": "2026-12-30",
   "kk": "[ˏsɪtʃuˋeʃənʃɪp]"
  },
  {
@@ -7801,10 +7801,10 @@
   "opposite": "preserve",
   "date_added": "2026-12-15",
   "source": "2026-12-15_learned4.tsv",
-  "push_count": 0,
-  "last_pushed": "",
-  "stage": 0,
-  "next_review": "",
+  "push_count": 1,
+  "last_pushed": "2026-12-23 14:05",
+  "stage": 1,
+  "next_review": "2026-12-24",
   "kk": "[spɔɪl]"
  },
  {
@@ -7929,10 +7929,10 @@
   "opposite": "",
   "date_added": "2026-12-15",
   "source": "2026-12-15_learned5.tsv",
-  "push_count": 0,
-  "last_pushed": "",
-  "stage": 0,
-  "next_review": "",
+  "push_count": 1,
+  "last_pushed": "2026-12-23 14:05",
+  "stage": 1,
+  "next_review": "2026-12-24",
   "kk": "[ɪt kænt bi hɛlpt]"
  },
  {
@@ -8041,10 +8041,10 @@
   "opposite": "portion",
   "date_added": "2026-12-15",
   "source": "2026-12-15_learned6.tsv",
-  "push_count": 0,
-  "last_pushed": "",
-  "stage": 0,
-  "next_review": "",
+  "push_count": 1,
+  "last_pushed": "2026-12-23 14:05",
+  "stage": 1,
+  "next_review": "2026-12-24",
   "kk": "[slaɪs]"
  },
  {
