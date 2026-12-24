@@ -2841,10 +2841,10 @@
   "opposite": "stockholder",
   "date_added": "2026-12-13",
   "source": "2026-12-13_core.tsv",
-  "push_count": 0,
-  "last_pushed": "",
-  "stage": 0,
-  "next_review": "",
+  "push_count": 1,
+  "last_pushed": "2026-12-24 10:05",
+  "stage": 1,
+  "next_review": "2026-12-25",
   "kk": "[ˋʃɛrˏholdɚ]"
  },
  {
@@ -6249,10 +6249,10 @@
   "opposite": "considering",
   "date_added": "2026-12-17",
   "source": "2026-12-17_auto.tsv",
-  "push_count": 0,
-  "last_pushed": "",
-  "stage": 0,
-  "next_review": "",
+  "push_count": 1,
+  "last_pushed": "2026-12-24 10:05",
+  "stage": 1,
+  "next_review": "2026-12-25",
   "kk": "[ɪn laɪt ʌv]"
  },
  {
@@ -6969,10 +6969,10 @@
   "opposite": "consider",
   "date_added": "2026-12-18",
   "source": "2026-12-18_auto.tsv",
-  "push_count": 0,
-  "last_pushed": "",
-  "stage": 0,
-  "next_review": "",
+  "push_count": 1,
+  "last_pushed": "2026-12-24 10:05",
+  "stage": 1,
+  "next_review": "2026-12-25",
   "kk": "[tek ˋɪntu əˋkaʊnt]"
  },
  {
@@ -7657,10 +7657,10 @@
   "opposite": "benefit",
   "date_added": "2026-12-15",
   "source": "2026-12-15_learned3.tsv",
-  "push_count": 1,
-  "last_pushed": "2026-12-23 10:05",
-  "stage": 1,
-  "next_review": "2026-12-24",
+  "push_count": 2,
+  "last_pushed": "2026-12-24 10:05",
+  "stage": 2,
+  "next_review": "2026-12-27",
   "kk": "[pɝk]"
  },
  {
@@ -7753,10 +7753,10 @@
   "opposite": "tuna",
   "date_added": "2026-12-15",
   "source": "2026-12-15_learned4.tsv",
-  "push_count": 1,
-  "last_pushed": "2026-12-23 08:05",
-  "stage": 1,
-  "next_review": "2026-12-24",
+  "push_count": 2,
+  "last_pushed": "2026-12-24 10:05",
+  "stage": 2,
+  "next_review": "2026-12-27",
   "kk": "[ˋsæmən]"
  },
  {
@@ -7769,10 +7769,10 @@
   "opposite": "investigation",
   "date_added": "2026-12-15",
   "source": "2026-12-15_learned4.tsv",
-  "push_count": 1,
-  "last_pushed": "2026-12-23 10:05",
-  "stage": 1,
-  "next_review": "2026-12-24",
+  "push_count": 2,
+  "last_pushed": "2026-12-24 10:05",
+  "stage": 2,
+  "next_review": "2026-12-27",
   "kk": "[prob]"
  },
  {
@@ -7785,10 +7785,10 @@
   "opposite": "soggy",
   "date_added": "2026-12-15",
   "source": "2026-12-15_learned4.tsv",
-  "push_count": 1,
-  "last_pushed": "2026-12-23 12:05",
-  "stage": 1,
-  "next_review": "2026-12-24",
+  "push_count": 2,
+  "last_pushed": "2026-12-24 10:05",
+  "stage": 2,
+  "next_review": "2026-12-27",
   "kk": "[ˋkrɪspi]"
  },
  {
@@ -7801,10 +7801,10 @@
   "opposite": "preserve",
   "date_added": "2026-12-15",
   "source": "2026-12-15_learned4.tsv",
-  "push_count": 1,
-  "last_pushed": "2026-12-23 14:05",
-  "stage": 1,
-  "next_review": "2026-12-24",
+  "push_count": 2,
+  "last_pushed": "2026-12-24 10:05",
+  "stage": 2,
+  "next_review": "2026-12-27",
   "kk": "[spɔɪl]"
  },
  {
@@ -7817,10 +7817,10 @@
   "opposite": "audience",
   "date_added": "2026-12-15",
   "source": "2026-12-15_learned4.tsv",
-  "push_count": 1,
-  "last_pushed": "2026-12-23 16:05",
-  "stage": 1,
-  "next_review": "2026-12-24",
+  "push_count": 2,
+  "last_pushed": "2026-12-24 10:05",
+  "stage": 2,
+  "next_review": "2026-12-27",
   "kk": "[ˋmuˏviˏgoɚ]"
  },
  {
@@ -7913,10 +7913,10 @@
   "opposite": "bcc",
   "date_added": "2026-12-15",
   "source": "2026-12-15_learned5.tsv",
-  "push_count": 1,
-  "last_pushed": "2026-12-23 12:05",
-  "stage": 1,
-  "next_review": "2026-12-24",
+  "push_count": 2,
+  "last_pushed": "2026-12-24 10:05",
+  "stage": 2,
+  "next_review": "2026-12-27",
   "kk": "[ˏsiˋsi]"
  },
  {
@@ -7929,10 +7929,10 @@
   "opposite": "",
   "date_added": "2026-12-15",
   "source": "2026-12-15_learned5.tsv",
-  "push_count": 1,
-  "last_pushed": "2026-12-23 14:05",
-  "stage": 1,
-  "next_review": "2026-12-24",
+  "push_count": 2,
+  "last_pushed": "2026-12-24 10:05",
+  "stage": 2,
+  "next_review": "2026-12-27",
   "kk": "[ɪt kænt bi hɛlpt]"
  },
  {
@@ -7945,10 +7945,10 @@
   "opposite": "needless to say",
   "date_added": "2026-12-15",
   "source": "2026-12-15_learned5.tsv",
-  "push_count": 1,
-  "last_pushed": "2026-12-23 16:05",
-  "stage": 1,
-  "next_review": "2026-12-24",
+  "push_count": 2,
+  "last_pushed": "2026-12-24 10:05",
+  "stage": 2,
+  "next_review": "2026-12-27",
   "kk": "[ɪt goz wɪˋθaʊt ˋseɪŋ]"
  },
  {
@@ -7961,10 +7961,10 @@
   "opposite": "fall on hard times",
   "date_added": "2026-12-15",
   "source": "2026-12-15_learned5.tsv",
-  "push_count": 1,
-  "last_pushed": "2026-12-23 18:05",
-  "stage": 1,
-  "next_review": "2026-12-24",
+  "push_count": 2,
+  "last_pushed": "2026-12-24 10:05",
+  "stage": 2,
+  "next_review": "2026-12-27",
   "kk": "[lænd ɑn jɔr fit]"
  },
  {
@@ -8041,10 +8041,10 @@
   "opposite": "portion",
   "date_added": "2026-12-15",
   "source": "2026-12-15_learned6.tsv",
-  "push_count": 1,
-  "last_pushed": "2026-12-23 14:05",
-  "stage": 1,
-  "next_review": "2026-12-24",
+  "push_count": 2,
+  "last_pushed": "2026-12-24 10:05",
+  "stage": 2,
+  "next_review": "2026-12-27",
   "kk": "[slaɪs]"
  },
  {
@@ -8057,10 +8057,10 @@
   "opposite": "considering",
   "date_added": "2026-12-15",
   "source": "2026-12-15_learned6.tsv",
-  "push_count": 1,
-  "last_pushed": "2026-12-23 16:05",
-  "stage": 1,
-  "next_review": "2026-12-24",
+  "push_count": 2,
+  "last_pushed": "2026-12-24 10:05",
+  "stage": 2,
+  "next_review": "2026-12-27",
   "kk": "[ɪn vju ʌv]"
  },
  {
@@ -8073,10 +8073,10 @@
   "opposite": "realistic",
   "date_added": "2026-12-15",
   "source": "2026-12-15_learned6.tsv",
-  "push_count": 1,
-  "last_pushed": "2026-12-23 18:05",
-  "stage": 1,
-  "next_review": "2026-12-24",
+  "push_count": 2,
+  "last_pushed": "2026-12-24 10:05",
+  "stage": 2,
+  "next_review": "2026-12-27",
   "kk": "[paɪ ɪn ðə skaɪ]"
  },
  {
@@ -8153,10 +8153,10 @@
   "opposite": "COB",
   "date_added": "2026-12-15",
   "source": "2026-12-15_learned7.tsv",
-  "push_count": 1,
-  "last_pushed": "2026-12-23 16:05",
-  "stage": 1,
-  "next_review": "2026-12-24",
+  "push_count": 2,
+  "last_pushed": "2026-12-24 10:05",
+  "stage": 2,
+  "next_review": "2026-12-27",
   "kk": "[ˏiˏoˋdi]"
  },
  {
@@ -8169,10 +8169,10 @@
   "opposite": "",
   "date_added": "2026-12-15",
   "source": "2026-12-15_learned7.tsv",
-  "push_count": 1,
-  "last_pushed": "2026-12-23 18:05",
-  "stage": 1,
-  "next_review": "2026-12-24",
+  "push_count": 2,
+  "last_pushed": "2026-12-24 10:05",
+  "stage": 2,
+  "next_review": "2026-12-27",
   "kk": "[kæn wi hæv ðə rum]"
  },
  {
@@ -8297,10 +8297,10 @@
   "opposite": "",
   "date_added": "2026-12-15",
   "source": "2026-12-15_learned8.tsv",
-  "push_count": 1,
-  "last_pushed": "2026-12-23 16:05",
-  "stage": 1,
-  "next_review": "2026-12-24",
+  "push_count": 2,
+  "last_pushed": "2026-12-24 10:05",
+  "stage": 2,
+  "next_review": "2026-12-27",
   "kk": "[gɛt tu ðə ˋbɑtəm ʌv]"
  },
  {
@@ -8313,10 +8313,10 @@
   "opposite": "",
   "date_added": "2026-12-15",
   "source": "2026-12-15_learned8.tsv",
-  "push_count": 1,
-  "last_pushed": "2026-12-23 18:05",
-  "stage": 1,
-  "next_review": "2026-12-24",
+  "push_count": 2,
+  "last_pushed": "2026-12-24 10:05",
+  "stage": 2,
+  "next_review": "2026-12-27",
   "kk": "[stret ʌp ɔr ɑn ðə rɑks]"
  },
  {
@@ -8457,10 +8457,10 @@
   "opposite": "complain",
   "date_added": "2026-12-15",
   "source": "2026-12-15_learned9.tsv",
-  "push_count": 1,
-  "last_pushed": "2026-12-23 16:05",
-  "stage": 1,
-  "next_review": "2026-12-24",
+  "push_count": 2,
+  "last_pushed": "2026-12-24 10:05",
+  "stage": 2,
+  "next_review": "2026-12-27",
   "kk": "[sʌk ɪt ʌp]"
  },
  {
@@ -8473,10 +8473,10 @@
   "opposite": "hurry up",
   "date_added": "2026-12-15",
   "source": "2026-12-15_learned9.tsv",
-  "push_count": 1,
-  "last_pushed": "2026-12-23 18:05",
-  "stage": 1,
-  "next_review": "2026-12-24",
+  "push_count": 2,
+  "last_pushed": "2026-12-24 10:05",
+  "stage": 2,
+  "next_review": "2026-12-27",
   "kk": "[hold jɔr ˋhɔrsəz]"
  },
  {
@@ -8601,10 +8601,10 @@
   "opposite": "",
   "date_added": "2026-12-15",
   "source": "2026-12-15_learned10.tsv",
-  "push_count": 1,
-  "last_pushed": "2026-12-23 16:05",
-  "stage": 1,
-  "next_review": "2026-12-24",
+  "push_count": 2,
+  "last_pushed": "2026-12-24 10:05",
+  "stage": 2,
+  "next_review": "2026-12-27",
   "kk": "[selz pɪtʃ]"
  },
  {
@@ -8617,10 +8617,10 @@
   "opposite": "pay in cash",
   "date_added": "2026-12-15",
   "source": "2026-12-15_learned10.tsv",
-  "push_count": 1,
-  "last_pushed": "2026-12-23 18:05",
-  "stage": 1,
-  "next_review": "2026-12-24",
+  "push_count": 2,
+  "last_pushed": "2026-12-24 10:05",
+  "stage": 2,
+  "next_review": "2026-12-27",
   "kk": "[pʊt ɪt ɑn]"
  },
  {
@@ -8745,10 +8745,10 @@
   "opposite": "reject",
   "date_added": "2026-12-15",
   "source": "2026-12-15_learned11.tsv",
-  "push_count": 1,
-  "last_pushed": "2026-12-23 18:05",
-  "stage": 1,
-  "next_review": "2026-12-24",
+  "push_count": 2,
+  "last_pushed": "2026-12-24 10:05",
+  "stage": 2,
+  "next_review": "2026-12-27",
   "kk": "[ˋrætəˏfaɪ]"
  },
  {
