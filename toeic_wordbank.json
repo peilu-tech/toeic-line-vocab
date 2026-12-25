@@ -1593,10 +1593,10 @@
   "opposite": "cost",
   "date_added": "2026-12-13",
   "source": "2026-12-13_core.tsv",
-  "push_count": 3,
-  "last_pushed": "2026-12-18 14:05",
-  "stage": 3,
-  "next_review": "2026-12-25",
+  "push_count": 4,
+  "last_pushed": "2026-12-25 18:05",
+  "stage": 4,
+  "next_review": "2027-01-08",
   "kk": "[ɪkˋspɛns]"
  },
  {
@@ -1609,10 +1609,10 @@
   "opposite": "inspection",
   "date_added": "2026-12-13",
   "source": "2026-12-13_core.tsv",
-  "push_count": 3,
-  "last_pushed": "2026-12-18 14:05",
-  "stage": 3,
-  "next_review": "2026-12-25",
+  "push_count": 4,
+  "last_pushed": "2026-12-25 18:05",
+  "stage": 4,
+  "next_review": "2027-01-08",
   "kk": "[ˋɔdɪt]"
  },
  {
@@ -1625,10 +1625,10 @@
   "opposite": "financial",
   "date_added": "2026-12-13",
   "source": "2026-12-13_core.tsv",
-  "push_count": 3,
-  "last_pushed": "2026-12-18 14:05",
-  "stage": 3,
-  "next_review": "2026-12-25",
+  "push_count": 4,
+  "last_pushed": "2026-12-25 18:05",
+  "stage": 4,
+  "next_review": "2027-01-08",
   "kk": "[ˋfɪskəl]"
  },
  {
@@ -1641,10 +1641,10 @@
   "opposite": "lucrative",
   "date_added": "2026-12-13",
   "source": "2026-12-13_core.tsv",
-  "push_count": 3,
-  "last_pushed": "2026-12-18 14:05",
-  "stage": 3,
-  "next_review": "2026-12-25",
+  "push_count": 4,
+  "last_pushed": "2026-12-25 18:05",
+  "stage": 4,
+  "next_review": "2027-01-08",
   "kk": "[ˋprɑfətəbəl]"
  },
  {
@@ -1657,10 +1657,10 @@
   "opposite": "quote",
   "date_added": "2026-12-13",
   "source": "2026-12-13_core.tsv",
-  "push_count": 3,
-  "last_pushed": "2026-12-18 14:05",
-  "stage": 3,
-  "next_review": "2026-12-25",
+  "push_count": 4,
+  "last_pushed": "2026-12-25 18:05",
+  "stage": 4,
+  "next_review": "2027-01-08",
   "kk": "[ˋɛstəmət]"
  },
  {
@@ -1673,10 +1673,10 @@
   "opposite": "down payment",
   "date_added": "2026-12-13",
   "source": "2026-12-13_core.tsv",
-  "push_count": 3,
-  "last_pushed": "2026-12-18 14:05",
-  "stage": 3,
-  "next_review": "2026-12-25",
+  "push_count": 4,
+  "last_pushed": "2026-12-25 18:05",
+  "stage": 4,
+  "next_review": "2027-01-08",
   "kk": "[dəˋpɑzɪt]"
  },
  {
@@ -3001,10 +3001,10 @@
   "opposite": "breakdown",
   "date_added": "2026-12-13",
   "source": "2026-12-13_core.tsv",
-  "push_count": 0,
-  "last_pushed": "",
-  "stage": 0,
-  "next_review": "",
+  "push_count": 1,
+  "last_pushed": "2026-12-25 18:05",
+  "stage": 1,
+  "next_review": "2026-12-26",
   "kk": "[mælˋfʌŋkʃən]"
  },
  {
@@ -3209,10 +3209,10 @@
   "opposite": "front desk",
   "date_added": "2026-12-14",
   "source": "2026-12-14_auto.tsv",
-  "push_count": 3,
-  "last_pushed": "2026-12-18 14:05",
-  "stage": 3,
-  "next_review": "2026-12-25",
+  "push_count": 4,
+  "last_pushed": "2026-12-25 18:05",
+  "stage": 4,
+  "next_review": "2027-01-08",
   "kk": "[rɪˋsɛpʃən]"
  },
  {
@@ -3225,10 +3225,10 @@
   "opposite": "opening",
   "date_added": "2026-12-14",
   "source": "2026-12-14_auto.tsv",
-  "push_count": 3,
-  "last_pushed": "2026-12-18 14:05",
-  "stage": 3,
-  "next_review": "2026-12-25",
+  "push_count": 4,
+  "last_pushed": "2026-12-25 18:05",
+  "stage": 4,
+  "next_review": "2027-01-08",
   "kk": "[ˋvekənsi]"
  },
  {
@@ -3241,10 +3241,10 @@
   "opposite": "applicant",
   "date_added": "2026-12-14",
   "source": "2026-12-14_auto.tsv",
-  "push_count": 3,
-  "last_pushed": "2026-12-18 14:05",
-  "stage": 3,
-  "next_review": "2026-12-25",
+  "push_count": 4,
+  "last_pushed": "2026-12-25 18:05",
+  "stage": 4,
+  "next_review": "2027-01-08",
   "kk": "[ˋkændədet]"
  },
  {
@@ -3257,10 +3257,10 @@
   "opposite": "salary",
   "date_added": "2026-12-14",
   "source": "2026-12-14_auto.tsv",
-  "push_count": 3,
-  "last_pushed": "2026-12-18 14:05",
-  "stage": 3,
-  "next_review": "2026-12-25",
+  "push_count": 4,
+  "last_pushed": "2026-12-25 18:05",
+  "stage": 4,
+  "next_review": "2027-01-08",
   "kk": "[ˋpeˏrol]"
  },
  {
@@ -3273,10 +3273,10 @@
   "opposite": "travel",
   "date_added": "2026-12-14",
   "source": "2026-12-14_auto.tsv",
-  "push_count": 3,
-  "last_pushed": "2026-12-18 14:05",
-  "stage": 3,
-  "next_review": "2026-12-25",
+  "push_count": 4,
+  "last_pushed": "2026-12-25 18:05",
+  "stage": 4,
+  "next_review": "2027-01-08",
   "kk": "[kəˋmjut]"
  },
  {
@@ -3289,10 +3289,10 @@
   "opposite": "remainder",
   "date_added": "2026-12-14",
   "source": "2026-12-14_auto.tsv",
-  "push_count": 3,
-  "last_pushed": "2026-12-18 14:05",
-  "stage": 3,
-  "next_review": "2026-12-25",
+  "push_count": 4,
+  "last_pushed": "2026-12-25 18:05",
+  "stage": 4,
+  "next_review": "2027-01-08",
   "kk": "[ˋbæləns]"
  },
  {
@@ -3305,10 +3305,10 @@
   "opposite": "deal",
   "date_added": "2026-12-14",
   "source": "2026-12-14_auto.tsv",
-  "push_count": 3,
-  "last_pushed": "2026-12-18 14:05",
-  "stage": 3,
-  "next_review": "2026-12-25",
+  "push_count": 4,
+  "last_pushed": "2026-12-25 18:05",
+  "stage": 4,
+  "next_review": "2027-01-08",
   "kk": "[trænˋzækʃən]"
  },
  {
@@ -3321,10 +3321,10 @@
   "opposite": "deposit",
   "date_added": "2026-12-14",
   "source": "2026-12-14_auto.tsv",
-  "push_count": 3,
-  "last_pushed": "2026-12-18 14:05",
-  "stage": 3,
-  "next_review": "2026-12-25",
+  "push_count": 4,
+  "last_pushed": "2026-12-25 18:05",
+  "stage": 4,
+  "next_review": "2027-01-08",
   "kk": "[wɪðˋdrɔ]"
  },
  {
@@ -3337,10 +3337,10 @@
   "opposite": "borrow",
   "date_added": "2026-12-14",
   "source": "2026-12-14_auto.tsv",
-  "push_count": 3,
-  "last_pushed": "2026-12-18 14:05",
-  "stage": 3,
-  "next_review": "2026-12-25",
+  "push_count": 4,
+  "last_pushed": "2026-12-25 18:05",
+  "stage": 4,
+  "next_review": "2027-01-08",
   "kk": "[lon]"
  },
  {
@@ -3353,10 +3353,10 @@
   "opposite": "amend",
   "date_added": "2026-12-14",
   "source": "2026-12-14_auto.tsv",
-  "push_count": 3,
-  "last_pushed": "2026-12-18 16:05",
-  "stage": 3,
-  "next_review": "2026-12-25",
+  "push_count": 4,
+  "last_pushed": "2026-12-25 18:05",
+  "stage": 4,
+  "next_review": "2027-01-08",
   "kk": "[rɪˋvaɪz]"
  },
  {
@@ -3369,10 +3369,10 @@
   "opposite": "hand in",
   "date_added": "2026-12-14",
   "source": "2026-12-14_auto.tsv",
-  "push_count": 3,
-  "last_pushed": "2026-12-18 16:05",
-  "stage": 3,
-  "next_review": "2026-12-25",
+  "push_count": 4,
+  "last_pushed": "2026-12-25 18:05",
+  "stage": 4,
+  "next_review": "2027-01-08",
   "kk": "[səbˋmɪt]"
  },
  {
@@ -3385,10 +3385,10 @@
   "opposite": "reject",
   "date_added": "2026-12-14",
   "source": "2026-12-14_auto.tsv",
-  "push_count": 3,
-  "last_pushed": "2026-12-18 16:05",
-  "stage": 3,
-  "next_review": "2026-12-25",
+  "push_count": 4,
+  "last_pushed": "2026-12-25 18:05",
+  "stage": 4,
+  "next_review": "2027-01-08",
   "kk": "[əˋpruv]"
  },
  {
@@ -3401,10 +3401,10 @@
   "opposite": "enclose",
   "date_added": "2026-12-14",
   "source": "2026-12-14_auto.tsv",
-  "push_count": 3,
-  "last_pushed": "2026-12-18 16:05",
-  "stage": 3,
-  "next_review": "2026-12-25",
+  "push_count": 4,
+  "last_pushed": "2026-12-25 18:05",
+  "stage": 4,
+  "next_review": "2027-01-08",
   "kk": "[əˋtætʃ]"
  },
  {
@@ -7145,10 +7145,10 @@
   "opposite": "promptly",
   "date_added": "2026-12-18",
   "source": "2026-12-18_auto.tsv",
-  "push_count": 0,
-  "last_pushed": "",
-  "stage": 0,
-  "next_review": "",
+  "push_count": 1,
+  "last_pushed": "2026-12-25 18:05",
+  "stage": 1,
+  "next_review": "2026-12-26",
   "kk": "[ɪn ə ˋtaɪmli ˋmænɚ]"
  },
  {
@@ -8281,10 +8281,10 @@
   "opposite": "giving up",
   "date_added": "2026-12-15",
   "source": "2026-12-15_learned7.tsv",
-  "push_count": 0,
-  "last_pushed": "",
-  "stage": 0,
-  "next_review": "",
+  "push_count": 1,
+  "last_pushed": "2026-12-25 18:05",
+  "stage": 1,
+  "next_review": "2026-12-26",
   "kk": "[ˏpɝsəˋvɪrəns]"
  },
  {
@@ -8409,10 +8409,10 @@
   "opposite": "",
   "date_added": "2026-12-15",
   "source": "2026-12-15_learned8.tsv",
-  "push_count": 0,
-  "last_pushed": "",
-  "stage": 0,
-  "next_review": "",
+  "push_count": 1,
+  "last_pushed": "2026-12-25 18:05",
+  "stage": 1,
+  "next_review": "2026-12-26",
   "kk": "[kənˋsɪdɚ ɪt dʌn]"
  },
  {
@@ -8537,10 +8537,10 @@
   "opposite": "resist",
   "date_added": "2026-12-15",
   "source": "2026-12-15_learned9.tsv",
-  "push_count": 0,
-  "last_pushed": "",
-  "stage": 0,
-  "next_review": "",
+  "push_count": 1,
+  "last_pushed": "2026-12-25 18:05",
+  "stage": 1,
+  "next_review": "2026-12-26",
   "kk": "[dʒʌst go wɪð ɪt]"
  },
  {
@@ -8633,10 +8633,10 @@
   "opposite": "",
   "date_added": "2026-12-15",
   "source": "2026-12-15_learned10.tsv",
-  "push_count": 0,
-  "last_pushed": "",
-  "stage": 0,
-  "next_review": "",
+  "push_count": 1,
+  "last_pushed": "2026-12-25 18:05",
+  "stage": 1,
+  "next_review": "2026-12-26",
   "kk": "[ðæt wɑz ə klos kɔl]"
  },
  {
