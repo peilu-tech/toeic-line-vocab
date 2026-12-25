@@ -2953,10 +2953,10 @@
   "opposite": "update",
   "date_added": "2026-12-13",
   "source": "2026-12-13_core.tsv",
-  "push_count": 0,
-  "last_pushed": "",
-  "stage": 0,
-  "next_review": "",
+  "push_count": 1,
+  "last_pushed": "2026-12-25 12:05",
+  "stage": 1,
+  "next_review": "2026-12-26",
   "kk": "[əpˋgred]"
  },
  {
@@ -5369,10 +5369,10 @@
   "opposite": "in violation of",
   "date_added": "2026-12-16",
   "source": "2026-12-16_auto.tsv",
-  "push_count": 2,
-  "last_pushed": "2026-12-22 08:05",
-  "stage": 2,
-  "next_review": "2026-12-25",
+  "push_count": 3,
+  "last_pushed": "2026-12-25 12:05",
+  "stage": 3,
+  "next_review": "2027-01-01",
   "kk": "[ɪn kəmˋplaɪəns wɪð]"
  },
  {
@@ -5385,10 +5385,10 @@
   "opposite": "in advance",
   "date_added": "2026-12-16",
   "source": "2026-12-16_auto.tsv",
-  "push_count": 2,
-  "last_pushed": "2026-12-22 08:05",
-  "stage": 2,
-  "next_review": "2026-12-25",
+  "push_count": 3,
+  "last_pushed": "2026-12-25 12:05",
+  "stage": 3,
+  "next_review": "2027-01-01",
   "kk": "[ɑn ʃɔrt ˋnotəs]"
  },
  {
@@ -5401,10 +5401,10 @@
   "opposite": "as soon as possible",
   "date_added": "2026-12-16",
   "source": "2026-12-16_auto.tsv",
-  "push_count": 2,
-  "last_pushed": "2026-12-22 08:05",
-  "stage": 2,
-  "next_review": "2026-12-25",
+  "push_count": 3,
+  "last_pushed": "2026-12-25 12:05",
+  "stage": 3,
+  "next_review": "2027-01-01",
   "kk": "[æt wʌnz ˋɝliəst kənˋvinjəns]"
  },
  {
@@ -5417,10 +5417,10 @@
   "opposite": "draft",
   "date_added": "2026-12-16",
   "source": "2026-12-16_auto.tsv",
-  "push_count": 2,
-  "last_pushed": "2026-12-22 08:05",
-  "stage": 2,
-  "next_review": "2026-12-25",
+  "push_count": 3,
+  "last_pushed": "2026-12-25 12:05",
+  "stage": 3,
+  "next_review": "2027-01-01",
   "kk": "[drɔ ʌp]"
  },
  {
@@ -5945,10 +5945,10 @@
   "opposite": "avoid",
   "date_added": "2026-12-17",
   "source": "2026-12-17_auto.tsv",
-  "push_count": 2,
-  "last_pushed": "2026-12-22 08:05",
-  "stage": 2,
-  "next_review": "2026-12-25",
+  "push_count": 3,
+  "last_pushed": "2026-12-25 12:05",
+  "stage": 3,
+  "next_review": "2027-01-01",
   "kk": "[ˏɪnˋkɝ]"
  },
  {
@@ -5977,10 +5977,10 @@
   "opposite": "distribution",
   "date_added": "2026-12-17",
   "source": "2026-12-17_auto.tsv",
-  "push_count": 2,
-  "last_pushed": "2026-12-22 08:05",
-  "stage": 2,
-  "next_review": "2026-12-25",
+  "push_count": 3,
+  "last_pushed": "2026-12-25 12:05",
+  "stage": 3,
+  "next_review": "2027-01-01",
   "kk": "[ləˋdʒɪstɪks]"
  },
  {
@@ -5993,10 +5993,10 @@
   "opposite": "in-house",
   "date_added": "2026-12-17",
   "source": "2026-12-17_auto.tsv",
-  "push_count": 2,
-  "last_pushed": "2026-12-22 08:05",
-  "stage": 2,
-  "next_review": "2026-12-25",
+  "push_count": 3,
+  "last_pushed": "2026-12-25 12:05",
+  "stage": 3,
+  "next_review": "2027-01-01",
   "kk": "[ˏaʊtˋsɔrs]"
  },
  {
@@ -6009,10 +6009,10 @@
   "opposite": "drugstore",
   "date_added": "2026-12-17",
   "source": "2026-12-17_auto.tsv",
-  "push_count": 2,
-  "last_pushed": "2026-12-22 08:05",
-  "stage": 2,
-  "next_review": "2026-12-25",
+  "push_count": 3,
+  "last_pushed": "2026-12-25 12:05",
+  "stage": 3,
+  "next_review": "2027-01-01",
   "kk": "[ˋfɑrməsi]"
  },
  {
@@ -6025,10 +6025,10 @@
   "opposite": "standard",
   "date_added": "2026-12-17",
   "source": "2026-12-17_auto.tsv",
-  "push_count": 2,
-  "last_pushed": "2026-12-22 10:05",
-  "stage": 2,
-  "next_review": "2026-12-25",
+  "push_count": 3,
+  "last_pushed": "2026-12-25 12:05",
+  "stage": 3,
+  "next_review": "2027-01-01",
   "kk": "[ˋprimiəm]"
  },
  {
@@ -6041,10 +6041,10 @@
   "opposite": "late",
   "date_added": "2026-12-17",
   "source": "2026-12-17_auto.tsv",
-  "push_count": 2,
-  "last_pushed": "2026-12-22 10:05",
-  "stage": 2,
-  "next_review": "2026-12-25",
+  "push_count": 3,
+  "last_pushed": "2026-12-25 12:05",
+  "stage": 3,
+  "next_review": "2027-01-01",
   "kk": "[ˋpʌŋktʃuəl]"
  },
  {
@@ -6361,10 +6361,10 @@
   "opposite": "be available",
   "date_added": "2026-12-17",
   "source": "2026-12-17_auto.tsv",
-  "push_count": 0,
-  "last_pushed": "",
-  "stage": 0,
-  "next_review": "",
+  "push_count": 1,
+  "last_pushed": "2026-12-25 12:05",
+  "stage": 1,
+  "next_review": "2026-12-26",
   "kk": "[bi sold aʊt]"
  },
  {
@@ -6633,10 +6633,10 @@
   "opposite": "producer",
   "date_added": "2026-12-18",
   "source": "2026-12-18_auto.tsv",
-  "push_count": 2,
-  "last_pushed": "2026-12-22 10:05",
-  "stage": 2,
-  "next_review": "2026-12-25",
+  "push_count": 3,
+  "last_pushed": "2026-12-25 12:05",
+  "stage": 3,
+  "next_review": "2027-01-01",
   "kk": "[kənˋsumɚ]"
  },
  {
@@ -6649,10 +6649,10 @@
   "opposite": "communication",
   "date_added": "2026-12-18",
   "source": "2026-12-18_auto.tsv",
-  "push_count": 2,
-  "last_pushed": "2026-12-22 10:05",
-  "stage": 2,
-  "next_review": "2026-12-25",
+  "push_count": 3,
+  "last_pushed": "2026-12-25 12:05",
+  "stage": 3,
+  "next_review": "2027-01-01",
   "kk": "[ˏkɔrəˋspɑndəns]"
  },
  {
@@ -6681,10 +6681,10 @@
   "opposite": "reliable",
   "date_added": "2026-12-18",
   "source": "2026-12-18_auto.tsv",
-  "push_count": 2,
-  "last_pushed": "2026-12-22 10:05",
-  "stage": 2,
-  "next_review": "2026-12-25",
+  "push_count": 3,
+  "last_pushed": "2026-12-25 12:05",
+  "stage": 3,
+  "next_review": "2027-01-01",
   "kk": "[dɪˋpɛndəbəl]"
  },
  {
@@ -6697,10 +6697,10 @@
   "opposite": "improve",
   "date_added": "2026-12-18",
   "source": "2026-12-18_auto.tsv",
-  "push_count": 2,
-  "last_pushed": "2026-12-22 10:05",
-  "stage": 2,
-  "next_review": "2026-12-25",
+  "push_count": 3,
+  "last_pushed": "2026-12-25 12:05",
+  "stage": 3,
+  "next_review": "2027-01-01",
   "kk": "[dɪˋtɪriɚˏet]"
  },
  {
@@ -6713,10 +6713,10 @@
   "opposite": "conceal",
   "date_added": "2026-12-18",
   "source": "2026-12-18_auto.tsv",
-  "push_count": 2,
-  "last_pushed": "2026-12-22 10:05",
-  "stage": 2,
-  "next_review": "2026-12-25",
+  "push_count": 3,
+  "last_pushed": "2026-12-25 12:05",
+  "stage": 3,
+  "next_review": "2027-01-01",
   "kk": "[dɪsˋkloz]"
  },
  {
@@ -6729,10 +6729,10 @@
   "opposite": "inconsistency",
   "date_added": "2026-12-18",
   "source": "2026-12-18_auto.tsv",
-  "push_count": 2,
-  "last_pushed": "2026-12-22 10:05",
-  "stage": 2,
-  "next_review": "2026-12-25",
+  "push_count": 3,
+  "last_pushed": "2026-12-25 12:05",
+  "stage": 3,
+  "next_review": "2027-01-01",
   "kk": "[dɪˋskrɛpənsi]"
  },
  {
@@ -7097,10 +7097,10 @@
   "opposite": "serve",
   "date_added": "2026-12-18",
   "source": "2026-12-18_auto.tsv",
-  "push_count": 0,
-  "last_pushed": "",
-  "stage": 0,
-  "next_review": "",
+  "push_count": 1,
+  "last_pushed": "2026-12-25 12:05",
+  "stage": 1,
+  "next_review": "2026-12-26",
   "kk": "[ˋketɚ tu]"
  },
  {
@@ -7305,10 +7305,10 @@
   "opposite": "rival",
   "date_added": "2026-12-15",
   "source": "2026-12-15_learned.tsv",
-  "push_count": 2,
-  "last_pushed": "2026-12-22 10:05",
-  "stage": 2,
-  "next_review": "2026-12-25",
+  "push_count": 3,
+  "last_pushed": "2026-12-25 12:05",
+  "stage": 3,
+  "next_review": "2027-01-01",
   "kk": "[ˋnɛməsɪs]"
  },
  {
@@ -7321,10 +7321,10 @@
   "opposite": "hoarse",
   "date_added": "2026-12-15",
   "source": "2026-12-15_learned.tsv",
-  "push_count": 2,
-  "last_pushed": "2026-12-22 10:05",
-  "stage": 2,
-  "next_review": "2026-12-25",
+  "push_count": 3,
+  "last_pushed": "2026-12-25 12:05",
+  "stage": 3,
+  "next_review": "2027-01-01",
   "kk": "[ˋræspi]"
  },
  {
@@ -7337,10 +7337,10 @@
   "opposite": "nailed it",
   "date_added": "2026-12-15",
   "source": "2026-12-15_learned.tsv",
-  "push_count": 2,
-  "last_pushed": "2026-12-22 10:05",
-  "stage": 2,
-  "next_review": "2026-12-25",
+  "push_count": 3,
+  "last_pushed": "2026-12-25 12:05",
+  "stage": 3,
+  "next_review": "2027-01-01",
   "kk": "[ˏʌndɚˋstʊd ði əˋsaɪnmənt]"
  },
  {
@@ -8233,10 +8233,10 @@
   "opposite": "",
   "date_added": "2026-12-15",
   "source": "2026-12-15_learned7.tsv",
-  "push_count": 0,
-  "last_pushed": "",
-  "stage": 0,
-  "next_review": "",
+  "push_count": 1,
+  "last_pushed": "2026-12-25 12:05",
+  "stage": 1,
+  "next_review": "2026-12-26",
   "kk": "[bist]"
  },
  {
@@ -8361,10 +8361,10 @@
   "opposite": "take the blame",
   "date_added": "2026-12-15",
   "source": "2026-12-15_learned8.tsv",
-  "push_count": 0,
-  "last_pushed": "",
-  "stage": 0,
-  "next_review": "",
+  "push_count": 1,
+  "last_pushed": "2026-12-25 12:05",
+  "stage": 1,
+  "next_review": "2026-12-26",
   "kk": "[dont pʊt ɪt ɑn mi]"
  },
  {
@@ -8489,10 +8489,10 @@
   "opposite": "",
   "date_added": "2026-12-15",
   "source": "2026-12-15_learned9.tsv",
-  "push_count": 0,
-  "last_pushed": "",
-  "stage": 0,
-  "next_review": "",
+  "push_count": 1,
+  "last_pushed": "2026-12-25 12:05",
+  "stage": 1,
+  "next_review": "2026-12-26",
   "kk": "[ɪts əˋbaʊt taɪm]"
  },
  {
