@@ -193,8 +193,8 @@ else:
 
 stamp = now.strftime("%Y-%m-%d %H:%M")
 for w in pick_new + pick_rev + pick_quick:
-    stage = min(w["stage"] + 1, len(INTERVALS))
-    for m in members(w):                   # 同義字組成員同步輪數
+    for m in members(w):                   # 同義字組：每個成員各自進一輪（已學過的字不會被打回第 1 輪）
+        stage = min(max(m["stage"], w["stage"]) + 1, len(INTERVALS)) if m is not w else min(w["stage"] + 1, len(INTERVALS))
         m["push_count"] = m.get("push_count", 0) + 1
         m["last_pushed"] = stamp
         m["stage"] = stage
