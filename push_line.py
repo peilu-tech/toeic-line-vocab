@@ -56,6 +56,24 @@ def head(w):
     return f"{w['english']} {w.get('kk', '')}".rstrip()
 
 
+_NUMS = "①②③④⑤⑥⑦⑧⑨⑩"
+
+
+def fmt(c):
+    """句型：【多益例句】另起一行，每句例句（①②③…）各自換行"""
+    if "【多益例句】" not in c:
+        return c
+    pre, ex = c.split("【多益例句】", 1)
+    for n in _NUMS:
+        ex = ex.replace(n, "\n" + n)
+    return pre.rstrip() + "\n【多益例句】" + ex
+
+
+def short(c):
+    """快速複習只顯示句型的第一段（【結構】之前），避免長句型把其他字擠掉"""
+    return c.split("【", 1)[0].strip() or c[:60]
+
+
 def add_days(d, n):
     return (d + timedelta(days=n)).isoformat()
 
@@ -97,17 +115,25 @@ lines = [f"📚 多益 860｜{now:%m/%d %H:%M}",
 if pick_new:
     lines.append("\n🆕 新字")
     for w in pick_new:
-        lines.append(f"\n🔹 {head(w)}\n{w['chinese']}\n🔊 {say(w)}\n例：{w['example']}\n譯：{w['example_zh']}\n情境：{w['topic']}"
+        lines.append(f"\n🔹 {head(w)}\n{fmt(w['chinese'])}\n🔊 {say(w)}\n例：{w['example']}\n譯：{w['example_zh']}\n情境：{w['topic']}"
                      + (f"｜相關：{w['opposite']}" if w.get("opposite") else ""))
 if pick_rev:
     lines.append("\n🔁 複習（先想中文再往下看）")
     for w in pick_rev:
-        lines.append(f"\n🔸 {head(w)}（第 {w['stage']} 輪）\n🔊 {say(w)}\n→ {w['chinese']}\n例：{w['example']}")
+        lines.append(f"\n🔸 {head(w)}（第 {w['stage']} 輪）\n🔊 {say(w)}\n→ {fmt(w['chinese'])}\n例：{w['example']}")
 if pick_quick:
     lines.append("\n⚡ 快速複習")
     for w in pick_quick:
-        lines.append(f"・{head(w)}｜{w['chinese']}")
-text = "\n".join(lines)[:4900]
+        lines.append(f"・{head(w)}｜{short(w['chinese'])}")
+# LINE 單則上限 5000 字：依行切成多則（一次 push 最多 5 則，仍算 1 次推播額度）
+msgs, cur = [], ""
+for ln in "\n".join(lines).split("\n"):
+    if len(cur) + len(ln) + 1 > 4900 and cur:
+        msgs.append(cur); cur = ""
+    cur = (cur + "\n" + ln) if cur else ln
+msgs.append(cur)
+msgs = [m[:4900] for m in msgs[:5]]
+text = "\n\n────────\n\n".join(msgs)
 
 if DRY:
     print(text)
@@ -115,7 +141,7 @@ else:
     req = urllib.request.Request(
         "https://api.line.me/v2/bot/message/push",
         data=json.dumps({"to": os.environ["LINE_USER_ID"].strip(),
-                         "messages": [{"type": "text", "text": text}]}).encode(),
+                         "messages": [{"type": "text", "text": m} for m in msgs]}).encode(),
         headers={"Content-Type": "application/json",
                  "Authorization": "Bearer " + os.environ["LINE_CHANNEL_ACCESS_TOKEN"].strip()})
     try:
