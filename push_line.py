@@ -115,7 +115,14 @@ due = one_per_group(sorted((w for w in words if w["stage"] > 0 and w["next_revie
 _groups = {}
 for w in sorted((w for w in words if w["stage"] == 0), key=lambda w: w["id"]):
     _groups.setdefault(w.get("source", ""), []).append(w)
-new = one_per_group([w for tup in __import__("itertools").zip_longest(*_groups.values()) for w in tup if w])
+# 帕克多益影片單字：每 3 個新字固定 1 個（來源多，只靠輪流會排到好幾個月後才出現）；依影片順序出
+_parker = [w for k in list(_groups) if k.endswith("_parker.tsv") for w in _groups.pop(k)]
+_others = [w for tup in __import__("itertools").zip_longest(*_groups.values()) for w in tup if w]
+_mixed = []
+while _parker or _others:
+    _mixed += _others[:2] + _parker[:1]
+    _others, _parker = _others[2:], _parker[1:]
+new = one_per_group(_mixed)
 _due_groups = {w.get("group") for w in due if w.get("group")}
 new = [w for w in new if not w.get("group") or w["group"] not in _due_groups]
 
