@@ -139,7 +139,14 @@ def members(w):
 
 
 def group_block(w, full):
-    out = [f"\n🔗 同義字組｜{w['group']}" + ("" if full else f"（第 {w['stage']} 輪）")]
+    g = w["group"]
+    if g.startswith("易混淆"):                # 長得像、容易看錯的字
+        title = f"⚠️ 易混淆字｜{g.split('：', 1)[-1]}"
+    elif "近似字" in g:                       # 意思相近但不完全相同
+        title = f"🔍 近似字｜{g.replace('（近似字）', '')}"
+    else:
+        title = f"🔗 同義字組｜{g}"
+    out = [f"\n{title}" + ("" if full else f"（第 {w['stage']} 輪）")]
     for m in members(w):
         out.append(f"• {head(m)}｜{fmt(m['chinese'])}")
         if full:
@@ -193,8 +200,8 @@ else:
 
 stamp = now.strftime("%Y-%m-%d %H:%M")
 for w in pick_new + pick_rev + pick_quick:
-    stage = min(w["stage"] + 1, len(INTERVALS))
-    for m in members(w):                   # 同義字組成員同步輪數
+    for m in members(w):                   # 同義字組：每個成員各自進一輪（已學過的字不會被打回第 1 輪）
+        stage = min(max(m["stage"], w["stage"]) + 1, len(INTERVALS)) if m is not w else min(w["stage"] + 1, len(INTERVALS))
         m["push_count"] = m.get("push_count", 0) + 1
         m["last_pushed"] = stamp
         m["stage"] = stage
