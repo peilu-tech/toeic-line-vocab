@@ -221,7 +221,8 @@
   "last_pushed": "2026-12-24 16:05",
   "stage": 4,
   "next_review": "2027-01-07",
-  "kk": "[tɝn daʊn]"
+  "kk": "[tɝn daʊn]",
+  "group": "拒絕"
  },
  {
   "id": 15,
@@ -605,7 +606,8 @@
   "last_pushed": "2026-12-25 14:05",
   "stage": 4,
   "next_review": "2027-01-08",
-  "kk": "[tɝn ɪn]"
+  "kk": "[tɝn ɪn]",
+  "group": "繳交"
  },
  {
   "id": 39,
@@ -1326,7 +1328,8 @@
   "last_pushed": "2026-12-24 18:05",
   "stage": 4,
   "next_review": "2027-01-07",
-  "kk": "[əˋtɛnˋdi]"
+  "kk": "[əˋtɛnˋdi]",
+  "group": "出席（近似字）"
  },
  {
   "id": 84,
@@ -1536,7 +1539,8 @@
   "last_pushed": "2026-12-25 16:05",
   "stage": 4,
   "next_review": "2027-01-08",
-  "kk": "[ˏriɪmˋbɝs]"
+  "kk": "[ˏriɪmˋbɝs]",
+  "group": "補償／核銷（近似字）"
  },
  {
   "id": 97,
@@ -2375,7 +2379,7 @@
  {
   "id": 149,
   "english": "manufacture",
-  "chinese": "(v.) 製造",
+  "chinese": "(v./n.) （大量）製造；生產（= produce；製造商 = manufacturer / producer）",
   "example": "The factory manufactures auto parts for export.",
   "example_zh": "這家工廠製造外銷用汽車零件。",
   "topic": "已學過/製造",
@@ -2891,7 +2895,7 @@
  {
   "id": 181,
   "english": "forecast",
-  "chinese": "(n./v.) 預測",
+  "chinese": "(n./v.) 預測；預報（= predict；sales forecast 銷售預測；三態 forecast-forecast(ed)）",
   "example": "Sales are forecast to grow by 8 percent next year.",
   "example_zh": "預估明年銷售成長 8%。",
   "topic": "已學過/財經",
@@ -2902,7 +2906,8 @@
   "last_pushed": "2026-12-25 08:05",
   "stage": 2,
   "next_review": "2026-12-28",
-  "kk": "[ˋfɔrˏkæst]"
+  "kk": "[ˋfɔrˏkæst]",
+  "group": "前景／預測（近似字）"
  },
  {
   "id": 182,
@@ -2918,7 +2923,8 @@
   "last_pushed": "2026-12-25 08:05",
   "stage": 2,
   "next_review": "2026-12-28",
-  "kk": "[dɪˋklaɪn]"
+  "kk": "[dɪˋklaɪn]",
+  "group": "拒絕"
  },
  {
   "id": 183,
@@ -3127,7 +3133,8 @@
   "last_pushed": "",
   "stage": 0,
   "next_review": "",
-  "kk": "[ˋmɝtʃənˏdaɪz]"
+  "kk": "[ˋmɝtʃənˏdaɪz]",
+  "group": "貨物／商品（近似字）"
  },
  {
   "id": 196,
@@ -3164,7 +3171,7 @@
  {
   "id": 198,
   "english": "register",
-  "chinese": "(v.) 報名、登記",
+  "chinese": "(v./n.) 登記；報名；登記簿（register for = enroll in = sign up for，介系詞要記清楚；cash register 收銀機）",
   "example": "Participants must register online by March 10.",
   "example_zh": "參加者須在 3 月 10 日前線上報名。",
   "topic": "已學過/活動",
@@ -3175,7 +3182,8 @@
   "last_pushed": "",
   "stage": 0,
   "next_review": "",
-  "kk": "[ˋrɛdʒɪstɚ]"
+  "kk": "[ˋrɛdʒɪstɚ]",
+  "group": "報名；登記"
  },
  {
   "id": 199,
@@ -3383,7 +3391,8 @@
   "last_pushed": "2026-12-25 18:05",
   "stage": 4,
   "next_review": "2027-01-08",
-  "kk": "[səbˋmɪt]"
+  "kk": "[səbˋmɪt]",
+  "group": "繳交"
  },
  {
   "id": 212,
@@ -3496,7 +3505,8 @@
   "last_pushed": "2026-12-19 14:05",
   "stage": 3,
   "next_review": "2026-12-26",
-  "kk": "[fret]"
+  "kk": "[fret]",
+  "group": "貨物／商品（近似字）"
  },
  {
   "id": 219,
@@ -3806,7 +3816,7 @@
  {
   "id": 238,
   "english": "carry out",
-  "chinese": "(phr.) 執行；進行",
+  "chinese": "(phr.) 執行；實行（= implement = execute；筆記寫 [N] 手提行李：手提行李是 carry-on，carryout 是外帶）",
   "example": "The engineers will carry out a safety inspection of the factory next week.",
   "example_zh": "工程師下週將對工廠進行安全檢查。",
   "topic": "已學過/製造",
@@ -3946,7 +3956,8 @@
   "last_pushed": "2026-12-22 12:05",
   "stage": 3,
   "next_review": "2026-12-29",
-  "kk": "[saɪn ʌp fɔr]"
+  "kk": "[saɪn ʌp fɔr]",
+  "group": "報名；登記"
  },
  {
   "id": 247,
@@ -6566,7 +6577,7 @@
  {
   "id": 410,
   "english": "belongings",
-  "chinese": "(n.) 個人物品",
+  "chinese": "(n.) 個人物品；隨身物品（恆用複數；= possessions；property 範圍較廣，也指房地產；furniture 家具不是同義字）",
   "example": "Passengers are reminded to take all personal belongings when leaving the aircraft.",
   "example_zh": "提醒旅客下機時請攜帶所有隨身物品。",
   "topic": "已學過/機場",
@@ -6787,7 +6798,8 @@
   "last_pushed": "2026-12-26 12:05",
   "stage": 3,
   "next_review": "2027-01-02",
-  "kk": "[ɪkˋsid]"
+  "kk": "[ɪkˋsid]",
+  "group": "超越；超過"
  },
  {
   "id": 424,
@@ -9957,7 +9969,8 @@
   "last_pushed": "",
   "stage": 0,
   "next_review": "",
-  "kk": "[rɪˋfjuz] (v.) / [ˋrɛfjus] (n.)"
+  "kk": "[rɪˋfjuz] (v.) / [ˋrɛfjus] (n.)",
+  "group": "拒絕"
  },
  {
   "id": 622,
@@ -11665,7 +11678,7 @@
  {
   "id": 728,
   "english": "curb",
-  "chinese": "(v.) 抑制；控制",
+  "chinese": "(v./n.) 抑制；控制（curb spending = rein in = restrain）；（n.）路緣石（筆記寫 路邊 = roadside, wayside，近似但不同）",
   "example": "Management introduced new policies to curb travel expenses.",
   "example_zh": "管理層推出新政策以抑制差旅支出。",
   "topic": "已學過/財務",
@@ -11676,7 +11689,8 @@
   "last_pushed": "",
   "stage": 0,
   "next_review": "",
-  "kk": "[kɝb]"
+  "kk": "[kɝb]",
+  "group": "控制；抑制"
  },
  {
   "id": 729,
@@ -11954,7 +11968,7 @@
  {
   "id": 746,
   "english": "turnout",
-  "chinese": "(n.) 出席人數",
+  "chinese": "(n.) 出席人數；投票人數（筆記寫 出席者 = attendee, participants：turnout 是「人數」，attendee / participant 是「人」，近似但不同）",
   "example": "Despite the rain, the turnout for the product launch was excellent.",
   "example_zh": "儘管下雨，產品發表會的出席人數仍相當踴躍。",
   "topic": "已學過/活動",
@@ -11965,7 +11979,8 @@
   "last_pushed": "",
   "stage": 0,
   "next_review": "",
-  "kk": "[ˋtɝˏnaʊt]"
+  "kk": "[ˋtɝˏnaʊt]",
+  "group": "出席（近似字）"
  },
  {
   "id": 747,
@@ -14333,7 +14348,8 @@
   "last_pushed": "",
   "stage": 0,
   "next_review": "",
-  "kk": "[kəˋmɑdəti]"
+  "kk": "[kəˋmɑdəti]",
+  "group": "貨物／商品（近似字）"
  },
  {
   "id": 895,
@@ -17501,7 +17517,7 @@
  {
   "id": 1092,
   "english": "compensation",
-  "chinese": "(n.) 補償；報酬",
+  "chinese": "(n.) 補償；賠償；薪酬（compensation package 薪酬福利）。筆記寫 = reimbursement：reimbursement 是「核銷、退還已墊付的費用」，近似但不同",
   "example": "Passengers received compensation for the six-hour flight delay.",
   "example_zh": "旅客因班機延誤六小時而獲得補償。",
   "topic": "已學過/客服",
@@ -17512,7 +17528,8 @@
   "last_pushed": "",
   "stage": 0,
   "next_review": "",
-  "kk": "[ˏkɑmpənˋseʃən]"
+  "kk": "[ˏkɑmpənˋseʃən]",
+  "group": "補償／核銷（近似字）"
  },
  {
   "id": 1093,
@@ -17565,7 +17582,7 @@
  {
   "id": 1096,
   "english": "cargo",
-  "chinese": "(n.) （船、飛機載運的）貨物",
+  "chinese": "(n.) （船、飛機載運的）貨物（= freight；goods 一般貨物、merchandise 待售商品、commodity 大宗物資，近似但不同）",
   "example": "Workers finished unloading the cargo before the storm arrived.",
   "example_zh": "工人在暴風雨來臨前卸完了貨物。",
   "topic": "已學過/物流",
@@ -17576,7 +17593,8 @@
   "last_pushed": "",
   "stage": 0,
   "next_review": "",
-  "kk": "[ˋkɑrˏgo]"
+  "kk": "[ˋkɑrˏgo]",
+  "group": "貨物／商品（近似字）"
  },
  {
   "id": 1097,
@@ -17736,7 +17754,8 @@
   "last_pushed": "",
   "stage": 0,
   "next_review": "",
-  "kk": "[pɑrˋtɪsəpənt]"
+  "kk": "[pɑrˋtɪsəpənt]",
+  "group": "出席（近似字）"
  },
  {
   "id": 1107,
@@ -18344,7 +18363,8 @@
   "last_pushed": "",
   "stage": 0,
   "next_review": "",
-  "kk": "[ˋɪndəˏket]"
+  "kk": "[ˋɪndəˏket]",
+  "group": "揭露／顯示（近似字）"
  },
  {
   "id": 1145,
@@ -18889,7 +18909,8 @@
   "last_pushed": "",
   "stage": 0,
   "next_review": "",
-  "kk": "[hænd ɪn]"
+  "kk": "[hænd ɪn]",
+  "group": "繳交"
  },
  {
   "id": 1179,
@@ -19151,7 +19172,7 @@
  {
   "id": 1195,
   "english": "reimbursement",
-  "chinese": "(n.) 報銷；退還款項",
+  "chinese": "(n.) 核銷；退還（已墊付的）款項（expense reimbursement 費用報銷；v. reimburse）",
   "example": "Submit your taxi receipts by Friday to receive reimbursement.",
   "example_zh": "請在週五前繳交計程車收據以便報銷。",
   "topic": "財務",
@@ -19162,7 +19183,8 @@
   "last_pushed": "",
   "stage": 0,
   "next_review": "",
-  "kk": "[ˏriɪmˋbɝsmənt]"
+  "kk": "[ˏriɪmˋbɝsmənt]",
+  "group": "補償／核銷（近似字）"
  },
  {
   "id": 1196,
@@ -19824,7 +19846,7 @@
  {
   "id": 1237,
   "english": "perspective",
-  "chinese": "(n.) 觀點；看法；視角（from a … perspective）",
+  "chinese": "(n.) 觀點；角度（from a customer's perspective；put sth into perspective 客觀地看待）。易混淆：prospect 前景",
   "example": "From a customer's perspective, the new layout is much easier to use.",
   "example_zh": "從顧客的角度來看，新版面更容易使用。",
   "topic": "已學過/商務",
@@ -19835,12 +19857,13 @@
   "last_pushed": "",
   "stage": 0,
   "next_review": "",
-  "kk": "[pɚˋspɛktɪv]"
+  "kk": "[pɚˋspɛktɪv]",
+  "group": "觀點 vs 方面（近似字）"
  },
  {
   "id": 1238,
   "english": "reveal",
-  "chinese": "(v.) 透露；揭露；顯示",
+  "chinese": "(v.) 揭露；透露（原本隱藏的事）（比較 show 顯示、indicate 指出）",
   "example": "The survey revealed that most customers prefer online ordering.",
   "example_zh": "調查顯示大多數顧客偏好線上訂購。",
   "topic": "已學過/報告",
@@ -19851,7 +19874,8 @@
   "last_pushed": "",
   "stage": 0,
   "next_review": "",
-  "kk": "[rɪˋvil]"
+  "kk": "[rɪˋvil]",
+  "group": "揭露／顯示（近似字）"
  },
  {
   "id": 1239,
@@ -19867,7 +19891,8 @@
   "last_pushed": "",
   "stage": 0,
   "next_review": "",
-  "kk": "[ˏɪndəˋkeʃən]"
+  "kk": "[ˏɪndəˋkeʃən]",
+  "group": "跡象"
  },
  {
   "id": 1240,
@@ -20011,7 +20036,8 @@
   "last_pushed": "",
   "stage": 0,
   "next_review": "",
-  "kk": "[ˏkærəktəˋrɪstɪk]"
+  "kk": "[ˏkærəktəˋrɪstɪk]",
+  "group": "特色；特徵"
  },
  {
   "id": 1249,
@@ -20064,7 +20090,7 @@
  {
   "id": 1252,
   "english": "issue",
-  "chinese": "(n./v.) 問題；議題；（期刊）期號；（v.）發布、發行（issue a refund 退款）",
+  "chinese": "(n./v.) 問題；（期刊）期號；（v.）發布、發給（issue a ticket / a fine 開罰單；issue a statement 發表聲明）",
   "example": "The latest issue of the magazine features our CEO, and we will issue a refund within five days.",
   "example_zh": "最新一期雜誌專訪了我們執行長；另外我們會在五天內退款。",
   "topic": "已學過/商務",
@@ -20075,12 +20101,13 @@
   "last_pushed": "",
   "stage": 0,
   "next_review": "",
-  "kk": "[ˋɪʃu]"
+  "kk": "[ˋɪʃu]",
+  "group": "開單／罰款（近似字）"
  },
  {
   "id": 1253,
   "english": "transcend",
-  "chinese": "(v.) 超越；勝過",
+  "chinese": "(v.) 超越（界限）（= exceed = surpass；excel 是「擅長」，用 excel in/at，近似但用法不同）",
   "example": "Good design transcends cultural differences.",
   "example_zh": "好的設計能超越文化差異。",
   "topic": "已學過/設計",
@@ -20091,7 +20118,8 @@
   "last_pushed": "",
   "stage": 0,
   "next_review": "",
-  "kk": "[trænˋsɛnd]"
+  "kk": "[trænˋsɛnd]",
+  "group": "超越；超過"
  },
  {
   "id": 1254,
@@ -20112,7 +20140,7 @@
  {
   "id": 1255,
   "english": "attendant",
-  "chinese": "(n.) 服務員；侍者（flight attendant 空服員；parking attendant 停車場管理員）",
+  "chinese": "(n.) 服務人員（flight attendant 空服員、parking attendant 停車場管理員；waiter 專指餐廳服務生）",
   "example": "Please ask the parking attendant for a ticket.",
   "example_zh": "請向停車場管理員索取停車券。",
   "topic": "已學過/服務",
@@ -20123,7 +20151,8 @@
   "last_pushed": "",
   "stage": 0,
   "next_review": "",
-  "kk": "[əˋtɛndənt]"
+  "kk": "[əˋtɛndənt]",
+  "group": "服務人員（近似字）"
  },
  {
   "id": 1256,
@@ -20177,7 +20206,7 @@
  {
   "id": 1259,
   "english": "mediate",
-  "chinese": "(v.) 調解；斡旋",
+  "chinese": "(v.) 調解；斡旋（第三方居中協調；比較 reconcile 使和解、compromise 雙方妥協、make peace 講和）",
   "example": "A neutral party was hired to mediate the contract dispute.",
   "example_zh": "公司聘請中立第三方調解合約糾紛。",
   "topic": "已學過/法規",
@@ -20188,7 +20217,8 @@
   "last_pushed": "",
   "stage": 0,
   "next_review": "",
-  "kk": "[ˋmidiˏet]"
+  "kk": "[ˋmidiˏet]",
+  "group": "調解／和解／妥協（近似字）"
  },
  {
   "id": 1260,
@@ -20306,7 +20336,7 @@
  {
   "id": 1267,
   "english": "practical",
-  "chinese": "(adj.) 實用的；實際的",
+  "chinese": "(adj.) 實際的；可行的；實用的（卡片寫 v.，應為形容詞；= feasible = workable = viable = realistic；effective 是「有效的」，近似但不同；practical experience 實務經驗）",
   "example": "The workshop gave us practical tips for managing time.",
   "example_zh": "工作坊提供我們時間管理的實用技巧。",
   "topic": "已學過/教育",
@@ -20323,7 +20353,7 @@
  {
   "id": 1268,
   "english": "return",
-  "chinese": "(v./n.) 歸還；退貨；返回；（n.）收益、報酬（return on investment 投資報酬）",
+  "chinese": "(v./n.) 歸還；返回；（n.）收益、獲利（= profit；return on investment 投資報酬率 ROI）",
   "example": "Items may be returned within 30 days with a receipt.",
   "example_zh": "憑收據 30 天內可退貨。",
   "topic": "已學過/購物",
@@ -20388,7 +20418,7 @@
  {
   "id": 1272,
   "english": "administrate",
-  "chinese": "(v.) 管理；治理（較少用，一般用 administer；名詞 administration）",
+  "chinese": "(v.) 管理；治理（卡片寫 n.，應為動詞；較常用 administer；n. administration 管理、administrator 管理者）",
   "example": "The program is administrated by the local council.",
   "example_zh": "這項計畫由地方議會管理。",
   "topic": "已學過/管理",
@@ -20405,7 +20435,7 @@
  {
   "id": 1273,
   "english": "benefactor",
-  "chinese": "(n.) 捐助者；恩人",
+  "chinese": "(n.) 捐助者；恩人（= sponsor（筆記拼成 sponser）= patron）",
   "example": "The new library wing was named after its benefactor.",
   "example_zh": "圖書館新館以捐助者的名字命名。",
   "topic": "已學過/活動",
@@ -20422,7 +20452,7 @@
  {
   "id": 1274,
   "english": "spaghetti",
-  "chinese": "(n.) 義大利麵",
+  "chinese": "(n.) 義大利細麵（pasta 是所有義大利麵的泛稱）",
   "example": "Today's lunch special is spaghetti with tomato sauce.",
   "example_zh": "今天的午餐特餐是番茄醬義大利麵。",
   "topic": "已學過/餐飲",
@@ -20439,7 +20469,7 @@
  {
   "id": 1275,
   "english": "balcony",
-  "chinese": "(n.) 陽台",
+  "chinese": "(n.) 陽台（樓上、突出牆外；terrace 露台較大、多在地面或屋頂；porch 門廊在入口處）",
   "example": "Every guest room has a private balcony with an ocean view.",
   "example_zh": "每間客房都有附海景的私人陽台。",
   "topic": "已學過/飯店",
@@ -20536,7 +20566,7 @@
  {
   "id": 1281,
   "english": "booming",
-  "chinese": "(adj.) 興旺的；蓬勃發展的",
+  "chinese": "(adj.) 興旺的；蓬勃發展的（= flourishing = thriving = prosperous = brisk）",
   "example": "The city's booming tourism industry has created many jobs.",
   "example_zh": "該市蓬勃的觀光業創造了許多工作機會。",
   "topic": "已學過/經濟",
@@ -20553,7 +20583,7 @@
  {
   "id": 1282,
   "english": "prospect",
-  "chinese": "(n.) 前景；可能性；潛在客戶",
+  "chinese": "(n.) 前景；可能性；潛在客戶（卡片寫 v.，多益多當名詞；筆記寫 預期 = predict，predict 是動詞，forecast = predict 才是同義）。易混淆：perspective 觀點",
   "example": "The prospects for growth in Asia look promising.",
   "example_zh": "亞洲的成長前景看好。",
   "topic": "已學過/業務",
@@ -20570,7 +20600,7 @@
  {
   "id": 1283,
   "english": "periodical",
-  "chinese": "(n./adj.) 期刊；定期的",
+  "chinese": "(n./adj.) 期刊；定期的（= magazine, journal）",
   "example": "The library subscribes to over 200 periodicals.",
   "example_zh": "圖書館訂閱了超過 200 種期刊。",
   "topic": "已學過/出版",
@@ -20651,7 +20681,7 @@
  {
   "id": 1288,
   "english": "curtail",
-  "chinese": "(v.) 縮減；削減（= cut back, reduce）",
+  "chinese": "(v.) 縮減；削減（= cut down = shorten = cut back）",
   "example": "The company curtailed travel expenses to save money.",
   "example_zh": "公司削減差旅費以節省開支。",
   "topic": "已學過/財務",
@@ -20700,7 +20730,7 @@
  {
   "id": 1291,
   "english": "remarkable",
-  "chinese": "(adj.) 非凡的；值得注意的",
+  "chinese": "(adj.) 非凡的；值得注意的（= extraordinary = outstanding = exceptional = excellent）",
   "example": "The new manager has made remarkable progress in reducing costs.",
   "example_zh": "新經理在降低成本方面成效顯著。",
   "topic": "已學過/商務",
@@ -20717,7 +20747,7 @@
  {
   "id": 1292,
   "english": "payment",
-  "chinese": "(n.) 付款；支付金額（make a payment 付款；payment method 付款方式）",
+  "chinese": "(n.) 付款；支付金額（可數：monthly payments；down payment 頭期款；outstanding payment 未付款項；final payment 尾款）",
   "example": "Payment is due within 30 days of the invoice date.",
   "example_zh": "款項須於發票日起 30 天內支付。",
   "topic": "已學過/財務",
@@ -20766,7 +20796,7 @@
  {
   "id": 1295,
   "english": "rate",
-  "chinese": "(n./v.) 費率；比率；價格；（v.）評價（截圖為 rates；room rates 房價；interest rate 利率）",
+  "chinese": "(n./v.) 比率；費率；價格（interest rate 利率；room rate 房價；hourly rate 時薪；筆記寫 利率 = interest，應為 interest rate）",
   "example": "The hotel offers special rates for business travelers.",
   "example_zh": "飯店為商務旅客提供優惠價格。",
   "topic": "已學過/財務",
@@ -23492,7 +23522,7 @@
   "stage": 0,
   "next_review": "",
   "group": "利用",
-  "kk": "[jus]"
+  "kk": "[juz]"
  },
  {
   "id": 1460,
@@ -23543,7 +23573,7 @@
   "stage": 0,
   "next_review": "",
   "group": "演講",
-  "kk": "[ˋæˏdrɛs]"
+  "kk": "[əˋdrɛs]"
  },
  {
   "id": 1463,
@@ -23815,7 +23845,7 @@
   "stage": 0,
   "next_review": "",
   "group": "恢復",
-  "kk": "[rɪˋzum]"
+  "kk": "[rɪˋzjum]"
  },
  {
   "id": 1479,
@@ -23849,7 +23879,7 @@
   "stage": 0,
   "next_review": "",
   "group": "人員過多 ↔ 人手不足",
-  "kk": "[ˋʌndɚˏstæft]"
+  "kk": "[ˏʌndɚˋstæft]"
  },
  {
   "id": 1481,
@@ -24087,7 +24117,7 @@
   "stage": 0,
   "next_review": "",
   "group": "消毒",
-  "kk": ""
+  "kk": "[ˋsænəˏtaɪzɚ]"
  },
  {
   "id": 1495,
@@ -24206,7 +24236,7 @@
   "stage": 0,
   "next_review": "",
   "group": "先驅；前身",
-  "kk": "[ˋfɔˏrʌnɚ]"
+  "kk": "[ˋforˏrʌnɚ]"
  },
  {
   "id": 1502,
@@ -24478,7 +24508,7 @@
   "stage": 0,
   "next_review": "",
   "group": "易混淆：carry out / carry-on / carryout",
-  "kk": ""
+  "kk": "[ˋkæriˏaʊt]"
  },
  {
   "id": 1518,
@@ -24512,7 +24542,7 @@
   "stage": 0,
   "next_review": "",
   "group": "管理",
-  "kk": "[ædˏmɪnɪˋstreʃən]"
+  "kk": "[ədˏmɪnəˋstreʃən]"
  },
  {
   "id": 1520,
@@ -24665,7 +24695,7 @@
   "stage": 0,
   "next_review": "",
   "group": "製造",
-  "kk": "[prəˋdus]"
+  "kk": "[prəˋdjus]"
  },
  {
   "id": 1529,
@@ -24682,7 +24712,7 @@
   "stage": 0,
   "next_review": "",
   "group": "製造",
-  "kk": "[ˏmænjəˋfæktʃɚɚ]"
+  "kk": "[ˏmænjəˋfæktʃərɚ]"
  },
  {
   "id": 1530,
@@ -24699,7 +24729,7 @@
   "stage": 0,
   "next_review": "",
   "group": "製造",
-  "kk": "[prəˋdusɚ]"
+  "kk": "[prəˋdjusɚ]"
  },
  {
   "id": 1531,
@@ -24903,7 +24933,7 @@
   "stage": 0,
   "next_review": "",
   "group": "易混淆：personal / personnel",
-  "kk": "[ˋpɝsɪnəl]"
+  "kk": "[ˋpɝsənl]"
  },
  {
   "id": 1543,
@@ -25057,5 +25087,328 @@
   "next_review": "",
   "group": "易混淆：later / latter",
   "kk": "[ˋletɚ]"
+ },
+ {
+  "id": 1552,
+  "english": "aspect",
+  "chinese": "(n.) 方面；層面（every aspect of the business；筆記寫 perspective = aspect：perspective 是「觀點、角度」，aspect 是「方面」，近似但不同）",
+  "example": "We discussed every aspect of the new project.",
+  "example_zh": "我們討論了新專案的各個層面。",
+  "topic": "已學過/近似字",
+  "opposite": "",
+  "date_added": "2026-12-26",
+  "source": "2026-12-26_notes_groups4.tsv",
+  "push_count": 0,
+  "last_pushed": "",
+  "stage": 0,
+  "next_review": "",
+  "group": "觀點 vs 方面（近似字）",
+  "kk": "[ˋæˏspɛkt]"
+ },
+ {
+  "id": 1553,
+  "english": "show",
+  "chinese": "(v.) 顯示；展示（比較 reveal 是「揭露原本隱藏的事」，indicate 是「指出、表明」）",
+  "example": "The chart shows a steady rise in sales.",
+  "example_zh": "圖表顯示銷售穩定成長。",
+  "topic": "已學過/近似字",
+  "opposite": "",
+  "date_added": "2026-12-26",
+  "source": "2026-12-26_notes_groups4.tsv",
+  "push_count": 0,
+  "last_pushed": "",
+  "stage": 0,
+  "next_review": "",
+  "group": "揭露／顯示（近似字）",
+  "kk": "[ʃo]"
+ },
+ {
+  "id": 1554,
+  "english": "sign",
+  "chinese": "(n.) 跡象；標誌（= indication；a sign of recovery 復甦的跡象）",
+  "example": "There are signs that the market is improving.",
+  "example_zh": "有跡象顯示市場正在好轉。",
+  "topic": "已學過/同義字",
+  "opposite": "",
+  "date_added": "2026-12-26",
+  "source": "2026-12-26_notes_groups4.tsv",
+  "push_count": 0,
+  "last_pushed": "",
+  "stage": 0,
+  "next_review": "",
+  "group": "跡象",
+  "kk": "[saɪn]"
+ },
+ {
+  "id": 1555,
+  "english": "enroll in",
+  "chinese": "(phr.) 註冊；報名（課程）（enroll in a course；比較 register for、sign up for，介系詞不同）",
+  "example": "Over 50 employees enrolled in the training program.",
+  "example_zh": "超過 50 位員工報名了培訓課程。",
+  "topic": "已學過/同義字",
+  "opposite": "",
+  "date_added": "2026-12-26",
+  "source": "2026-12-26_notes_groups4.tsv",
+  "push_count": 0,
+  "last_pushed": "",
+  "stage": 0,
+  "next_review": "",
+  "group": "報名；登記",
+  "kk": "[ɛnˋrol ɪn]"
+ },
+ {
+  "id": 1556,
+  "english": "register for",
+  "chinese": "(phr.) 報名參加（register for a seminar；register 也可直接接受詞：register a car 登記車輛）",
+  "example": "Please register for the conference by May 1.",
+  "example_zh": "請在 5 月 1 日前報名參加研討會。",
+  "topic": "已學過/同義字",
+  "opposite": "",
+  "date_added": "2026-12-26",
+  "source": "2026-12-26_notes_groups4.tsv",
+  "push_count": 0,
+  "last_pushed": "",
+  "stage": 0,
+  "next_review": "",
+  "group": "報名；登記",
+  "kk": "[ˋrɛdʒɪstɚ fɔr]"
+ },
+ {
+  "id": 1557,
+  "english": "feature",
+  "chinese": "(n./v.) 特色；功能；以…為特色（= characteristic；new features 新功能）",
+  "example": "The new phone has several useful features.",
+  "example_zh": "新手機有幾個實用的功能。",
+  "topic": "已學過/同義字",
+  "opposite": "",
+  "date_added": "2026-12-26",
+  "source": "2026-12-26_notes_groups4.tsv",
+  "push_count": 0,
+  "last_pushed": "",
+  "stage": 0,
+  "next_review": "",
+  "group": "特色；特徵",
+  "kk": "[ˋfitʃɚ]"
+ },
+ {
+  "id": 1558,
+  "english": "roadside",
+  "chinese": "(n./adj.) 路邊（的）（roadside assistance 道路救援；筆記寫 curb = roadside：curb 是「路緣石」本身，roadside 是路邊區域，近似但不同）",
+  "example": "There is a small café at the roadside.",
+  "example_zh": "路邊有一家小咖啡館。",
+  "topic": "已學過/近似字",
+  "opposite": "",
+  "date_added": "2026-12-26",
+  "source": "2026-12-26_notes_groups4.tsv",
+  "push_count": 0,
+  "last_pushed": "",
+  "stage": 0,
+  "next_review": "",
+  "group": "路緣／路邊（近似字）",
+  "kk": "[ˋrodˏsaɪd]"
+ },
+ {
+  "id": 1559,
+  "english": "wayside",
+  "chinese": "(n.) 路旁（fall by the wayside 半途而廢、被淘汰）",
+  "example": "Many small projects fell by the wayside during the budget cuts.",
+  "example_zh": "預算刪減期間許多小專案被擱置了。",
+  "topic": "已學過/近似字",
+  "opposite": "",
+  "date_added": "2026-12-26",
+  "source": "2026-12-26_notes_groups4.tsv",
+  "push_count": 0,
+  "last_pushed": "",
+  "stage": 0,
+  "next_review": "",
+  "group": "路緣／路邊（近似字）",
+  "kk": "[ˋweˏsaɪd]"
+ },
+ {
+  "id": 1560,
+  "english": "rein in",
+  "chinese": "(phr.) 控制；約束（= curb；rein in spending 控制支出）",
+  "example": "The company must rein in costs this year.",
+  "example_zh": "公司今年必須控制成本。",
+  "topic": "已學過/同義字",
+  "opposite": "",
+  "date_added": "2026-12-26",
+  "source": "2026-12-26_notes_groups4.tsv",
+  "push_count": 0,
+  "last_pushed": "",
+  "stage": 0,
+  "next_review": "",
+  "group": "控制；抑制",
+  "kk": "[ren ɪn]"
+ },
+ {
+  "id": 1561,
+  "english": "restrain",
+  "chinese": "(v.) 抑制；約束（= curb；n. restraint）",
+  "example": "The government tried to restrain inflation.",
+  "example_zh": "政府試圖抑制通膨。",
+  "topic": "已學過/同義字",
+  "opposite": "",
+  "date_added": "2026-12-26",
+  "source": "2026-12-26_notes_groups4.tsv",
+  "push_count": 0,
+  "last_pushed": "",
+  "stage": 0,
+  "next_review": "",
+  "group": "控制；抑制",
+  "kk": "[rɪˋstren]"
+ },
+ {
+  "id": 1562,
+  "english": "fine",
+  "chinese": "(n./v.) 罰款；處以罰款（issue a fine 開罰單；筆記把 fine / forfeit / assess 寫成「開單」同義：issue a ticket / fine 才是開單；forfeit 是喪失、被沒收；assess 是評估、核定金額）",
+  "example": "Drivers who park here will be issued a fine.",
+  "example_zh": "在這裡停車的駕駛會被開罰單。",
+  "topic": "已學過/近似字",
+  "opposite": "",
+  "date_added": "2026-12-26",
+  "source": "2026-12-26_notes_groups4.tsv",
+  "push_count": 0,
+  "last_pushed": "",
+  "stage": 0,
+  "next_review": "",
+  "group": "開單／罰款（近似字）",
+  "kk": "[faɪn]"
+ },
+ {
+  "id": 1563,
+  "english": "surpass",
+  "chinese": "(v.) 超越；勝過（= exceed；surpass expectations 超出預期）",
+  "example": "Sales this year surpassed all expectations.",
+  "example_zh": "今年的銷售超出所有預期。",
+  "topic": "已學過/同義字",
+  "opposite": "",
+  "date_added": "2026-12-26",
+  "source": "2026-12-26_notes_groups4.tsv",
+  "push_count": 0,
+  "last_pushed": "",
+  "stage": 0,
+  "next_review": "",
+  "group": "超越；超過",
+  "kk": "[sɚˋpæs]"
+ },
+ {
+  "id": 1564,
+  "english": "excel",
+  "chinese": "(v.) 擅長；表現優異（excel in / at + N；通常不直接接受詞，和 exceed / surpass 用法不同）",
+  "example": "She excels at solving technical problems.",
+  "example_zh": "她擅長解決技術問題。",
+  "topic": "已學過/近似字",
+  "opposite": "",
+  "date_added": "2026-12-26",
+  "source": "2026-12-26_notes_groups4.tsv",
+  "push_count": 0,
+  "last_pushed": "",
+  "stage": 0,
+  "next_review": "",
+  "group": "超越；超過",
+  "kk": "[ɪkˋsɛl]"
+ },
+ {
+  "id": 1565,
+  "english": "reject",
+  "chinese": "(v.) 拒絕；駁回（reject a proposal / an application）",
+  "example": "The board rejected the proposal.",
+  "example_zh": "董事會否決了提案。",
+  "topic": "已學過/同義字",
+  "opposite": "accept",
+  "date_added": "2026-12-26",
+  "source": "2026-12-26_notes_groups4.tsv",
+  "push_count": 0,
+  "last_pushed": "",
+  "stage": 0,
+  "next_review": "",
+  "group": "拒絕",
+  "kk": "[rɪˋdʒɛkt]"
+ },
+ {
+  "id": 1566,
+  "english": "waiter",
+  "chinese": "(n.) 餐廳服務生（筆記寫 attendant = waiter：attendant 是各種場所的服務人員，例如 flight attendant 空服員；waiter 專指餐廳）",
+  "example": "The waiter brought us the menu.",
+  "example_zh": "服務生把菜單拿給我們。",
+  "topic": "已學過/近似字",
+  "opposite": "",
+  "date_added": "2026-12-26",
+  "source": "2026-12-26_notes_groups4.tsv",
+  "push_count": 0,
+  "last_pushed": "",
+  "stage": 0,
+  "next_review": "",
+  "group": "服務人員（近似字）",
+  "kk": "[ˋwetɚ]"
+ },
+ {
+  "id": 1567,
+  "english": "reconcile",
+  "chinese": "(v.) 使和解；調和；核對（帳目）（reconcile the accounts 對帳；比較 mediate 是第三方調解）",
+  "example": "The two partners finally reconciled their differences.",
+  "example_zh": "兩位合夥人終於化解了分歧。",
+  "topic": "已學過/近似字",
+  "opposite": "",
+  "date_added": "2026-12-26",
+  "source": "2026-12-26_notes_groups4.tsv",
+  "push_count": 0,
+  "last_pushed": "",
+  "stage": 0,
+  "next_review": "",
+  "group": "調解／和解／妥協（近似字）",
+  "kk": "[ˋrɛkənˏsaɪl]"
+ },
+ {
+  "id": 1568,
+  "english": "make peace",
+  "chinese": "(phr.) 講和；和解",
+  "example": "The two companies made peace after years of legal disputes.",
+  "example_zh": "兩家公司在多年官司後和解了。",
+  "topic": "已學過/近似字",
+  "opposite": "",
+  "date_added": "2026-12-26",
+  "source": "2026-12-26_notes_groups4.tsv",
+  "push_count": 0,
+  "last_pushed": "",
+  "stage": 0,
+  "next_review": "",
+  "group": "調解／和解／妥協（近似字）",
+  "kk": "[mek pis]"
+ },
+ {
+  "id": 1569,
+  "english": "compromise",
+  "chinese": "(n./v.) 妥協；讓步（reach a compromise 達成妥協：雙方各退一步，和 mediate 第三方調解不同）",
+  "example": "After long talks, both sides reached a compromise.",
+  "example_zh": "經過長時間協商，雙方達成妥協。",
+  "topic": "已學過/近似字",
+  "opposite": "",
+  "date_added": "2026-12-26",
+  "source": "2026-12-26_notes_groups4.tsv",
+  "push_count": 0,
+  "last_pushed": "",
+  "stage": 0,
+  "next_review": "",
+  "group": "調解／和解／妥協（近似字）",
+  "kk": "[ˋkɑmprəˏmaɪz]"
+ },
+ {
+  "id": 1570,
+  "english": "goods",
+  "chinese": "(n.) 貨物；商品（恆用複數；cargo / freight 指運輸中的貨物，merchandise 指待售商品，commodity 指大宗物資）",
+  "example": "The goods will be shipped next week.",
+  "example_zh": "貨物將在下週出貨。",
+  "topic": "已學過/近似字",
+  "opposite": "",
+  "date_added": "2026-12-26",
+  "source": "2026-12-26_notes_groups4.tsv",
+  "push_count": 0,
+  "last_pushed": "",
+  "stage": 0,
+  "next_review": "",
+  "group": "貨物／商品（近似字）",
+  "kk": "[gʊdz]"
  }
 ]
