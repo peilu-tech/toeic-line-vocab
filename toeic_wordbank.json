@@ -941,7 +941,8 @@
   "last_pushed": "2026-12-26 14:05",
   "stage": 4,
   "next_review": "2027-01-09",
-  "kk": "[kʌt daʊn]"
+  "kk": "[kʌt daʊn]",
+  "group": "縮減"
  },
  {
   "id": 60,
@@ -1405,7 +1406,8 @@
   "last_pushed": "2026-12-25 08:05",
   "stage": 4,
   "next_review": "2027-01-08",
-  "kk": "[brif]"
+  "kk": "[brif]",
+  "group": "簡短的"
  },
  {
   "id": 89,
@@ -1501,7 +1503,8 @@
   "last_pushed": "2026-12-25 16:05",
   "stage": 4,
   "next_review": "2027-01-08",
-  "kk": "[ˋsteʃəˏnɛri]"
+  "kk": "[ˋsteʃəˏnɛri]",
+  "group": "易混淆：stationary / stationery"
  },
  {
   "id": 95,
@@ -1869,7 +1872,8 @@
   "last_pushed": "2026-12-26 16:05",
   "stage": 4,
   "next_review": "2027-01-09",
-  "kk": "[ɪˏvæljuˋeʃən]"
+  "kk": "[ɪˏvæljuˋeʃən]",
+  "group": "評估"
  },
  {
   "id": 118,
@@ -2109,7 +2113,8 @@
   "last_pushed": "2026-12-21 12:05",
   "stage": 3,
   "next_review": "2026-12-28",
-  "kk": "[əˏkɑməˋdeʃən]"
+  "kk": "[əˏkɑməˋdeʃən]",
+  "group": "住宿"
  },
  {
   "id": 133,
@@ -2381,7 +2386,8 @@
   "last_pushed": "2026-12-23 12:05",
   "stage": 3,
   "next_review": "2026-12-30",
-  "kk": "[ˏmænjəˋfæktʃɚ]"
+  "kk": "[ˏmænjəˋfæktʃɚ]",
+  "group": "製造"
  },
  {
   "id": 150,
@@ -2509,7 +2515,8 @@
   "last_pushed": "2026-12-24 12:05",
   "stage": 3,
   "next_review": "2026-12-31",
-  "kk": "[kəmˋplaɪ]"
+  "kk": "[kəmˋplaɪ]",
+  "group": "遵守"
  },
  {
   "id": 158,
@@ -2722,7 +2729,7 @@
  {
   "id": 171,
   "english": "lease",
-  "chinese": "(n./v.) 租約；租賃",
+  "chinese": "(n./v.) 租約；租賃（sign a lease 簽租約；the lease expires 租約到期；= rent；sublet 是轉租；lessor 出租人、lessee 承租人）",
   "example": "The company signed a five-year lease for the new office.",
   "example_zh": "公司為新辦公室簽了五年租約。",
   "topic": "已學過/房地產",
@@ -2733,7 +2740,8 @@
   "last_pushed": "2026-12-24 08:05",
   "stage": 2,
   "next_review": "2026-12-27",
-  "kk": "[lis]"
+  "kk": "[lis]",
+  "group": "租賃"
  },
  {
   "id": 172,
@@ -2781,7 +2789,8 @@
   "last_pushed": "2026-12-24 08:05",
   "stage": 2,
   "next_review": "2026-12-27",
-  "kk": "[ˋprɑpɚti]"
+  "kk": "[ˋprɑpɚti]",
+  "group": "個人物品"
  },
  {
   "id": 175,
@@ -3069,7 +3078,8 @@
   "last_pushed": "2026-12-26 14:05",
   "stage": 1,
   "next_review": "2026-12-27",
-  "kk": "[ˋpetrən]"
+  "kk": "[ˋpetrən]",
+  "group": "贊助者"
  },
  {
   "id": 193,
@@ -3758,7 +3768,8 @@
   "last_pushed": "2026-12-21 12:05",
   "stage": 3,
   "next_review": "2026-12-28",
-  "kk": "[ˏaʊtˋstændɪŋ]"
+  "kk": "[ˏaʊtˋstændɪŋ]",
+  "group": "非凡的；傑出的"
  },
  {
   "id": 236,
@@ -3807,7 +3818,7 @@
   "stage": 3,
   "next_review": "2026-12-28",
   "kk": "[ˋkæri aʊt]",
-  "group": "執行"
+  "group": "易混淆：carry out / carry-on / carryout"
  },
  {
   "id": 239,
@@ -4079,7 +4090,8 @@
   "last_pushed": "2026-12-19 16:05",
   "stage": 3,
   "next_review": "2026-12-26",
-  "kk": "[əˋprezəl]"
+  "kk": "[əˋprezəl]",
+  "group": "評估"
  },
  {
   "id": 256,
@@ -4447,7 +4459,8 @@
   "last_pushed": "2026-12-22 12:05",
   "stage": 3,
   "next_review": "2026-12-29",
-  "kk": "[ˏpɝsəˋnɛl]"
+  "kk": "[ˏpɝsəˋnɛl]",
+  "group": "易混淆：personal / personnel"
  },
  {
   "id": 279,
@@ -5135,7 +5148,8 @@
   "last_pushed": "2026-12-23 12:05",
   "stage": 3,
   "next_review": "2026-12-30",
-  "kk": "[ˋɑkjəpənsi]"
+  "kk": "[ˋɑkjəpənsi]",
+  "group": "occupy 詞性變化"
  },
  {
   "id": 322,
@@ -5919,7 +5933,8 @@
   "last_pushed": "2026-12-24 12:05",
   "stage": 3,
   "next_review": "2026-12-31",
-  "kk": "[ˋfizəbəl]"
+  "kk": "[ˋfizəbəl]",
+  "group": "可行的；實際的"
  },
  {
   "id": 371,
@@ -6111,7 +6126,8 @@
   "last_pushed": "2026-12-26 12:05",
   "stage": 3,
   "next_review": "2027-01-02",
-  "kk": "[ˋspɑnsɚ]"
+  "kk": "[ˋspɑnsɚ]",
+  "group": "贊助者"
  },
  {
   "id": 383,
@@ -6132,7 +6148,7 @@
  {
   "id": 384,
   "english": "subsidiary",
-  "chinese": "(n.) 子公司",
+  "chinese": "(n.) 子公司（獨立法人、由母公司持有；筆記寫 = branches：branch 是同一家公司的分公司／分行，近似但不同）",
   "example": "The Japanese subsidiary handles all sales in East Asia.",
   "example_zh": "日本子公司負責東亞地區的所有銷售。",
   "topic": "已學過/商業",
@@ -6143,7 +6159,8 @@
   "last_pushed": "2026-12-24 08:05",
   "stage": 2,
   "next_review": "2026-12-27",
-  "kk": "[səbˋsɪdiˏɛri]"
+  "kk": "[səbˋsɪdiˏɛri]",
+  "group": "子公司 vs 分公司（近似字）"
  },
  {
   "id": 385,
@@ -6560,7 +6577,8 @@
   "last_pushed": "2026-12-24 14:05",
   "stage": 3,
   "next_review": "2026-12-31",
-  "kk": "[bɪˋlɔŋɪŋz]"
+  "kk": "[bɪˋlɔŋɪŋz]",
+  "group": "個人物品"
  },
  {
   "id": 411,
@@ -9681,7 +9699,8 @@
   "last_pushed": "",
   "stage": 0,
   "next_review": "",
-  "kk": "[kəmˋplaɪ wɪð]"
+  "kk": "[kəmˋplaɪ wɪð]",
+  "group": "遵守"
  },
  {
   "id": 606,
@@ -10771,7 +10790,8 @@
   "last_pushed": "",
   "stage": 0,
   "next_review": "",
-  "kk": "[prəˋsid]"
+  "kk": "[prəˋsid]",
+  "group": "易混淆：precede / proceed"
  },
  {
   "id": 674,
@@ -10931,7 +10951,8 @@
   "last_pushed": "",
   "stage": 0,
   "next_review": "",
-  "kk": "[əˋdɑpt]"
+  "kk": "[əˋdɑpt]",
+  "group": "易混淆：adapt / adopt"
  },
  {
   "id": 684,
@@ -10947,7 +10968,8 @@
   "last_pushed": "",
   "stage": 0,
   "next_review": "",
-  "kk": "[əˋdæpt]"
+  "kk": "[əˋdæpt]",
+  "group": "易混淆：adapt / adopt"
  },
  {
   "id": 685,
@@ -11477,7 +11499,8 @@
   "last_pushed": "",
   "stage": 0,
   "next_review": "",
-  "kk": "[ədˋmɪnəstɚ]"
+  "kk": "[ədˋmɪnəstɚ]",
+  "group": "管理"
  },
  {
   "id": 718,
@@ -11722,7 +11745,7 @@
  {
   "id": 733,
   "english": "excursion",
-  "chinese": "(n.) 短途旅行；遠足",
+  "chinese": "(n.) 短途旅行；遠足（團體出遊；比較 hiking 健行）",
   "example": "The conference package includes a half-day excursion to the old town.",
   "example_zh": "會議套裝行程包含半天的舊城區旅遊。",
   "topic": "已學過/旅遊",
@@ -11733,7 +11756,8 @@
   "last_pushed": "",
   "stage": 0,
   "next_review": "",
-  "kk": "[ɪkˋskɝʒən]"
+  "kk": "[ɪkˋskɝʒən]",
+  "group": "短途旅行／健行（近似字）"
  },
  {
   "id": 734,
@@ -14725,7 +14749,8 @@
   "last_pushed": "",
   "stage": 0,
   "next_review": "",
-  "kk": "[əˋbaɪd baɪ]"
+  "kk": "[əˋbaɪd baɪ]",
+  "group": "遵守"
  },
  {
   "id": 921,
@@ -14805,7 +14830,8 @@
   "last_pushed": "",
   "stage": 0,
   "next_review": "",
-  "kk": "[daʊn ˋpemənt]"
+  "kk": "[daʊn ˋpemənt]",
+  "group": "付款"
  },
  {
   "id": 926,
@@ -15130,7 +15156,7 @@
  {
   "id": 946,
   "english": "lodging",
-  "chinese": "(n.) 住宿",
+  "chinese": "(n.) 住宿；住處（= accommodation；board and lodging 食宿）",
   "example": "Lodging and meals will be covered by the company during the training trip.",
   "example_zh": "受訓出差期間的住宿與餐費由公司負擔。",
   "topic": "已學過/旅遊",
@@ -15141,7 +15167,8 @@
   "last_pushed": "",
   "stage": 0,
   "next_review": "",
-  "kk": "[ˋlɑdʒɪŋ]"
+  "kk": "[ˋlɑdʒɪŋ]",
+  "group": "住宿"
  },
  {
   "id": 947,
@@ -15606,7 +15633,8 @@
   "last_pushed": "",
   "stage": 0,
   "next_review": "",
-  "kk": "[ˋɪntrəst ret]"
+  "kk": "[ˋɪntrəst ret]",
+  "group": "rate 的用法"
  },
  {
   "id": 976,
@@ -16665,7 +16693,8 @@
   "last_pushed": "",
   "stage": 0,
   "next_review": "",
-  "kk": "[ɪkˋspænd]"
+  "kk": "[ɪkˋspænd]",
+  "group": "易混淆：expand / expend"
  },
  {
   "id": 1042,
@@ -16905,7 +16934,8 @@
   "last_pushed": "",
   "stage": 0,
   "next_review": "",
-  "kk": "[ˋprɑfət]"
+  "kk": "[ˋprɑfət]",
+  "group": "獲利；收益"
  },
  {
   "id": 1057,
@@ -17390,7 +17420,7 @@
  {
   "id": 1087,
   "english": "branch",
-  "chinese": "(n.) 分公司；分行",
+  "chinese": "(n.) 分公司；分行；分店（同一家公司的據點；比較 subsidiary 子公司是另一家公司）",
   "example": "The bank plans to open a new branch near the train station.",
   "example_zh": "該銀行計畫在火車站附近開設新分行。",
   "topic": "銀行",
@@ -17401,7 +17431,8 @@
   "last_pushed": "",
   "stage": 0,
   "next_review": "",
-  "kk": "[bræntʃ]"
+  "kk": "[bræntʃ]",
+  "group": "子公司 vs 分公司（近似字）"
  },
  {
   "id": 1088,
@@ -20189,7 +20220,8 @@
   "last_pushed": "",
   "stage": 0,
   "next_review": "",
-  "kk": "[ˋkɑnˏkɔrs]"
+  "kk": "[ˋkɑnˏkɔrs]",
+  "group": "大廳"
  },
  {
   "id": 1262,
@@ -20285,7 +20317,8 @@
   "last_pushed": "",
   "stage": 0,
   "next_review": "",
-  "kk": "[ˋpræktəkəl]"
+  "kk": "[ˋpræktəkəl]",
+  "group": "可行的；實際的"
  },
  {
   "id": 1268,
@@ -20301,7 +20334,8 @@
   "last_pushed": "",
   "stage": 0,
   "next_review": "",
-  "kk": "[rɪˋtɝn]"
+  "kk": "[rɪˋtɝn]",
+  "group": "獲利；收益"
  },
  {
   "id": 1269,
@@ -20365,7 +20399,8 @@
   "last_pushed": "",
   "stage": 0,
   "next_review": "",
-  "kk": "[ədˋmɪnəˏstret]"
+  "kk": "[ədˋmɪnəˏstret]",
+  "group": "管理"
  },
  {
   "id": 1273,
@@ -20381,7 +20416,8 @@
   "last_pushed": "",
   "stage": 0,
   "next_review": "",
-  "kk": "[ˋbɛnəˏfæktɚ]"
+  "kk": "[ˋbɛnəˏfæktɚ]",
+  "group": "贊助者"
  },
  {
   "id": 1274,
@@ -20397,7 +20433,8 @@
   "last_pushed": "",
   "stage": 0,
   "next_review": "",
-  "kk": "[spəˋgɛti]"
+  "kk": "[spəˋgɛti]",
+  "group": "義大利麵"
  },
  {
   "id": 1275,
@@ -20413,7 +20450,8 @@
   "last_pushed": "",
   "stage": 0,
   "next_review": "",
-  "kk": "[ˋbælkəni]"
+  "kk": "[ˋbælkəni]",
+  "group": "陽台／露台／門廊（近似字）"
  },
  {
   "id": 1276,
@@ -20509,7 +20547,8 @@
   "last_pushed": "",
   "stage": 0,
   "next_review": "",
-  "kk": "[ˋbumɪŋ]"
+  "kk": "[ˋbumɪŋ]",
+  "group": "繁榮的"
  },
  {
   "id": 1282,
@@ -20525,7 +20564,8 @@
   "last_pushed": "",
   "stage": 0,
   "next_review": "",
-  "kk": "[ˋprɑspɛkt]"
+  "kk": "[ˋprɑspɛkt]",
+  "group": "前景／預測（近似字）"
  },
  {
   "id": 1283,
@@ -20541,7 +20581,8 @@
   "last_pushed": "",
   "stage": 0,
   "next_review": "",
-  "kk": "[ˏpɪrɪˋɑdɪkḷ]"
+  "kk": "[ˏpɪrɪˋɑdɪkḷ]",
+  "group": "期刊；雜誌"
  },
  {
   "id": 1284,
@@ -20621,7 +20662,8 @@
   "last_pushed": "",
   "stage": 0,
   "next_review": "",
-  "kk": "[kɚˋtel]"
+  "kk": "[kɚˋtel]",
+  "group": "縮減"
  },
  {
   "id": 1289,
@@ -20669,7 +20711,8 @@
   "last_pushed": "",
   "stage": 0,
   "next_review": "",
-  "kk": "[rɪˋmɑrkəbəl]"
+  "kk": "[rɪˋmɑrkəbəl]",
+  "group": "非凡的；傑出的"
  },
  {
   "id": 1292,
@@ -20685,7 +20728,8 @@
   "last_pushed": "",
   "stage": 0,
   "next_review": "",
-  "kk": "[ˋpemənt]"
+  "kk": "[ˋpemənt]",
+  "group": "付款"
  },
  {
   "id": 1293,
@@ -20733,7 +20777,8 @@
   "last_pushed": "",
   "stage": 0,
   "next_review": "",
-  "kk": "[ret]"
+  "kk": "[ret]",
+  "group": "rate 的用法"
  },
  {
   "id": 1296,
@@ -20770,7 +20815,7 @@
  {
   "id": 1298,
   "english": "resemble",
-  "chinese": "(v.) 像；類似（resemble + N，不加 with；✗ resemble to）",
+  "chinese": "(v.) 像；與…相似（= be similar to；及物動詞直接接受詞，不加 to、不用進行式；卡片寫 adj. 應為動詞）",
   "example": "The new logo closely resembles a competitor's design.",
   "example_zh": "新商標和競爭對手的設計非常相似。",
   "topic": "已學過/設計",
@@ -20781,7 +20826,8 @@
   "last_pushed": "",
   "stage": 0,
   "next_review": "",
-  "kk": "[rɪˋzɛmbḷ]"
+  "kk": "[rɪˋzɛmbḷ]",
+  "group": "像；相似"
  },
  {
   "id": 1299,
@@ -20834,7 +20880,7 @@
  {
   "id": 1302,
   "english": "acquaint",
-  "chinese": "(v.) 使熟悉；使認識（acquaint oneself with / be acquainted with）",
+  "chinese": "(v.) 使認識；使熟悉（acquaint sb with sth = familiarize sb with sth；be acquainted with 熟悉）",
   "example": "New employees should acquaint themselves with the safety rules.",
   "example_zh": "新員工應熟悉安全規定。",
   "topic": "已學過/人事",
@@ -20845,7 +20891,8 @@
   "last_pushed": "",
   "stage": 0,
   "next_review": "",
-  "kk": "[əˋkwent]"
+  "kk": "[əˋkwent]",
+  "group": "使熟悉"
  },
  {
   "id": 1303,
@@ -20866,7 +20913,7 @@
  {
   "id": 1304,
   "english": "attempt",
-  "chinese": "(n./v.) 嘗試；企圖（attempt to V / in an attempt to V 為了…）",
+  "chinese": "(v./n.) 嘗試；企圖（attempt to V = try to V；make an attempt to V）",
   "example": "In an attempt to reduce waste, the office stopped using paper cups.",
   "example_zh": "為了減少浪費，辦公室停用紙杯。",
   "topic": "已學過/商務",
@@ -20877,7 +20924,8 @@
   "last_pushed": "",
   "stage": 0,
   "next_review": "",
-  "kk": "[əˋtɛmpt]"
+  "kk": "[əˋtɛmpt]",
+  "group": "嘗試"
  },
  {
   "id": 1305,
@@ -20909,7 +20957,8 @@
   "last_pushed": "",
   "stage": 0,
   "next_review": "",
-  "kk": "[dɪˋvaɪd]"
+  "kk": "[dɪˋvaɪd]",
+  "group": "分開"
  },
  {
   "id": 1307,
@@ -21819,7 +21868,8 @@
   "last_pushed": "",
   "stage": 0,
   "next_review": "",
-  "kk": "[ˋlɛsɚ]"
+  "kk": "[ˋlɛsɚ]",
+  "group": "易混淆：lessor / lessee"
  },
  {
   "id": 1362,
@@ -21985,7 +22035,7 @@
  {
   "id": 1372,
   "english": "sanitize",
-  "chinese": "(v.) 消毒；使清潔衛生",
+  "chinese": "(v.) 消毒（n. sanitizer 消毒劑、乾洗手）",
   "example": "Staff sanitize all tables after each customer leaves.",
   "example_zh": "每位客人離開後，員工都會消毒所有桌子。",
   "topic": "已學過/健康",
@@ -21996,12 +22046,13 @@
   "last_pushed": "",
   "stage": 0,
   "next_review": "",
-  "kk": "[ˋsænɪˏtaɪz]"
+  "kk": "[ˋsænɪˏtaɪz]",
+  "group": "消毒"
  },
  {
   "id": 1373,
   "english": "quarantine",
-  "chinese": "(n./v.) 隔離；檢疫",
+  "chinese": "(n./v.) 隔離檢疫（in quarantine；名詞同義 isolation，動詞同義 isolate）",
   "example": "Travelers from some regions had to quarantine for seven days.",
   "example_zh": "來自部分地區的旅客須隔離七天。",
   "topic": "已學過/健康",
@@ -22012,7 +22063,8 @@
   "last_pushed": "",
   "stage": 0,
   "next_review": "",
-  "kk": "[ˋkwɔrənˏtin]"
+  "kk": "[ˋkwɔrənˏtin]",
+  "group": "隔離"
  },
  {
   "id": 1374,
@@ -22044,7 +22096,8 @@
   "last_pushed": "",
   "stage": 0,
   "next_review": "",
-  "kk": "[ˋɑkjəˏpaɪ]"
+  "kk": "[ˋɑkjəˏpaɪ]",
+  "group": "occupy 詞性變化"
  },
  {
   "id": 1376,
@@ -22092,7 +22145,8 @@
   "last_pushed": "",
   "stage": 0,
   "next_review": "",
-  "kk": "[əbˋzɝv]"
+  "kk": "[əbˋzɝv]",
+  "group": "遵守"
  },
  {
   "id": 1379,
@@ -22130,7 +22184,7 @@
  {
   "id": 1381,
   "english": "plenary",
-  "chinese": "(adj.) 全體出席的（plenary session 全體大會）",
+  "chinese": "(adj.) 全體出席的（plenary meeting / session 全體大會）",
   "example": "The CEO will speak at the plenary session on Monday morning.",
   "example_zh": "執行長將在週一上午的全體大會致詞。",
   "topic": "已學過/會議",
@@ -22141,12 +22195,13 @@
   "last_pushed": "",
   "stage": 0,
   "next_review": "",
-  "kk": "[ˋplɛnɚi]"
+  "kk": "[ˋplɛnɚi]",
+  "group": "全體大會"
  },
  {
   "id": 1382,
   "english": "occur",
-  "chinese": "(v.) 發生（= happen；過去式 occurred，雙寫 r；不用被動）",
+  "chinese": "(v.) 發生（= happen；n. occurrence；過去式 occurred 雙寫 r；不用被動）",
   "example": "The power outage occurred at around 3 p.m.",
   "example_zh": "停電大約在下午 3 點發生。",
   "topic": "已學過/一般",
@@ -22157,12 +22212,13 @@
   "last_pushed": "",
   "stage": 0,
   "next_review": "",
-  "kk": "[əˋkɝ]"
+  "kk": "[əˋkɝ]",
+  "group": "發生"
  },
  {
   "id": 1383,
   "english": "precursor",
-  "chinese": "(n.) 前身；先驅",
+  "chinese": "(n.) 先驅；前身；前兆（= forerunner；筆記寫「前輩(人)」，前輩是 senior，precursor 是先驅、前身）",
   "example": "The small shop was the precursor to today's global chain.",
   "example_zh": "那家小店是今日全球連鎖的前身。",
   "topic": "已學過/商務",
@@ -22173,7 +22229,8 @@
   "last_pushed": "",
   "stage": 0,
   "next_review": "",
-  "kk": "[prɪˋkɝsɚ]"
+  "kk": "[prɪˋkɝsɚ]",
+  "group": "先驅；前身"
  },
  {
   "id": 1384,
@@ -22194,7 +22251,7 @@
  {
   "id": 1385,
   "english": "prominent",
-  "chinese": "(adj.) 著名的；顯眼的（a prominent position 顯眼位置）",
+  "chinese": "(adj.) 顯眼的；突出的；著名的（a prominent position 顯眼位置）。注意：obvious / evident / apparent 是「明顯的」，和 prominent 近似但不同",
   "example": "A prominent economist will give the keynote speech.",
   "example_zh": "一位知名經濟學家將發表主題演講。",
   "topic": "已學過/一般",
@@ -22205,7 +22262,8 @@
   "last_pushed": "",
   "stage": 0,
   "next_review": "",
-  "kk": "[ˋprɑmənənt]"
+  "kk": "[ˋprɑmənənt]",
+  "group": "顯眼的 vs 明顯的（近似字）"
  },
  {
   "id": 1386,
@@ -22272,7 +22330,8 @@
   "last_pushed": "",
   "stage": 0,
   "next_review": "",
-  "kk": "[blæŋk]"
+  "kk": "[blæŋk]",
+  "group": "易混淆：blank / bland"
  },
  {
   "id": 1390,
@@ -22288,7 +22347,8 @@
   "last_pushed": "",
   "stage": 0,
   "next_review": "",
-  "kk": "[blænd]"
+  "kk": "[blænd]",
+  "group": "易混淆：blank / bland"
  },
  {
   "id": 1391,
@@ -23824,5 +23884,1178 @@
   "next_review": "",
   "group": "違約；違反",
   "kk": "[brek ə ˋkɑnˏtrækt]"
+ },
+ {
+  "id": 1483,
+  "english": "be similar to",
+  "chinese": "(phr.) 與…相似（= resemble；resemble 是及物動詞，直接接受詞，不加 to）",
+  "example": "The new logo is similar to the old one.",
+  "example_zh": "新標誌和舊的很像。",
+  "topic": "已學過/同義字",
+  "opposite": "be different from",
+  "date_added": "2026-12-26",
+  "source": "2026-12-26_notes_groups2.tsv",
+  "push_count": 0,
+  "last_pushed": "",
+  "stage": 0,
+  "next_review": "",
+  "group": "像；相似",
+  "kk": "[bi ˋsɪməlɚ tu]"
+ },
+ {
+  "id": 1484,
+  "english": "familiarize",
+  "chinese": "(v.) 使熟悉（familiarize sb with sth = acquaint sb with sth；familiarize oneself with 熟悉…）",
+  "example": "Please familiarize yourself with the safety procedures.",
+  "example_zh": "請先熟悉安全程序。",
+  "topic": "已學過/同義字",
+  "opposite": "",
+  "date_added": "2026-12-26",
+  "source": "2026-12-26_notes_groups2.tsv",
+  "push_count": 0,
+  "last_pushed": "",
+  "stage": 0,
+  "next_review": "",
+  "group": "使熟悉",
+  "kk": "[fəˋmɪljɚˏaɪz]"
+ },
+ {
+  "id": 1485,
+  "english": "try to",
+  "chinese": "(phr.) 試著…（= attempt to V；口語 try and V 也常見，但正式書面用 try to）",
+  "example": "We will try to deliver the order by Friday.",
+  "example_zh": "我們會盡量在週五前送達訂單。",
+  "topic": "已學過/同義字",
+  "opposite": "",
+  "date_added": "2026-12-26",
+  "source": "2026-12-26_notes_groups2.tsv",
+  "push_count": 0,
+  "last_pushed": "",
+  "stage": 0,
+  "next_review": "",
+  "group": "嘗試",
+  "kk": "[traɪ tu]"
+ },
+ {
+  "id": 1486,
+  "english": "short",
+  "chinese": "(adj.) 短的；簡短的（= brief；brief 較正式，多指時間或內容簡短）",
+  "example": "Let's take a short break before the next session.",
+  "example_zh": "下一場開始前我們短暫休息一下。",
+  "topic": "已學過/同義字",
+  "opposite": "long",
+  "date_added": "2026-12-26",
+  "source": "2026-12-26_notes_groups2.tsv",
+  "push_count": 0,
+  "last_pushed": "",
+  "stage": 0,
+  "next_review": "",
+  "group": "簡短的",
+  "kk": "[ʃɔrt]"
+ },
+ {
+  "id": 1487,
+  "english": "split up",
+  "chinese": "(phr.) 分開；拆分（= divide；筆記寫 splitting up，原形是 split up）",
+  "example": "The manager split up the team into three groups.",
+  "example_zh": "經理把團隊分成三組。",
+  "topic": "已學過/同義字",
+  "opposite": "",
+  "date_added": "2026-12-26",
+  "source": "2026-12-26_notes_groups2.tsv",
+  "push_count": 0,
+  "last_pushed": "",
+  "stage": 0,
+  "next_review": "",
+  "group": "分開",
+  "kk": "[splɪt ʌp]"
+ },
+ {
+  "id": 1488,
+  "english": "rent",
+  "chinese": "(n./v.) 租金；租（rent an apartment 租公寓；monthly rent 月租）",
+  "example": "The rent includes water and electricity.",
+  "example_zh": "租金包含水電。",
+  "topic": "已學過/同義字",
+  "opposite": "",
+  "date_added": "2026-12-26",
+  "source": "2026-12-26_notes_groups2.tsv",
+  "push_count": 0,
+  "last_pushed": "",
+  "stage": 0,
+  "next_review": "",
+  "group": "租賃",
+  "kk": "[rɛnt]"
+ },
+ {
+  "id": 1489,
+  "english": "sublet",
+  "chinese": "(v.) 轉租（承租人再租給別人；筆記寫「租 = sublet」，sublet 是轉租，一般「租」用 lease / rent）",
+  "example": "Tenants may not sublet the apartment without permission.",
+  "example_zh": "未經許可，房客不得轉租公寓。",
+  "topic": "已學過/近似字",
+  "opposite": "",
+  "date_added": "2026-12-26",
+  "source": "2026-12-26_notes_groups2.tsv",
+  "push_count": 0,
+  "last_pushed": "",
+  "stage": 0,
+  "next_review": "",
+  "group": "租賃",
+  "kk": "[ˋsʌˏblɛt]"
+ },
+ {
+  "id": 1490,
+  "english": "occupant",
+  "chinese": "(n.) 居住者；房客；佔用者（筆記：房客 = occupant）",
+  "example": "The previous occupant left the office in good condition.",
+  "example_zh": "前一位使用者把辦公室保持得很好。",
+  "topic": "已學過/同義字",
+  "opposite": "",
+  "date_added": "2026-12-26",
+  "source": "2026-12-26_notes_groups2.tsv",
+  "push_count": 0,
+  "last_pushed": "",
+  "stage": 0,
+  "next_review": "",
+  "group": "occupy 詞性變化",
+  "kk": "[ˋɑkjəpənt]"
+ },
+ {
+  "id": 1491,
+  "english": "occupied",
+  "chinese": "(adj.) 有人使用的；忙碌的（The restroom is occupied. 廁所有人）",
+  "example": "All the meeting rooms are occupied this morning.",
+  "example_zh": "今天上午所有會議室都有人使用。",
+  "topic": "已學過/同義字",
+  "opposite": "vacant",
+  "date_added": "2026-12-26",
+  "source": "2026-12-26_notes_groups2.tsv",
+  "push_count": 0,
+  "last_pushed": "",
+  "stage": 0,
+  "next_review": "",
+  "group": "occupy 詞性變化",
+  "kk": "[ˋɑkjəˏpaɪd]"
+ },
+ {
+  "id": 1492,
+  "english": "isolate",
+  "chinese": "(v.) 隔離；使孤立（quarantine 當名詞時的同義名詞是 isolation）",
+  "example": "Sick employees should isolate themselves at home.",
+  "example_zh": "生病的員工應在家自我隔離。",
+  "topic": "已學過/同義字",
+  "opposite": "",
+  "date_added": "2026-12-26",
+  "source": "2026-12-26_notes_groups2.tsv",
+  "push_count": 0,
+  "last_pushed": "",
+  "stage": 0,
+  "next_review": "",
+  "group": "隔離",
+  "kk": "[ˋaɪsəˏlet]"
+ },
+ {
+  "id": 1493,
+  "english": "isolation",
+  "chinese": "(n.) 隔離；孤立（in isolation 隔離中）",
+  "example": "Patients with the virus were kept in isolation.",
+  "example_zh": "感染病毒的病人被隔離。",
+  "topic": "已學過/同義字",
+  "opposite": "",
+  "date_added": "2026-12-26",
+  "source": "2026-12-26_notes_groups2.tsv",
+  "push_count": 0,
+  "last_pushed": "",
+  "stage": 0,
+  "next_review": "",
+  "group": "隔離",
+  "kk": "[ˏaɪsəˋleʃən]"
+ },
+ {
+  "id": 1494,
+  "english": "sanitizer",
+  "chinese": "(n.) 消毒劑；乾洗手（hand sanitizer）",
+  "example": "Hand sanitizer is available at every entrance.",
+  "example_zh": "每個入口都有乾洗手。",
+  "topic": "已學過/同義字",
+  "opposite": "",
+  "date_added": "2026-12-26",
+  "source": "2026-12-26_notes_groups2.tsv",
+  "push_count": 0,
+  "last_pushed": "",
+  "stage": 0,
+  "next_review": "",
+  "group": "消毒",
+  "kk": ""
+ },
+ {
+  "id": 1495,
+  "english": "adhere to",
+  "chinese": "(phr.) 遵守；堅持（adhere to the rules / guidelines）",
+  "example": "All staff must adhere to the company's dress code.",
+  "example_zh": "所有員工都必須遵守公司服裝規定。",
+  "topic": "已學過/同義字",
+  "opposite": "",
+  "date_added": "2026-12-26",
+  "source": "2026-12-26_notes_groups2.tsv",
+  "push_count": 0,
+  "last_pushed": "",
+  "stage": 0,
+  "next_review": "",
+  "group": "遵守",
+  "kk": "[ədˋhɪr tu]"
+ },
+ {
+  "id": 1496,
+  "english": "follow",
+  "chinese": "(v.) 遵循；跟隨（follow the instructions 依照指示）",
+  "example": "Please follow the instructions on the screen.",
+  "example_zh": "請依照螢幕上的指示操作。",
+  "topic": "已學過/同義字",
+  "opposite": "",
+  "date_added": "2026-12-26",
+  "source": "2026-12-26_notes_groups2.tsv",
+  "push_count": 0,
+  "last_pushed": "",
+  "stage": 0,
+  "next_review": "",
+  "group": "遵守",
+  "kk": "[ˋfɑlo]"
+ },
+ {
+  "id": 1497,
+  "english": "plenary meeting",
+  "chinese": "(n.) 全體大會（= plenary session）",
+  "example": "The results will be announced at the plenary meeting.",
+  "example_zh": "結果將在全體大會上宣布。",
+  "topic": "已學過/同義字",
+  "opposite": "",
+  "date_added": "2026-12-26",
+  "source": "2026-12-26_notes_groups2.tsv",
+  "push_count": 0,
+  "last_pushed": "",
+  "stage": 0,
+  "next_review": "",
+  "group": "全體大會",
+  "kk": "[ˋplɛnɚi ˋmitɪŋ]"
+ },
+ {
+  "id": 1498,
+  "english": "happen",
+  "chinese": "(v.) 發生（= occur；occur 較正式；都不用被動）",
+  "example": "The accident happened near the factory gate.",
+  "example_zh": "事故發生在工廠大門附近。",
+  "topic": "已學過/同義字",
+  "opposite": "",
+  "date_added": "2026-12-26",
+  "source": "2026-12-26_notes_groups2.tsv",
+  "push_count": 0,
+  "last_pushed": "",
+  "stage": 0,
+  "next_review": "",
+  "group": "發生",
+  "kk": "[ˋhæpən]"
+ },
+ {
+  "id": 1499,
+  "english": "occurrence",
+  "chinese": "(n.) 發生；事件（a common occurrence 常見的事）",
+  "example": "Delays are a rare occurrence on this route.",
+  "example_zh": "這條路線很少延誤。",
+  "topic": "已學過/同義字",
+  "opposite": "",
+  "date_added": "2026-12-26",
+  "source": "2026-12-26_notes_groups2.tsv",
+  "push_count": 0,
+  "last_pushed": "",
+  "stage": 0,
+  "next_review": "",
+  "group": "發生",
+  "kk": "[əˋkɝəns]"
+ },
+ {
+  "id": 1500,
+  "english": "hiking",
+  "chinese": "(n.) 健行；登山（筆記寫「遠足 = hiking」：hiking 是走路健行，excursion 是團體的短程旅行，近似但不同）",
+  "example": "The hotel organizes guided hiking tours on weekends.",
+  "example_zh": "飯店週末會舉辦導覽健行。",
+  "topic": "已學過/近似字",
+  "opposite": "",
+  "date_added": "2026-12-26",
+  "source": "2026-12-26_notes_groups2.tsv",
+  "push_count": 0,
+  "last_pushed": "",
+  "stage": 0,
+  "next_review": "",
+  "group": "短途旅行／健行（近似字）",
+  "kk": "[ˋhaɪkɪŋ]"
+ },
+ {
+  "id": 1501,
+  "english": "forerunner",
+  "chinese": "(n.) 先驅；前身（= precursor；筆記寫「前輩(人)」，前輩是 senior，forerunner 是先驅、前身）",
+  "example": "The small device was the forerunner of today's smartphones.",
+  "example_zh": "那個小裝置是今日智慧型手機的前身。",
+  "topic": "已學過/同義字",
+  "opposite": "",
+  "date_added": "2026-12-26",
+  "source": "2026-12-26_notes_groups2.tsv",
+  "push_count": 0,
+  "last_pushed": "",
+  "stage": 0,
+  "next_review": "",
+  "group": "先驅；前身",
+  "kk": "[ˋfɔˏrʌnɚ]"
+ },
+ {
+  "id": 1502,
+  "english": "obvious",
+  "chinese": "(adj.) 明顯的（= evident = apparent；比較 prominent 是「顯眼的、著名的」，筆記把它們寫成同義需修正）",
+  "example": "It was obvious that the client was unhappy.",
+  "example_zh": "客戶顯然不高興。",
+  "topic": "已學過/近似字",
+  "opposite": "",
+  "date_added": "2026-12-26",
+  "source": "2026-12-26_notes_groups2.tsv",
+  "push_count": 0,
+  "last_pushed": "",
+  "stage": 0,
+  "next_review": "",
+  "group": "顯眼的 vs 明顯的（近似字）",
+  "kk": "[ˋɑbviəs]"
+ },
+ {
+  "id": 1503,
+  "english": "evident",
+  "chinese": "(adj.) 明顯的；顯而易見的（It is evident that…）",
+  "example": "It is evident that the new system saves time.",
+  "example_zh": "新系統顯然節省了時間。",
+  "topic": "已學過/近似字",
+  "opposite": "",
+  "date_added": "2026-12-26",
+  "source": "2026-12-26_notes_groups2.tsv",
+  "push_count": 0,
+  "last_pushed": "",
+  "stage": 0,
+  "next_review": "",
+  "group": "顯眼的 vs 明顯的（近似字）",
+  "kk": "[ˋɛvədənt]"
+ },
+ {
+  "id": 1504,
+  "english": "apparent",
+  "chinese": "(adj.) 明顯的；表面上的（apparently adv. 顯然、似乎）",
+  "example": "For no apparent reason, the machine stopped.",
+  "example_zh": "機器不明原因停了。",
+  "topic": "已學過/近似字",
+  "opposite": "",
+  "date_added": "2026-12-26",
+  "source": "2026-12-26_notes_groups2.tsv",
+  "push_count": 0,
+  "last_pushed": "",
+  "stage": 0,
+  "next_review": "",
+  "group": "顯眼的 vs 明顯的（近似字）",
+  "kk": "[əˋpɛrənt]"
+ },
+ {
+  "id": 1505,
+  "english": "comprise",
+  "chinese": "(v.) 由…組成；構成（主動不加 of：The team comprises six people. = The team is comprised of…）",
+  "example": "The committee comprises five members.",
+  "example_zh": "委員會由五人組成。",
+  "topic": "已學過/同義字",
+  "opposite": "",
+  "date_added": "2026-12-26",
+  "source": "2026-12-26_notes_groups2.tsv",
+  "push_count": 0,
+  "last_pushed": "",
+  "stage": 0,
+  "next_review": "",
+  "group": "由…組成",
+  "kk": "[kəmˋpraɪz]"
+ },
+ {
+  "id": 1506,
+  "english": "be made up of",
+  "chinese": "(phr.) 由…組成（= consist of = be composed of）",
+  "example": "The board is made up of seven directors.",
+  "example_zh": "董事會由七位董事組成。",
+  "topic": "已學過/同義字",
+  "opposite": "",
+  "date_added": "2026-12-26",
+  "source": "2026-12-26_notes_groups2.tsv",
+  "push_count": 0,
+  "last_pushed": "",
+  "stage": 0,
+  "next_review": "",
+  "group": "由…組成",
+  "kk": "[bi med ʌp ʌv]"
+ },
+ {
+  "id": 1507,
+  "english": "possession",
+  "chinese": "(n.) 擁有物；財產（常用複數 possessions = belongings 個人物品；筆記把 furniture 家具列為同義，furniture 只是其中一種，不是同義字）",
+  "example": "Please keep your possessions with you at all times.",
+  "example_zh": "請隨時看好您的隨身物品。",
+  "topic": "已學過/同義字",
+  "opposite": "",
+  "date_added": "2026-12-26",
+  "source": "2026-12-26_notes_groups3.tsv",
+  "push_count": 0,
+  "last_pushed": "",
+  "stage": 0,
+  "next_review": "",
+  "group": "個人物品",
+  "kk": "[pəˋzɛʃən]"
+ },
+ {
+  "id": 1508,
+  "english": "hall",
+  "chinese": "(n.) 大廳；會堂（concert hall 音樂廳）",
+  "example": "The ceremony will be held in the main hall.",
+  "example_zh": "典禮將在主廳舉行。",
+  "topic": "已學過/同義字",
+  "opposite": "",
+  "date_added": "2026-12-26",
+  "source": "2026-12-26_notes_groups3.tsv",
+  "push_count": 0,
+  "last_pushed": "",
+  "stage": 0,
+  "next_review": "",
+  "group": "大廳",
+  "kk": "[hɔl]"
+ },
+ {
+  "id": 1509,
+  "english": "lobby",
+  "chinese": "(n.) （飯店、大樓的）大廳（hotel lobby）",
+  "example": "Let's meet in the hotel lobby at 8 a.m.",
+  "example_zh": "我們早上 8 點在飯店大廳見。",
+  "topic": "已學過/同義字",
+  "opposite": "",
+  "date_added": "2026-12-26",
+  "source": "2026-12-26_notes_groups3.tsv",
+  "push_count": 0,
+  "last_pushed": "",
+  "stage": 0,
+  "next_review": "",
+  "group": "大廳",
+  "kk": "[ˋlɑbi]"
+ },
+ {
+  "id": 1510,
+  "english": "workable",
+  "chinese": "(adj.) 可行的（a workable plan）",
+  "example": "We need a workable solution by next week.",
+  "example_zh": "我們下週前需要一個可行的方案。",
+  "topic": "已學過/同義字",
+  "opposite": "",
+  "date_added": "2026-12-26",
+  "source": "2026-12-26_notes_groups3.tsv",
+  "push_count": 0,
+  "last_pushed": "",
+  "stage": 0,
+  "next_review": "",
+  "group": "可行的；實際的",
+  "kk": "[ˋwɝkəbəl]"
+ },
+ {
+  "id": 1511,
+  "english": "viable",
+  "chinese": "(adj.) 可行的；能成功的（a viable option；commercially viable 有商業價值的）",
+  "example": "Opening a second store is not financially viable yet.",
+  "example_zh": "開第二家店在財務上還不可行。",
+  "topic": "已學過/同義字",
+  "opposite": "",
+  "date_added": "2026-12-26",
+  "source": "2026-12-26_notes_groups3.tsv",
+  "push_count": 0,
+  "last_pushed": "",
+  "stage": 0,
+  "next_review": "",
+  "group": "可行的；實際的",
+  "kk": "[ˋvaɪəbəl]"
+ },
+ {
+  "id": 1512,
+  "english": "realistic",
+  "chinese": "(adj.) 實際的；務實的（a realistic goal / deadline）",
+  "example": "Please set a realistic deadline for the project.",
+  "example_zh": "請為專案訂一個實際可行的期限。",
+  "topic": "已學過/同義字",
+  "opposite": "unrealistic",
+  "date_added": "2026-12-26",
+  "source": "2026-12-26_notes_groups3.tsv",
+  "push_count": 0,
+  "last_pushed": "",
+  "stage": 0,
+  "next_review": "",
+  "group": "可行的；實際的",
+  "kk": "[ˏriəˋlɪstɪk]"
+ },
+ {
+  "id": 1513,
+  "english": "effective",
+  "chinese": "(adj.) 有效的；生效的（effective from May 1 五月一日起生效；筆記把它列為「可行的」，effective 是「有效的」，近似但不同）",
+  "example": "The new policy will be effective from next Monday.",
+  "example_zh": "新政策將從下週一起生效。",
+  "topic": "已學過/近似字",
+  "opposite": "",
+  "date_added": "2026-12-26",
+  "source": "2026-12-26_notes_groups3.tsv",
+  "push_count": 0,
+  "last_pushed": "",
+  "stage": 0,
+  "next_review": "",
+  "group": "可行的；實際的",
+  "kk": "[ɪˋfɛktɪv]"
+ },
+ {
+  "id": 1514,
+  "english": "practical experience",
+  "chinese": "(n.) 實務經驗",
+  "example": "Applicants should have practical experience in sales.",
+  "example_zh": "應徵者需具備業務實務經驗。",
+  "topic": "已學過/同義字",
+  "opposite": "",
+  "date_added": "2026-12-26",
+  "source": "2026-12-26_notes_groups3.tsv",
+  "push_count": 0,
+  "last_pushed": "",
+  "stage": 0,
+  "next_review": "",
+  "group": "可行的；實際的",
+  "kk": "[ˋpræktəkəl ɪkˋspɪriəns]"
+ },
+ {
+  "id": 1515,
+  "english": "assessment",
+  "chinese": "(n.) 評估；評定（= evaluation = appraisal；risk assessment 風險評估）",
+  "example": "The consultant carried out an assessment of our needs.",
+  "example_zh": "顧問評估了我們的需求。",
+  "topic": "已學過/同義字",
+  "opposite": "",
+  "date_added": "2026-12-26",
+  "source": "2026-12-26_notes_groups3.tsv",
+  "push_count": 0,
+  "last_pushed": "",
+  "stage": 0,
+  "next_review": "",
+  "group": "評估",
+  "kk": "[əˋsɛsmənt]"
+ },
+ {
+  "id": 1516,
+  "english": "carry-on",
+  "chinese": "(n./adj.) 隨身行李（carry-on bag / luggage；筆記寫 carry out 的名詞是「手提行李」，正確是 carry-on；carryout 是外帶）",
+  "example": "Each passenger may bring one carry-on bag.",
+  "example_zh": "每位乘客可攜帶一件隨身行李。",
+  "topic": "已學過/易混淆字",
+  "opposite": "",
+  "date_added": "2026-12-26",
+  "source": "2026-12-26_notes_groups3.tsv",
+  "push_count": 0,
+  "last_pushed": "",
+  "stage": 0,
+  "next_review": "",
+  "group": "易混淆：carry out / carry-on / carryout",
+  "kk": "[ˋkæri ɑn]"
+ },
+ {
+  "id": 1517,
+  "english": "carryout",
+  "chinese": "(n./adj.) 外帶（餐點）（美式；= takeout）",
+  "example": "We ordered carryout for the team lunch.",
+  "example_zh": "我們為團隊午餐點了外帶。",
+  "topic": "已學過/易混淆字",
+  "opposite": "",
+  "date_added": "2026-12-26",
+  "source": "2026-12-26_notes_groups3.tsv",
+  "push_count": 0,
+  "last_pushed": "",
+  "stage": 0,
+  "next_review": "",
+  "group": "易混淆：carry out / carry-on / carryout",
+  "kk": ""
+ },
+ {
+  "id": 1518,
+  "english": "administrator",
+  "chinese": "(n.) 管理者；行政人員（system administrator 系統管理員）",
+  "example": "Please contact the system administrator to reset your password.",
+  "example_zh": "請聯絡系統管理員重設密碼。",
+  "topic": "已學過/同義字",
+  "opposite": "",
+  "date_added": "2026-12-26",
+  "source": "2026-12-26_notes_groups3.tsv",
+  "push_count": 0,
+  "last_pushed": "",
+  "stage": 0,
+  "next_review": "",
+  "group": "管理",
+  "kk": "[ədˋmɪnəˏstretɚ]"
+ },
+ {
+  "id": 1519,
+  "english": "administration",
+  "chinese": "(n.) 管理；行政；（美）政府（business administration 企業管理）",
+  "example": "She works in hospital administration.",
+  "example_zh": "她在醫院從事行政工作。",
+  "topic": "已學過/同義字",
+  "opposite": "",
+  "date_added": "2026-12-26",
+  "source": "2026-12-26_notes_groups3.tsv",
+  "push_count": 0,
+  "last_pushed": "",
+  "stage": 0,
+  "next_review": "",
+  "group": "管理",
+  "kk": "[ædˏmɪnɪˋstreʃən]"
+ },
+ {
+  "id": 1520,
+  "english": "terrace",
+  "chinese": "(n.) 露台；平台（通常在地面層或屋頂，比陽台大；筆記寫 balcony = terrace，近似但不同）",
+  "example": "Breakfast is served on the terrace in summer.",
+  "example_zh": "夏天早餐在露台供應。",
+  "topic": "已學過/近似字",
+  "opposite": "",
+  "date_added": "2026-12-26",
+  "source": "2026-12-26_notes_groups3.tsv",
+  "push_count": 0,
+  "last_pushed": "",
+  "stage": 0,
+  "next_review": "",
+  "group": "陽台／露台／門廊（近似字）",
+  "kk": "[ˋtɛrəs]"
+ },
+ {
+  "id": 1521,
+  "english": "porch",
+  "chinese": "(n.) 門廊（房子入口有屋頂的地方）",
+  "example": "The package was left on the front porch.",
+  "example_zh": "包裹被放在前門廊。",
+  "topic": "已學過/近似字",
+  "opposite": "",
+  "date_added": "2026-12-26",
+  "source": "2026-12-26_notes_groups3.tsv",
+  "push_count": 0,
+  "last_pushed": "",
+  "stage": 0,
+  "next_review": "",
+  "group": "陽台／露台／門廊（近似字）",
+  "kk": "[pɔrtʃ]"
+ },
+ {
+  "id": 1522,
+  "english": "pasta",
+  "chinese": "(n.) 義大利麵（泛稱所有種類；spaghetti 是其中的細長麵條）",
+  "example": "The restaurant is famous for its homemade pasta.",
+  "example_zh": "這家餐廳以手工義大利麵聞名。",
+  "topic": "已學過/近似字",
+  "opposite": "",
+  "date_added": "2026-12-26",
+  "source": "2026-12-26_notes_groups3.tsv",
+  "push_count": 0,
+  "last_pushed": "",
+  "stage": 0,
+  "next_review": "",
+  "group": "義大利麵",
+  "kk": "[ˋpɑstə]"
+ },
+ {
+  "id": 1523,
+  "english": "flourishing",
+  "chinese": "(adj.) 繁榮的；興旺的（= booming = thriving）",
+  "example": "The town has a flourishing tourism industry.",
+  "example_zh": "這個小鎮的觀光業很興盛。",
+  "topic": "已學過/同義字",
+  "opposite": "",
+  "date_added": "2026-12-26",
+  "source": "2026-12-26_notes_groups3.tsv",
+  "push_count": 0,
+  "last_pushed": "",
+  "stage": 0,
+  "next_review": "",
+  "group": "繁榮的",
+  "kk": "[ˋflɝɪʃɪŋ]"
+ },
+ {
+  "id": 1524,
+  "english": "thriving",
+  "chinese": "(adj.) 興旺的；蓬勃發展的",
+  "example": "She runs a thriving catering business.",
+  "example_zh": "她經營一家生意興隆的外燴公司。",
+  "topic": "已學過/同義字",
+  "opposite": "",
+  "date_added": "2026-12-26",
+  "source": "2026-12-26_notes_groups3.tsv",
+  "push_count": 0,
+  "last_pushed": "",
+  "stage": 0,
+  "next_review": "",
+  "group": "繁榮的",
+  "kk": "[ˋθraɪvɪŋ]"
+ },
+ {
+  "id": 1525,
+  "english": "prosperous",
+  "chinese": "(adj.) 繁榮的；富裕的（n. prosperity）",
+  "example": "The region became prosperous after the port opened.",
+  "example_zh": "港口開放後該地區變得繁榮。",
+  "topic": "已學過/同義字",
+  "opposite": "",
+  "date_added": "2026-12-26",
+  "source": "2026-12-26_notes_groups3.tsv",
+  "push_count": 0,
+  "last_pushed": "",
+  "stage": 0,
+  "next_review": "",
+  "group": "繁榮的",
+  "kk": "[ˋprɑspɚəs]"
+ },
+ {
+  "id": 1526,
+  "english": "brisk",
+  "chinese": "(adj.) （生意）興隆的；輕快的（Business is brisk. 生意很好）",
+  "example": "Sales were brisk during the holiday season.",
+  "example_zh": "假期期間銷售很旺。",
+  "topic": "已學過/同義字",
+  "opposite": "",
+  "date_added": "2026-12-26",
+  "source": "2026-12-26_notes_groups3.tsv",
+  "push_count": 0,
+  "last_pushed": "",
+  "stage": 0,
+  "next_review": "",
+  "group": "繁榮的",
+  "kk": "[brɪsk]"
+ },
+ {
+  "id": 1527,
+  "english": "predict",
+  "chinese": "(v.) 預測；預期（筆記把 prospect 寫成 = predict：prospect 是名詞「前景」，predict 是動詞，近似但詞性不同）",
+  "example": "Analysts predict that prices will rise next year.",
+  "example_zh": "分析師預測明年價格會上漲。",
+  "topic": "已學過/近似字",
+  "opposite": "",
+  "date_added": "2026-12-26",
+  "source": "2026-12-26_notes_groups3.tsv",
+  "push_count": 0,
+  "last_pushed": "",
+  "stage": 0,
+  "next_review": "",
+  "group": "前景／預測（近似字）",
+  "kk": "[prɪˋdɪkt]"
+ },
+ {
+  "id": 1528,
+  "english": "produce",
+  "chinese": "(v./n.) 生產；製造；農產品（n. 讀 [ˋprɑdjus]）",
+  "example": "The factory produces 1,000 units a day.",
+  "example_zh": "工廠每天生產一千件。",
+  "topic": "已學過/同義字",
+  "opposite": "",
+  "date_added": "2026-12-26",
+  "source": "2026-12-26_notes_groups3.tsv",
+  "push_count": 0,
+  "last_pushed": "",
+  "stage": 0,
+  "next_review": "",
+  "group": "製造",
+  "kk": "[prəˋdus]"
+ },
+ {
+  "id": 1529,
+  "english": "manufacturer",
+  "chinese": "(n.) 製造商（筆記寫「製造商 = producer」，多益更常用 manufacturer；producer 也可指製作人、產地）",
+  "example": "Contact the manufacturer if the product is damaged.",
+  "example_zh": "產品若有損壞請聯絡製造商。",
+  "topic": "已學過/同義字",
+  "opposite": "",
+  "date_added": "2026-12-26",
+  "source": "2026-12-26_notes_groups3.tsv",
+  "push_count": 0,
+  "last_pushed": "",
+  "stage": 0,
+  "next_review": "",
+  "group": "製造",
+  "kk": "[ˏmænjəˋfæktʃɚɚ]"
+ },
+ {
+  "id": 1530,
+  "english": "producer",
+  "chinese": "(n.) 生產者；製造商；製作人（a leading producer of steel 主要鋼鐵生產商）",
+  "example": "The country is the world's largest coffee producer.",
+  "example_zh": "該國是全世界最大的咖啡生產國。",
+  "topic": "已學過/同義字",
+  "opposite": "",
+  "date_added": "2026-12-26",
+  "source": "2026-12-26_notes_groups3.tsv",
+  "push_count": 0,
+  "last_pushed": "",
+  "stage": 0,
+  "next_review": "",
+  "group": "製造",
+  "kk": "[prəˋdusɚ]"
+ },
+ {
+  "id": 1531,
+  "english": "magazine",
+  "chinese": "(n.) 雜誌",
+  "example": "The article was published in a business magazine.",
+  "example_zh": "那篇文章刊登在一本商業雜誌上。",
+  "topic": "已學過/同義字",
+  "opposite": "",
+  "date_added": "2026-12-26",
+  "source": "2026-12-26_notes_groups3.tsv",
+  "push_count": 0,
+  "last_pushed": "",
+  "stage": 0,
+  "next_review": "",
+  "group": "期刊；雜誌",
+  "kk": "[ˋmægəˏzin]"
+ },
+ {
+  "id": 1532,
+  "english": "journal",
+  "chinese": "(n.) 期刊；日誌（a medical journal 醫學期刊）",
+  "example": "Her research appeared in a scientific journal.",
+  "example_zh": "她的研究刊登在科學期刊上。",
+  "topic": "已學過/同義字",
+  "opposite": "",
+  "date_added": "2026-12-26",
+  "source": "2026-12-26_notes_groups3.tsv",
+  "push_count": 0,
+  "last_pushed": "",
+  "stage": 0,
+  "next_review": "",
+  "group": "期刊；雜誌",
+  "kk": "[ˋdʒɝnəl]"
+ },
+ {
+  "id": 1533,
+  "english": "shorten",
+  "chinese": "(v.) 縮短（= curtail；shorten the meeting / the deadline）",
+  "example": "We had to shorten the presentation to 20 minutes.",
+  "example_zh": "我們必須把簡報縮短為 20 分鐘。",
+  "topic": "已學過/同義字",
+  "opposite": "lengthen",
+  "date_added": "2026-12-26",
+  "source": "2026-12-26_notes_groups3.tsv",
+  "push_count": 0,
+  "last_pushed": "",
+  "stage": 0,
+  "next_review": "",
+  "group": "縮減",
+  "kk": "[ˋʃɔrtən]"
+ },
+ {
+  "id": 1534,
+  "english": "extraordinary",
+  "chinese": "(adj.) 非凡的；特別的（= remarkable = exceptional）",
+  "example": "The team made an extraordinary effort to finish on time.",
+  "example_zh": "團隊付出非凡的努力如期完成。",
+  "topic": "已學過/同義字",
+  "opposite": "ordinary",
+  "date_added": "2026-12-26",
+  "source": "2026-12-26_notes_groups3.tsv",
+  "push_count": 0,
+  "last_pushed": "",
+  "stage": 0,
+  "next_review": "",
+  "group": "非凡的；傑出的",
+  "kk": "[ˏɛkstrəˋɔrdəˏnɛri]"
+ },
+ {
+  "id": 1535,
+  "english": "excellent",
+  "chinese": "(adj.) 極好的；優秀的",
+  "example": "The hotel received excellent reviews.",
+  "example_zh": "這家飯店獲得極佳的評價。",
+  "topic": "已學過/同義字",
+  "opposite": "poor",
+  "date_added": "2026-12-26",
+  "source": "2026-12-26_notes_groups3.tsv",
+  "push_count": 0,
+  "last_pushed": "",
+  "stage": 0,
+  "next_review": "",
+  "group": "非凡的；傑出的",
+  "kk": "[ˋɛksələnt]"
+ },
+ {
+  "id": 1536,
+  "english": "exceptional",
+  "chinese": "(adj.) 傑出的；例外的（exceptional service 卓越的服務）",
+  "example": "Ms. Ho was promoted for her exceptional performance.",
+  "example_zh": "何女士因表現傑出而升職。",
+  "topic": "已學過/同義字",
+  "opposite": "",
+  "date_added": "2026-12-26",
+  "source": "2026-12-26_notes_groups3.tsv",
+  "push_count": 0,
+  "last_pushed": "",
+  "stage": 0,
+  "next_review": "",
+  "group": "非凡的；傑出的",
+  "kk": "[ɪkˋsɛpʃənəl]"
+ },
+ {
+  "id": 1537,
+  "english": "outstanding payment",
+  "chinese": "(n.) 未付款項（outstanding = 未付的；筆記寫「尾款」，尾款通常說 final payment 或 balance）",
+  "example": "Please settle the outstanding payment by the end of the month.",
+  "example_zh": "請在月底前付清未付款項。",
+  "topic": "已學過/同義字",
+  "opposite": "",
+  "date_added": "2026-12-26",
+  "source": "2026-12-26_notes_groups3.tsv",
+  "push_count": 0,
+  "last_pushed": "",
+  "stage": 0,
+  "next_review": "",
+  "group": "付款",
+  "kk": "[ˏaʊtˋstændɪŋ ˋpemənt]"
+ },
+ {
+  "id": 1538,
+  "english": "final payment",
+  "chinese": "(n.) 尾款；最後一期款項（= the balance）",
+  "example": "The final payment is due upon delivery.",
+  "example_zh": "尾款在交貨時支付。",
+  "topic": "已學過/同義字",
+  "opposite": "",
+  "date_added": "2026-12-26",
+  "source": "2026-12-26_notes_groups3.tsv",
+  "push_count": 0,
+  "last_pushed": "",
+  "stage": 0,
+  "next_review": "",
+  "group": "付款",
+  "kk": "[ˋfaɪnəl ˋpemənt]"
+ },
+ {
+  "id": 1539,
+  "english": "room rate",
+  "chinese": "(n.) 房價（rate 也指「費用、價格」：hourly rate 時薪）",
+  "example": "The room rate includes breakfast.",
+  "example_zh": "房價含早餐。",
+  "topic": "已學過/同義字",
+  "opposite": "",
+  "date_added": "2026-12-26",
+  "source": "2026-12-26_notes_groups3.tsv",
+  "push_count": 0,
+  "last_pushed": "",
+  "stage": 0,
+  "next_review": "",
+  "group": "rate 的用法",
+  "kk": "[rum ret]"
+ },
+ {
+  "id": 1540,
+  "english": "interest",
+  "chinese": "(n.) 利息；興趣（筆記寫「利率 = interest」，利率是 interest rate，interest 是利息）",
+  "example": "The bank pays 2% interest on savings accounts.",
+  "example_zh": "銀行儲蓄帳戶付 2% 的利息。",
+  "topic": "已學過/近似字",
+  "opposite": "",
+  "date_added": "2026-12-26",
+  "source": "2026-12-26_notes_groups3.tsv",
+  "push_count": 0,
+  "last_pushed": "",
+  "stage": 0,
+  "next_review": "",
+  "group": "rate 的用法",
+  "kk": "[ˋɪntrəst]"
+ },
+ {
+  "id": 1541,
+  "english": "lessee",
+  "chinese": "(n.) 承租人（↔ lessor 出租人；拼字只差尾巴）",
+  "example": "The lessee must pay rent on the first of each month.",
+  "example_zh": "承租人必須在每月一號付租金。",
+  "topic": "已學過/易混淆字",
+  "opposite": "lessor",
+  "date_added": "2026-12-26",
+  "source": "2026-12-26_notes_groups3.tsv",
+  "push_count": 0,
+  "last_pushed": "",
+  "stage": 0,
+  "next_review": "",
+  "group": "易混淆：lessor / lessee",
+  "kk": "[lɛˋsi]"
+ },
+ {
+  "id": 1542,
+  "english": "personal",
+  "chinese": "(adj.) 個人的；私人的（[ˋpɝsənl]；比較 personnel 人員、人事部 [ˏpɝsəˋnɛl]）",
+  "example": "Please do not use company phones for personal calls.",
+  "example_zh": "請勿用公司電話打私人電話。",
+  "topic": "已學過/易混淆字",
+  "opposite": "",
+  "date_added": "2026-12-26",
+  "source": "2026-12-26_notes_groups3.tsv",
+  "push_count": 0,
+  "last_pushed": "",
+  "stage": 0,
+  "next_review": "",
+  "group": "易混淆：personal / personnel",
+  "kk": "[ˋpɝsɪnəl]"
+ },
+ {
+  "id": 1543,
+  "english": "precede",
+  "chinese": "(v.) 在…之前（preceding 前面的；比較 proceed 繼續進行）",
+  "example": "A short speech will precede the dinner.",
+  "example_zh": "晚餐前會有一段簡短致詞。",
+  "topic": "已學過/易混淆字",
+  "opposite": "follow",
+  "date_added": "2026-12-26",
+  "source": "2026-12-26_notes_groups3.tsv",
+  "push_count": 0,
+  "last_pushed": "",
+  "stage": 0,
+  "next_review": "",
+  "group": "易混淆：precede / proceed",
+  "kk": "[prɪˋsid]"
+ },
+ {
+  "id": 1544,
+  "english": "compliment",
+  "chinese": "(n./v.) 讚美（complimentary 免費贈送的、讚美的）",
+  "example": "The manager complimented the team on its hard work.",
+  "example_zh": "經理稱讚團隊很努力。",
+  "topic": "已學過/易混淆字",
+  "opposite": "criticize",
+  "date_added": "2026-12-26",
+  "source": "2026-12-26_notes_groups3.tsv",
+  "push_count": 0,
+  "last_pushed": "",
+  "stage": 0,
+  "next_review": "",
+  "group": "易混淆：compliment / complement",
+  "kk": "[ˋkɑmpləmɛnt]"
+ },
+ {
+  "id": 1545,
+  "english": "complement",
+  "chinese": "(v./n.) 補足；搭配（complementary 互補的）",
+  "example": "The new menu complements the restaurant's design.",
+  "example_zh": "新菜單和餐廳的設計相得益彰。",
+  "topic": "已學過/易混淆字",
+  "opposite": "",
+  "date_added": "2026-12-26",
+  "source": "2026-12-26_notes_groups3.tsv",
+  "push_count": 0,
+  "last_pushed": "",
+  "stage": 0,
+  "next_review": "",
+  "group": "易混淆：compliment / complement",
+  "kk": "[ˋkɑmpləmənt]"
+ },
+ {
+  "id": 1546,
+  "english": "affect",
+  "chinese": "(v.) 影響（動詞；比較 effect 名詞「影響、效果」：have an effect on）",
+  "example": "The storm affected flights across the region.",
+  "example_zh": "暴風雨影響了整個地區的航班。",
+  "topic": "已學過/易混淆字",
+  "opposite": "",
+  "date_added": "2026-12-26",
+  "source": "2026-12-26_notes_groups3.tsv",
+  "push_count": 0,
+  "last_pushed": "",
+  "stage": 0,
+  "next_review": "",
+  "group": "易混淆：affect / effect",
+  "kk": "[əˋfɛkt]"
+ },
+ {
+  "id": 1547,
+  "english": "effect",
+  "chinese": "(n.) 影響；效果；（v.）實現（take effect 生效；比較 affect 動詞）",
+  "example": "The new rule will take effect next month.",
+  "example_zh": "新規定下個月生效。",
+  "topic": "已學過/易混淆字",
+  "opposite": "",
+  "date_added": "2026-12-26",
+  "source": "2026-12-26_notes_groups3.tsv",
+  "push_count": 0,
+  "last_pushed": "",
+  "stage": 0,
+  "next_review": "",
+  "group": "易混淆：affect / effect",
+  "kk": "[ɪˋfɛkt]"
+ },
+ {
+  "id": 1548,
+  "english": "stationary",
+  "chinese": "(adj.) 靜止的；不動的（比較 stationery 文具，拼字只差 a / e）",
+  "example": "Traffic was stationary for an hour.",
+  "example_zh": "交通停滯了一小時。",
+  "topic": "已學過/易混淆字",
+  "opposite": "",
+  "date_added": "2026-12-26",
+  "source": "2026-12-26_notes_groups3.tsv",
+  "push_count": 0,
+  "last_pushed": "",
+  "stage": 0,
+  "next_review": "",
+  "group": "易混淆：stationary / stationery",
+  "kk": "[ˋsteʃəˏnɛri]"
+ },
+ {
+  "id": 1549,
+  "english": "expend",
+  "chinese": "(v.) 花費；耗費（expenditure 支出；比較 expand 擴大）",
+  "example": "The company expended a lot of money on advertising.",
+  "example_zh": "公司在廣告上花了很多錢。",
+  "topic": "已學過/易混淆字",
+  "opposite": "",
+  "date_added": "2026-12-26",
+  "source": "2026-12-26_notes_groups3.tsv",
+  "push_count": 0,
+  "last_pushed": "",
+  "stage": 0,
+  "next_review": "",
+  "group": "易混淆：expand / expend",
+  "kk": "[ɪkˋspɛnd]"
+ },
+ {
+  "id": 1550,
+  "english": "latter",
+  "chinese": "(adj./n.) 後者；後半的（the latter 後者 ↔ the former 前者；比較 later 稍後）",
+  "example": "Of the two offers, the latter is more attractive.",
+  "example_zh": "兩個提案中，後者比較吸引人。",
+  "topic": "已學過/易混淆字",
+  "opposite": "former",
+  "date_added": "2026-12-26",
+  "source": "2026-12-26_notes_groups3.tsv",
+  "push_count": 0,
+  "last_pushed": "",
+  "stage": 0,
+  "next_review": "",
+  "group": "易混淆：later / latter",
+  "kk": "[ˋlætɚ]"
+ },
+ {
+  "id": 1551,
+  "english": "later",
+  "chinese": "(adv./adj.) 稍後；後來的（later this week 本週稍後）",
+  "example": "I'll send you the details later today.",
+  "example_zh": "我今天稍後把細節寄給你。",
+  "topic": "已學過/易混淆字",
+  "opposite": "",
+  "date_added": "2026-12-26",
+  "source": "2026-12-26_notes_groups3.tsv",
+  "push_count": 0,
+  "last_pushed": "",
+  "stage": 0,
+  "next_review": "",
+  "group": "易混淆：later / latter",
+  "kk": "[ˋletɚ]"
  }
 ]
