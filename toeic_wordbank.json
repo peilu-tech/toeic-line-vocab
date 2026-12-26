@@ -9885,7 +9885,8 @@
   "last_pushed": "",
   "stage": 0,
   "next_review": "",
-  "kk": "[kənˋsɝnɪŋ]"
+  "kk": "[kənˋsɝnɪŋ]",
+  "group": "關於（= about）"
  },
  {
   "id": 619,
@@ -11373,7 +11374,8 @@
   "last_pushed": "",
   "stage": 0,
   "next_review": "",
-  "kk": "[no ˋlɔŋgɚ]"
+  "kk": "[no ˋlɔŋgɚ]",
+  "group": "不再"
  },
  {
   "id": 712,
@@ -16589,7 +16591,8 @@
   "last_pushed": "",
   "stage": 0,
   "next_review": "",
-  "kk": "[ˏriˋkwaɪɚ]"
+  "kk": "[ˏriˋkwaɪɚ]",
+  "group": "建議／要求／堅持（+ that + S + (should) V原）"
  },
  {
   "id": 1038,
@@ -16605,7 +16608,8 @@
   "last_pushed": "",
   "stage": 0,
   "next_review": "",
-  "kk": "[ˏrɛkəˋmɛnd]"
+  "kk": "[ˏrɛkəˋmɛnd]",
+  "group": "建議／要求／堅持（+ that + S + (should) V原）"
  },
  {
   "id": 1039,
@@ -18493,7 +18497,8 @@
   "last_pushed": "",
   "stage": 0,
   "next_review": "",
-  "kk": "[ˋsʌbstəˏtut]"
+  "kk": "[ˋsʌbstəˏtut]",
+  "group": "取代"
  },
  {
   "id": 1157,
@@ -18941,7 +18946,8 @@
   "last_pushed": "",
   "stage": 0,
   "next_review": "",
-  "kk": "[bi ˋkepəbəl ʌv]"
+  "kk": "[bi ˋkepəbəl ʌv]",
+  "group": "能夠"
  },
  {
   "id": 1185,
@@ -19181,7 +19187,8 @@
   "last_pushed": "",
   "stage": 0,
   "next_review": "",
-  "kk": "[dɪˋmænd]"
+  "kk": "[dɪˋmænd]",
+  "group": "建議／要求／堅持（+ that + S + (should) V原）"
  },
  {
   "id": 1200,
@@ -20109,7 +20116,8 @@
   "last_pushed": "",
   "stage": 0,
   "next_review": "",
-  "kk": "[prəˋpoz]"
+  "kk": "[prəˋpoz]",
+  "group": "建議／要求／堅持（+ that + S + (should) V原）"
  },
  {
   "id": 1258,
@@ -20973,7 +20981,8 @@
   "last_pushed": "",
   "stage": 0,
   "next_review": "",
-  "kk": "[no mɔr]"
+  "kk": "[no mɔr]",
+  "group": "不再"
  },
  {
   "id": 1312,
@@ -20989,7 +20998,8 @@
   "last_pushed": "",
   "stage": 0,
   "next_review": "",
-  "kk": "[nɑt ˋɛni ˋlɔŋgɚ]"
+  "kk": "[nɑt ˋɛni ˋlɔŋgɚ]",
+  "group": "不再"
  },
  {
   "id": 1313,
@@ -21005,7 +21015,8 @@
   "last_pushed": "",
   "stage": 0,
   "next_review": "",
-  "kk": "[səˋdʒɛst]"
+  "kk": "[səˋdʒɛst]",
+  "group": "建議／要求／堅持（+ that + S + (should) V原）"
  },
  {
   "id": 1314,
@@ -21021,7 +21032,8 @@
   "last_pushed": "",
   "stage": 0,
   "next_review": "",
-  "kk": "[ədˋvaɪz]"
+  "kk": "[ədˋvaɪz]",
+  "group": "建議／要求／堅持（+ that + S + (should) V原）"
  },
  {
   "id": 1315,
@@ -21037,7 +21049,8 @@
   "last_pushed": "",
   "stage": 0,
   "next_review": "",
-  "kk": "[rɪˋkwɛst]"
+  "kk": "[rɪˋkwɛst]",
+  "group": "建議／要求／堅持（+ that + S + (should) V原）"
  },
  {
   "id": 1316,
@@ -21053,7 +21066,8 @@
   "last_pushed": "",
   "stage": 0,
   "next_review": "",
-  "kk": "[ɪnˋsɪst]"
+  "kk": "[ɪnˋsɪst]",
+  "group": "建議／要求／堅持（+ that + S + (should) V原）"
  },
  {
   "id": 1317,
@@ -21069,7 +21083,8 @@
   "last_pushed": "",
   "stage": 0,
   "next_review": "",
-  "kk": "[pɚˋsɪst]"
+  "kk": "[pɚˋsɪst]",
+  "group": "建議／要求／堅持（+ that + S + (should) V原）"
  },
  {
   "id": 1318,
@@ -21085,7 +21100,8 @@
   "last_pushed": "",
   "stage": 0,
   "next_review": "",
-  "kk": "[ˏkɑntrəˋbjuʃən tu]"
+  "kk": "[ˏkɑntrəˋbjuʃən tu]",
+  "group": "名詞 + to（貢獻／解決）"
  },
  {
   "id": 1319,
@@ -21101,7 +21117,8 @@
   "last_pushed": "",
   "stage": 0,
   "next_review": "",
-  "kk": "[ɪˋfɛkt ɑn]"
+  "kk": "[ɪˋfɛkt ɑn]",
+  "group": "對…的影響（have an ~ on）"
  },
  {
   "id": 1320,
@@ -21117,7 +21134,8 @@
   "last_pushed": "",
   "stage": 0,
   "next_review": "",
-  "kk": "[ˋɪmpækt ɑn]"
+  "kk": "[ˋɪmpækt ɑn]",
+  "group": "對…的影響（have an ~ on）"
  },
  {
   "id": 1321,
@@ -21133,7 +21151,8 @@
   "last_pushed": "",
   "stage": 0,
   "next_review": "",
-  "kk": "[ˋɪnfluəns ɑn]"
+  "kk": "[ˋɪnfluəns ɑn]",
+  "group": "對…的影響（have an ~ on）"
  },
  {
   "id": 1322,
@@ -21149,7 +21168,8 @@
   "last_pushed": "",
   "stage": 0,
   "next_review": "",
-  "kk": "[bi əˋkʌstəmd tu]"
+  "kk": "[bi əˋkʌstəmd tu]",
+  "group": "習慣於（to + N / V-ing）"
  },
  {
   "id": 1323,
@@ -21165,7 +21185,8 @@
   "last_pushed": "",
   "stage": 0,
   "next_review": "",
-  "kk": "[bi just tu]"
+  "kk": "[bi just tu]",
+  "group": "習慣於（to + N / V-ing）"
  },
  {
   "id": 1324,
@@ -21181,7 +21202,8 @@
   "last_pushed": "",
   "stage": 0,
   "next_review": "",
-  "kk": "[səˋluʃən tu]"
+  "kk": "[səˋluʃən tu]",
+  "group": "名詞 + to（貢獻／解決）"
  },
  {
   "id": 1325,
@@ -21197,7 +21219,8 @@
   "last_pushed": "",
   "stage": 0,
   "next_review": "",
-  "kk": "[bi ˋebəl tu]"
+  "kk": "[bi ˋebəl tu]",
+  "group": "能夠"
  },
  {
   "id": 1326,
@@ -21213,7 +21236,8 @@
   "last_pushed": "",
   "stage": 0,
   "next_review": "",
-  "kk": "[ɪnˋfɪrɪɚ tu]"
+  "kk": "[ɪnˋfɪrɪɚ tu]",
+  "group": "比…好／比…差（用 to 不用 than）"
  },
  {
   "id": 1327,
@@ -21229,7 +21253,8 @@
   "last_pushed": "",
   "stage": 0,
   "next_review": "",
-  "kk": "[səˋpɪrɪɚ tu]"
+  "kk": "[səˋpɪrɪɚ tu]",
+  "group": "比…好／比…差（用 to 不用 than）"
  },
  {
   "id": 1328,
@@ -21245,7 +21270,8 @@
   "last_pushed": "",
   "stage": 0,
   "next_review": "",
-  "kk": "[ˋdɪfɚənt frʌm]"
+  "kk": "[ˋdɪfɚənt frʌm]",
+  "group": "形容詞 + 介系詞"
  },
  {
   "id": 1329,
@@ -21261,7 +21287,8 @@
   "last_pushed": "",
   "stage": 0,
   "next_review": "",
-  "kk": "[ˋsutəbəl fɔr]"
+  "kk": "[ˋsutəbəl fɔr]",
+  "group": "形容詞 + 介系詞"
  },
  {
   "id": 1330,
@@ -21277,7 +21304,8 @@
   "last_pushed": "",
   "stage": 0,
   "next_review": "",
-  "kk": "[əˋpruv ʌv]"
+  "kk": "[əˋpruv ʌv]",
+  "group": "動詞 + 介系詞"
  },
  {
   "id": 1331,
@@ -21293,7 +21321,8 @@
   "last_pushed": "",
   "stage": 0,
   "next_review": "",
-  "kk": "[ˋbɛnəfɪt frʌm]"
+  "kk": "[ˋbɛnəfɪt frʌm]",
+  "group": "動詞 + 介系詞"
  },
  {
   "id": 1332,
@@ -21309,7 +21338,8 @@
   "last_pushed": "",
   "stage": 0,
   "next_review": "",
-  "kk": "[kəmˋpit wɪð]"
+  "kk": "[kəmˋpit wɪð]",
+  "group": "動詞 + 介系詞"
  },
  {
   "id": 1333,
@@ -21325,7 +21355,8 @@
   "last_pushed": "",
   "stage": 0,
   "next_review": "",
-  "kk": "[dil wɪð]"
+  "kk": "[dil wɪð]",
+  "group": "動詞 + 介系詞"
  },
  {
   "id": 1334,
@@ -21341,7 +21372,8 @@
   "last_pushed": "",
   "stage": 0,
   "next_review": "",
-  "kk": "[ɛnˋgedʒ ɪn]"
+  "kk": "[ɛnˋgedʒ ɪn]",
+  "group": "動詞 + 介系詞"
  },
  {
   "id": 1335,
@@ -21357,7 +21389,8 @@
   "last_pushed": "",
   "stage": 0,
   "next_review": "",
-  "kk": "[ˋkɔʃən əˋgɛnst]"
+  "kk": "[ˋkɔʃən əˋgɛnst]",
+  "group": "動詞 + 介系詞"
  },
  {
   "id": 1336,
@@ -21373,7 +21406,8 @@
   "last_pushed": "",
   "stage": 0,
   "next_review": "",
-  "kk": "[kənˋsɪst ʌv]"
+  "kk": "[kənˋsɪst ʌv]",
+  "group": "由…組成"
  },
  {
   "id": 1337,
@@ -21405,7 +21439,8 @@
   "last_pushed": "",
   "stage": 0,
   "next_review": "",
-  "kk": "[rɪˋples ... wɪð ...]"
+  "kk": "[rɪˋples ... wɪð ...]",
+  "group": "取代"
  },
  {
   "id": 1339,
@@ -21437,7 +21472,8 @@
   "last_pushed": "",
   "stage": 0,
   "next_review": "",
-  "kk": "[nɑt ˋonlɪ ... bʌt ˋɔlso ...]"
+  "kk": "[nɑt ˋonlɪ ... bʌt ˋɔlso ...]",
+  "group": "相關連接詞"
  },
  {
   "id": 1341,
@@ -21453,7 +21489,8 @@
   "last_pushed": "",
   "stage": 0,
   "next_review": "",
-  "kk": "[ˋiðɚ ... ɔr ...]"
+  "kk": "[ˋiðɚ ... ɔr ...]",
+  "group": "相關連接詞"
  },
  {
   "id": 1342,
@@ -21469,7 +21506,8 @@
   "last_pushed": "",
   "stage": 0,
   "next_review": "",
-  "kk": "[ˋniðɚ ... nɔr ...]"
+  "kk": "[ˋniðɚ ... nɔr ...]",
+  "group": "相關連接詞"
  },
  {
   "id": 1343,
@@ -21789,7 +21827,8 @@
   "last_pushed": "",
   "stage": 0,
   "next_review": "",
-  "kk": "[ɪn ðæt]"
+  "kk": "[ɪn ðæt]",
+  "group": "因為（= because）"
  },
  {
   "id": 1363,
@@ -22173,7 +22212,8 @@
   "last_pushed": "",
   "stage": 0,
   "next_review": "",
-  "kk": "[bi kəmˋpozd ʌv]"
+  "kk": "[bi kəmˋpozd ʌv]",
+  "group": "由…組成"
  },
  {
   "id": 1387,
@@ -22669,7 +22709,8 @@
   "last_pushed": "",
   "stage": 0,
   "next_review": "",
-  "kk": "[ˋmʌnθli]"
+  "kk": "[ˋmʌnθli]",
+  "group": "時間 + ly（形容詞／副詞／名詞）"
  },
  {
   "id": 1418,
@@ -22685,7 +22726,8 @@
   "last_pushed": "",
   "stage": 0,
   "next_review": "",
-  "kk": "[ˋwikli]"
+  "kk": "[ˋwikli]",
+  "group": "時間 + ly（形容詞／副詞／名詞）"
  },
  {
   "id": 1419,
@@ -22701,7 +22743,8 @@
   "last_pushed": "",
   "stage": 0,
   "next_review": "",
-  "kk": "[ˋdeli]"
+  "kk": "[ˋdeli]",
+  "group": "時間 + ly（形容詞／副詞／名詞）"
  },
  {
   "id": 1420,
@@ -22717,7 +22760,8 @@
   "last_pushed": "",
   "stage": 0,
   "next_review": "",
-  "kk": "[ˋvɛriəs]"
+  "kk": "[ˋvɛriəs]",
+  "group": "各種的"
  },
  {
   "id": 1421,
@@ -22733,7 +22777,8 @@
   "last_pushed": "",
   "stage": 0,
   "next_review": "",
-  "kk": "[ˋvɛrɪd]"
+  "kk": "[ˋvɛrɪd]",
+  "group": "各種的"
  },
  {
   "id": 1422,
@@ -22749,7 +22794,8 @@
   "last_pushed": "",
   "stage": 0,
   "next_review": "",
-  "kk": "[ə vɚˋaɪəti ʌv]"
+  "kk": "[ə vɚˋaɪəti ʌv]",
+  "group": "各種的"
  },
  {
   "id": 1423,
@@ -22765,7 +22811,8 @@
   "last_pushed": "",
   "stage": 0,
   "next_review": "",
-  "kk": "[rɪˋgɑrdɪŋ]"
+  "kk": "[rɪˋgɑrdɪŋ]",
+  "group": "關於（= about）"
  },
  {
   "id": 1424,
@@ -22781,7 +22828,8 @@
   "last_pushed": "",
   "stage": 0,
   "next_review": "",
-  "kk": "[wɪð rɪˋgɑrd tu]"
+  "kk": "[wɪð rɪˋgɑrd tu]",
+  "group": "關於（= about）"
  },
  {
   "id": 1425,
@@ -22797,7 +22845,8 @@
   "last_pushed": "",
   "stage": 0,
   "next_review": "",
-  "kk": "[ɪn rɪˋgɑrd tu]"
+  "kk": "[ɪn rɪˋgɑrd tu]",
+  "group": "關於（= about）"
  },
  {
   "id": 1426,
@@ -22813,7 +22862,8 @@
   "last_pushed": "",
   "stage": 0,
   "next_review": "",
-  "kk": "[wɪð ˋrɛfɚəns tu]"
+  "kk": "[wɪð ˋrɛfɚəns tu]",
+  "group": "關於（= about）"
  },
  {
   "id": 1427,
@@ -22829,7 +22879,8 @@
   "last_pushed": "",
   "stage": 0,
   "next_review": "",
-  "kk": "[ɪn ˋrɛfɚəns tu]"
+  "kk": "[ɪn ˋrɛfɚəns tu]",
+  "group": "關於（= about）"
  },
  {
   "id": 1428,
@@ -22845,7 +22896,8 @@
   "last_pushed": "",
   "stage": 0,
   "next_review": "",
-  "kk": "[ɪn rɪˋleʃən tu]"
+  "kk": "[ɪn rɪˋleʃən tu]",
+  "group": "關於（= about）"
  },
  {
   "id": 1429,
@@ -22877,7 +22929,8 @@
   "last_pushed": "",
   "stage": 0,
   "next_review": "",
-  "kk": "[ˋmɛdəkəl liv]"
+  "kk": "[ˋmɛdəkəl liv]",
+  "group": "請假"
  },
  {
   "id": 1431,
@@ -22893,7 +22946,8 @@
   "last_pushed": "",
   "stage": 0,
   "next_review": "",
-  "kk": "[sɪk liv]"
+  "kk": "[sɪk liv]",
+  "group": "請假"
  },
  {
   "id": 1432,
@@ -22909,7 +22963,8 @@
   "last_pushed": "",
   "stage": 0,
   "next_review": "",
-  "kk": "[məˋtɝnɪti liv]"
+  "kk": "[məˋtɝnɪti liv]",
+  "group": "請假"
  },
  {
   "id": 1433,
@@ -22925,7 +22980,8 @@
   "last_pushed": "",
   "stage": 0,
   "next_review": "",
-  "kk": "[pəˋtɝnɪti liv]"
+  "kk": "[pəˋtɝnɪti liv]",
+  "group": "請假"
  },
  {
   "id": 1434,
@@ -22941,7 +22997,8 @@
   "last_pushed": "",
   "stage": 0,
   "next_review": "",
-  "kk": "[kəmˋpɛnsəˏtɔri taɪm ɔf]"
+  "kk": "[kəmˋpɛnsəˏtɔri taɪm ɔf]",
+  "group": "請假"
  },
  {
   "id": 1435,
@@ -22957,7 +23014,8 @@
   "last_pushed": "",
   "stage": 0,
   "next_review": "",
-  "kk": "[əˋfɪʃəl liv]"
+  "kk": "[əˋfɪʃəl liv]",
+  "group": "請假"
  },
  {
   "id": 1436,
@@ -22973,7 +23031,8 @@
   "last_pushed": "",
   "stage": 0,
   "next_review": "",
-  "kk": "[liv ʌv ˋæbsəns]"
+  "kk": "[liv ʌv ˋæbsəns]",
+  "group": "請假"
  },
  {
   "id": 1437,
@@ -22989,7 +23048,8 @@
   "last_pushed": "",
   "stage": 0,
   "next_review": "",
-  "kk": "[naʊ ðæt]"
+  "kk": "[naʊ ðæt]",
+  "group": "因為（= because）"
  },
  {
   "id": 1438,
@@ -23005,7 +23065,8 @@
   "last_pushed": "",
   "stage": 0,
   "next_review": "",
-  "kk": "[ˋsiɪŋ ðæt]"
+  "kk": "[ˋsiɪŋ ðæt]",
+  "group": "因為（= because）"
  },
  {
   "id": 1439,
@@ -23021,7 +23082,8 @@
   "last_pushed": "",
   "stage": 0,
   "next_review": "",
-  "kk": "[mek ʌp fɔr]"
+  "kk": "[mek ʌp fɔr]",
+  "group": "彌補；補償"
  },
  {
   "id": 1440,
@@ -23037,7 +23099,8 @@
   "last_pushed": "",
   "stage": 0,
   "next_review": "",
-  "kk": "[ˋkɑmpənˏset fɔr]"
+  "kk": "[ˋkɑmpənˏset fɔr]",
+  "group": "彌補；補償"
  },
  {
   "id": 1441,
@@ -23053,7 +23116,8 @@
   "last_pushed": "",
   "stage": 0,
   "next_review": "",
-  "kk": "[mek ʌp tu]"
+  "kk": "[mek ʌp tu]",
+  "group": "make up 片語"
  },
  {
   "id": 1442,
@@ -23069,7 +23133,8 @@
   "last_pushed": "",
   "stage": 0,
   "next_review": "",
-  "kk": "[mek ʌp wʌnz maɪnd]"
+  "kk": "[mek ʌp wʌnz maɪnd]",
+  "group": "make up 片語"
  },
  {
   "id": 1443,
@@ -23085,7 +23150,8 @@
   "last_pushed": "",
   "stage": 0,
   "next_review": "",
-  "kk": "[wɛr ˋmeˏkʌp]"
+  "kk": "[wɛr ˋmeˏkʌp]",
+  "group": "make up 片語"
  },
  {
   "id": 1444,

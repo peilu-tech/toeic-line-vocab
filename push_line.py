@@ -4,6 +4,7 @@
   - 🔁 到期複習 REVIEW_PER_PUSH 個（完整，含例句），合計 10 字
   - ⚡ 其他到期的字以「單字｜中文」快速複習，最多 QUICK_PER_PUSH 個
 每個字推過後，依序在 1、3、7、14、30、60 天後再次複習。
+有 "group" 欄位的字是「同義字組」：整組在同一則一起出現、一起複習，只佔一個名額。
 複習積太多（超過 BACKLOG_LIMIT）時，新字減為 3 個，多的名額給複習。
 環境變數：LINE_CHANNEL_ACCESS_TOKEN、LINE_USER_ID
 用法：python push_line.py toeic_wordbank.json
@@ -89,13 +90,34 @@ for w in words:
         else:
             w["next_review"] = ""
 
-due = sorted((w for w in words if w["stage"] > 0 and w["next_review"] <= today.isoformat()),
-             key=lambda w: (w["next_review"], w["stage"], w["id"]))
+# 同義字組：有 "group" 欄位的字整組一起推、一起複習（只用第一個到期／最早的成員當代表佔一個名額）
+GROUPS = {}
+for w in sorted(words, key=lambda w: w["id"]):
+    if w.get("group"):
+        GROUPS.setdefault(w["group"], []).append(w)
+
+
+def one_per_group(ws):
+    seen, out = set(), []
+    for w in ws:
+        g = w.get("group")
+        if g:
+            if g in seen:
+                continue
+            seen.add(g)
+        out.append(w)
+    return out
+
+
+due = one_per_group(sorted((w for w in words if w["stage"] > 0 and w["next_review"] <= today.isoformat()),
+                           key=lambda w: (w["next_review"], w["stage"], w["id"])))
 # 新字：各來源（圖片片語、主題單字、每日新增…）輪流出，避免連續好幾天都是同一類
 _groups = {}
 for w in sorted((w for w in words if w["stage"] == 0), key=lambda w: w["id"]):
     _groups.setdefault(w.get("source", ""), []).append(w)
-new = [w for tup in __import__("itertools").zip_longest(*_groups.values()) for w in tup if w]
+new = one_per_group([w for tup in __import__("itertools").zip_longest(*_groups.values()) for w in tup if w])
+_due_groups = {w.get("group") for w in due if w.get("group")}
+new = [w for w in new if not w.get("group") or w["group"] not in _due_groups]
 
 TOTAL = NEW_PER_PUSH + REVIEW_PER_PUSH
 if len(due) > BACKLOG_LIMIT:
@@ -112,18 +134,37 @@ if not pick_new and not pick_rev:          # 都沒有：挑最久沒看的
 learned = sum(1 for w in words if w["stage"] > 0)
 lines = [f"📚 多益 860｜{now:%m/%d %H:%M}",
          f"已學 {learned}｜單字庫 {len(words)}／{TARGET}｜待複習 {len(due)}"]
+def members(w):
+    return GROUPS[w["group"]] if w.get("group") else [w]
+
+
+def group_block(w, full):
+    out = [f"\n🔗 同義字組｜{w['group']}" + ("" if full else f"（第 {w['stage']} 輪）")]
+    for m in members(w):
+        out.append(f"• {head(m)}｜{fmt(m['chinese'])}")
+        if full:
+            out.append(f"  例：{m['example']}\n  譯：{m['example_zh']}")
+    return "\n".join(out)
+
+
 if pick_new:
     lines.append("\n🆕 新字")
     for w in pick_new:
+        if w.get("group"):
+            lines.append(group_block(w, True)); continue
         lines.append(f"\n🔹 {head(w)}\n{fmt(w['chinese'])}\n🔊 {say(w)}\n例：{w['example']}\n譯：{w['example_zh']}\n情境：{w['topic']}"
                      + (f"｜相關：{w['opposite']}" if w.get("opposite") else ""))
 if pick_rev:
     lines.append("\n🔁 複習（先想中文再往下看）")
     for w in pick_rev:
+        if w.get("group"):
+            lines.append(group_block(w, False)); continue
         lines.append(f"\n🔸 {head(w)}（第 {w['stage']} 輪）\n🔊 {say(w)}\n→ {fmt(w['chinese'])}\n例：{w['example']}")
 if pick_quick:
     lines.append("\n⚡ 快速複習")
     for w in pick_quick:
+        if w.get("group"):
+            lines.append(f"・{w['group']}：" + " / ".join(m["english"] for m in members(w))); continue
         lines.append(f"・{head(w)}｜{short(w['chinese'])}")
 # LINE 單則上限 5000 字：依行切成多則（一次 push 最多 5 則，仍算 1 次推播額度）
 msgs, cur = [], ""
@@ -152,8 +193,10 @@ else:
 
 stamp = now.strftime("%Y-%m-%d %H:%M")
 for w in pick_new + pick_rev + pick_quick:
-    w["push_count"] = w.get("push_count", 0) + 1
-    w["last_pushed"] = stamp
-    w["stage"] = min(w["stage"] + 1, len(INTERVALS))
-    w["next_review"] = add_days(today, INTERVALS[w["stage"] - 1])
+    stage = min(w["stage"] + 1, len(INTERVALS))
+    for m in members(w):                   # 同義字組成員同步輪數
+        m["push_count"] = m.get("push_count", 0) + 1
+        m["last_pushed"] = stamp
+        m["stage"] = stage
+        m["next_review"] = add_days(today, INTERVALS[stage - 1])
 json.dump(words, open(path, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
